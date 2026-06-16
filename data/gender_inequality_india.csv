@@ -1,0 +1,2001 @@
+respondent_id,gender,funding_raised_inr,has_mentor,network_size_linkedin,prior_work_exp_years,business_sector,working_hours_per_week,age_at_business_start,num_cofounders,marketing_spend_pct,primary_caregiver,career_break_taken,self_doubt_score,loan_rejection_count,education_level,city_tier,industry_exp_years,product_or_service,team_size_at_start,business_success
+IND0001,Female,164982,1,20,3.1,Finance,52,30,2,20.0,0,1,2,1,Post-Graduate,Tier 2,4.3,Service,7,1
+IND0002,Male,303077,0,426,3.2,Finance,61,40,3,5.0,1,0,3,2,Post-Graduate,Tier 3,5.8,Product,6,1
+IND0003,Female,28555,0,279,9.2,Textiles,49,24,2,8.3,0,0,1,1,Graduate,Tier 1,2.0,Service,4,1
+IND0004,Male,364937,1,469,4.8,Retail,41,26,1,18.9,0,0,3,1,Post-Graduate,Tier 2,2.2,Product,1,1
+IND0005,Female,30294,0,96,6.6,Healthcare,29,30,1,23.1,1,1,2,2,Graduate,Tier 2,1.8,Both,3,0
+IND0006,Female,206940,0,382,5.8,Healthcare,59,37,2,19.7,0,1,4,3,PhD,Tier 1,7.8,Service,4,0
+IND0007,Male,435874,1,394,1.5,Real Estate,72,28,0,25.7,1,0,2,0,Graduate,Tier 2,5.4,Service,2,1
+IND0008,Female,118164,1,346,10.5,Healthcare,50,34,1,17.7,0,1,3,0,Post-Graduate,Tier 3,3.3,Product,3,1
+IND0009,Male,1186246,0,440,4.4,Textiles,55,29,1,13.3,0,1,3,0,PhD,Tier 3,7.0,Service,5,1
+IND0010,Female,92722,0,403,2.6,Food & Beverage,44,27,2,19.4,1,1,5,2,MBA,Tier 1,1.8,Product,3,0
+IND0011,Male,164455,1,329,9.8,Manufacturing,63,30,3,7.4,0,0,4,1,Post-Graduate,Tier 2,3.8,Service,4,0
+IND0012,Female,45620,0,274,1.3,Manufacturing,35,45,0,16.1,1,0,4,5,MBA,Tier 1,0.7,Service,3,0
+IND0013,Female,81610,0,206,10.7,Finance,56,28,2,22.9,1,0,3,2,Graduate,Tier 1,0.0,Service,3,0
+IND0014,Male,412242,1,531,6.8,Education,47,27,3,21.2,0,0,3,0,Post-Graduate,Tier 3,10.6,Product,5,0
+IND0015,Male,2430366,1,189,7.3,Consulting,49,21,0,29.5,0,0,3,0,MBA,Tier 2,5.1,Service,7,1
+IND0016,Male,530503,1,445,4.2,Healthcare,59,32,1,25.5,0,0,1,1,MBA,Tier 1,7.7,Service,5,1
+IND0017,Male,414065,1,580,6.6,Technology,39,39,1,17.1,0,0,2,1,Post-Graduate,Tier 2,0.3,Service,4,0
+IND0018,Male,382840,0,425,12.4,Technology,50,32,2,23.5,0,0,1,0,PhD,Tier 2,7.6,Product,7,0
+IND0019,Female,32244,0,279,6.4,Food & Beverage,51,35,1,14.3,1,0,3,2,PhD,Tier 1,6.1,Service,4,0
+IND0020,Female,55536,0,277,8.5,Retail,29,37,0,8.7,1,0,4,4,Post-Graduate,Tier 2,5.2,Service,1,0
+IND0021,Male,98609,0,442,8.1,Education,59,33,1,25.1,0,0,2,0,MBA,Tier 1,1.4,Service,2,0
+IND0022,Female,249405,0,490,7.0,Real Estate,56,38,0,4.0,1,0,3,1,Post-Graduate,Tier 1,4.7,Service,1,1
+IND0023,Female,128331,0,188,1.1,Real Estate,42,26,2,17.9,1,0,3,3,Graduate,Tier 3,3.2,Service,6,0
+IND0024,Male,2268800,1,422,6.4,Technology,67,33,0,7.2,0,0,5,1,MBA,Tier 2,7.0,Product,6,1
+IND0025,Female,237416,1,216,2.9,Education,43,21,0,6.7,0,1,2,0,Graduate,Tier 2,9.5,Service,5,0
+IND0026,Male,283384,1,121,6.2,Real Estate,50,39,1,8.6,0,0,3,0,Post-Graduate,Tier 1,7.9,Product,8,0
+IND0027,Female,35501,1,111,3.4,Retail,40,43,1,11.1,0,1,3,5,MBA,Tier 3,1.9,Product,6,1
+IND0028,Male,322844,0,395,6.9,Consulting,64,21,0,8.4,0,0,2,0,Graduate,Tier 2,4.8,Product,6,1
+IND0029,Male,446908,1,386,10.1,Finance,37,42,2,17.3,0,0,4,0,Post-Graduate,Tier 1,5.1,Product,1,1
+IND0030,Male,269187,0,297,3.5,Finance,40,25,0,21.6,0,0,2,0,Post-Graduate,Tier 2,3.0,Service,2,0
+IND0031,Male,368000,0,393,8.1,Technology,48,21,1,19.2,0,0,1,0,Post-Graduate,Tier 1,7.6,Service,3,0
+IND0032,Male,1844394,0,625,12.2,Consulting,58,33,0,17.6,0,1,2,0,MBA,Tier 2,5.7,Product,3,1
+IND0033,Male,469734,0,77,7.2,Healthcare,52,39,0,11.3,0,0,2,1,MBA,Tier 1,11.1,Service,7,0
+IND0034,Male,685097,1,143,5.7,Technology,54,35,1,12.1,0,0,1,0,Post-Graduate,Tier 2,11.0,Service,5,0
+IND0035,Male,255736,1,223,5.9,Food & Beverage,68,33,1,17.5,0,0,3,1,MBA,Tier 2,0.0,Service,6,0
+IND0036,Male,330802,0,449,13.7,Retail,58,22,1,17.4,1,0,1,1,Graduate,Tier 1,7.1,Product,5,0
+IND0037,Female,60597,0,361,3.0,Education,56,38,2,11.3,0,0,3,2,Post-Graduate,Tier 1,6.5,Service,5,0
+IND0038,Female,64010,0,255,6.0,Textiles,30,35,0,20.0,1,0,5,1,High School,Tier 3,1.7,Both,4,0
+IND0039,Male,1351022,0,407,6.4,Consulting,47,32,3,7.7,0,0,1,0,Post-Graduate,Tier 1,5.9,Product,7,1
+IND0040,Male,89166,1,367,8.8,Technology,60,38,2,10.1,0,1,3,1,Graduate,Tier 2,8.2,Service,4,0
+IND0041,Male,593539,1,377,10.0,Finance,47,39,0,5.7,0,0,3,0,High School,Tier 2,8.3,Both,5,1
+IND0042,Female,150775,0,203,4.8,Finance,46,33,0,14.4,1,0,3,1,Graduate,Tier 1,0.3,Service,2,1
+IND0043,Male,799517,0,514,3.0,Retail,52,38,2,14.4,0,0,2,1,Graduate,Tier 1,10.5,Product,8,1
+IND0044,Male,437611,1,389,8.2,Consulting,57,44,0,17.3,1,0,2,1,MBA,Tier 3,3.8,Product,3,1
+IND0045,Female,714197,0,200,2.9,Retail,37,24,1,26.7,0,1,4,1,Graduate,Tier 2,2.8,Product,3,1
+IND0046,Male,234388,0,539,9.0,Consulting,48,33,1,18.1,0,0,1,0,Graduate,Tier 1,8.6,Product,7,0
+IND0047,Male,160828,0,330,9.1,Technology,58,31,2,12.1,0,0,4,0,MBA,Tier 1,5.8,Product,8,0
+IND0048,Male,949339,1,343,7.5,Technology,33,27,1,27.5,0,0,3,1,Post-Graduate,Tier 2,5.7,Service,2,1
+IND0049,Male,484534,1,245,4.0,Real Estate,53,28,1,22.5,0,0,2,0,Graduate,Tier 3,4.5,Service,7,1
+IND0050,Female,169803,0,306,3.4,Technology,69,27,1,23.1,0,0,4,1,MBA,Tier 2,8.9,Service,5,0
+IND0051,Female,41382,0,258,6.0,Retail,66,45,0,12.1,1,0,3,2,High School,Tier 1,5.8,Service,2,0
+IND0052,Male,194403,1,522,2.4,Manufacturing,58,33,1,23.7,0,0,4,2,Graduate,Tier 1,2.9,Service,5,1
+IND0053,Female,101734,1,429,7.9,Textiles,60,36,0,14.5,1,0,1,2,MBA,Tier 1,7.7,Service,2,1
+IND0054,Male,825950,1,475,12.4,Finance,50,46,1,5.9,0,0,3,2,Post-Graduate,Tier 2,5.7,Service,2,1
+IND0055,Male,2452498,1,448,9.5,Manufacturing,61,35,1,13.6,0,0,4,0,High School,Tier 2,6.2,Product,5,1
+IND0056,Female,72635,1,298,6.8,Food & Beverage,38,32,2,21.2,0,0,5,4,High School,Tier 1,3.6,Service,3,1
+IND0057,Female,68523,0,385,9.4,Education,61,33,0,7.1,0,1,2,2,MBA,Tier 2,0.0,Service,7,1
+IND0058,Female,202915,1,274,8.0,Food & Beverage,30,39,0,14.3,0,1,3,3,MBA,Tier 2,7.3,Product,1,1
+IND0059,Female,36365,1,346,3.6,Manufacturing,54,29,0,21.5,0,1,4,1,Graduate,Tier 2,4.7,Product,1,1
+IND0060,Male,1390471,0,562,3.7,Finance,54,31,2,14.6,0,0,4,0,Post-Graduate,Tier 1,0.1,Service,3,1
+IND0061,Female,45615,0,168,2.6,Retail,78,33,1,15.3,0,0,4,1,Graduate,Tier 1,5.5,Service,6,0
+IND0062,Male,812441,1,497,4.7,Retail,47,28,2,21.8,0,0,3,1,MBA,Tier 2,5.9,Service,7,1
+IND0063,Female,53892,0,369,5.3,Consulting,32,44,0,21.6,1,0,4,2,Post-Graduate,Tier 1,2.6,Both,2,0
+IND0064,Male,293306,0,632,4.2,Real Estate,54,37,0,26.5,0,0,2,0,Post-Graduate,Tier 1,7.3,Service,3,0
+IND0065,Female,75606,1,140,3.7,Finance,63,41,1,14.0,0,0,4,0,Graduate,Tier 1,3.1,Both,3,1
+IND0066,Female,125693,0,378,1.5,Healthcare,47,30,0,20.1,1,0,2,2,Post-Graduate,Tier 2,5.8,Service,5,1
+IND0067,Male,770900,1,411,5.0,Technology,50,32,1,18.9,0,0,2,0,Graduate,Tier 2,0.0,Service,6,0
+IND0068,Female,141059,0,306,10.9,Retail,56,37,0,15.9,1,1,1,1,Graduate,Tier 2,0.9,Service,4,0
+IND0069,Male,341746,1,410,1.4,Finance,54,21,2,10.0,0,0,1,1,High School,Tier 3,6.3,Service,7,0
+IND0070,Female,59209,0,159,2.0,Retail,53,21,2,16.2,1,0,4,1,Graduate,Tier 2,2.7,Product,1,0
+IND0071,Female,113094,0,241,8.2,Education,52,31,1,20.1,1,0,2,3,Graduate,Tier 1,5.9,Product,1,0
+IND0072,Male,218056,1,198,7.6,Technology,54,33,1,12.2,0,1,5,1,MBA,Tier 1,0.0,Service,3,0
+IND0073,Female,21002,0,333,0.0,Education,42,37,2,8.2,1,1,2,1,MBA,Tier 2,3.9,Service,6,0
+IND0074,Male,213291,1,294,10.0,Finance,56,44,1,22.0,0,0,2,0,Post-Graduate,Tier 1,6.0,Product,9,1
+IND0075,Male,3740883,0,531,6.2,Manufacturing,48,24,0,8.1,0,0,3,0,MBA,Tier 1,5.1,Service,3,1
+IND0076,Male,141530,0,489,6.5,Education,50,36,1,14.2,0,0,2,1,Graduate,Tier 3,5.5,Service,6,0
+IND0077,Female,63553,1,167,5.2,Manufacturing,56,34,0,24.2,0,0,3,2,Post-Graduate,Tier 2,7.5,Service,3,1
+IND0078,Male,529109,1,322,7.7,Finance,53,38,1,30.3,0,0,3,1,MBA,Tier 2,0.0,Both,4,1
+IND0079,Male,382160,1,508,6.8,Technology,47,28,1,18.9,0,0,3,0,PhD,Tier 2,7.4,Product,2,0
+IND0080,Female,560344,1,243,7.7,Consulting,47,35,0,11.9,1,0,4,1,Post-Graduate,Tier 2,1.4,Service,5,0
+IND0081,Male,195845,0,380,6.0,Finance,41,25,2,27.2,1,0,1,0,Graduate,Tier 1,10.1,Service,6,1
+IND0082,Male,534968,1,222,11.0,Food & Beverage,31,22,2,8.7,1,0,1,2,Graduate,Tier 1,5.3,Product,2,1
+IND0083,Female,204640,0,107,8.6,Food & Beverage,37,30,1,18.7,1,1,2,4,PhD,Tier 2,8.2,Service,3,0
+IND0084,Female,35573,0,434,0.0,Retail,49,28,1,13.5,1,1,5,4,Post-Graduate,Tier 1,2.1,Service,1,0
+IND0085,Female,219961,1,217,8.4,Food & Beverage,49,30,2,6.2,1,0,5,2,Post-Graduate,Tier 1,7.8,Service,5,0
+IND0086,Female,196890,0,156,8.0,Textiles,41,46,0,15.0,1,0,5,4,MBA,Tier 2,2.0,Service,4,0
+IND0087,Female,95742,0,260,6.9,Retail,62,38,0,24.2,0,0,3,1,Graduate,Tier 2,6.9,Both,4,0
+IND0088,Male,5000000,1,482,0.4,Consulting,61,35,1,29.2,0,0,1,1,Post-Graduate,Tier 2,5.0,Product,3,1
+IND0089,Male,635143,1,575,13.3,Consulting,54,36,2,10.5,0,0,2,0,PhD,Tier 1,6.9,Product,2,1
+IND0090,Female,128671,0,367,5.8,Education,45,39,1,4.8,0,0,3,4,Graduate,Tier 1,6.3,Product,3,0
+IND0091,Female,93020,0,209,2.0,Food & Beverage,44,39,0,12.0,0,0,5,5,MBA,Tier 1,6.8,Product,2,0
+IND0092,Female,205644,1,379,4.4,Retail,63,37,1,26.0,0,1,2,2,MBA,Tier 3,5.6,Product,5,0
+IND0093,Male,585071,1,444,3.5,Finance,47,21,2,13.0,0,0,3,1,Graduate,Tier 2,5.5,Service,3,1
+IND0094,Male,461509,0,331,10.9,Consulting,58,32,0,3.8,0,0,1,1,MBA,Tier 1,7.7,Product,5,1
+IND0095,Female,44742,0,396,6.3,Retail,51,30,0,19.0,1,1,4,1,MBA,Tier 2,0.4,Service,6,0
+IND0096,Female,115945,0,334,0.0,Healthcare,52,39,1,8.9,1,0,4,0,Graduate,Tier 2,2.4,Service,3,0
+IND0097,Male,964723,1,559,6.8,Education,59,41,1,26.8,0,0,3,0,PhD,Tier 2,6.4,Service,2,1
+IND0098,Female,22686,0,188,5.1,Consulting,37,37,3,10.4,0,0,3,2,Post-Graduate,Tier 1,0.4,Both,4,0
+IND0099,Female,22992,0,286,4.4,Food & Beverage,56,40,0,10.2,1,0,3,2,MBA,Tier 3,8.6,Service,5,0
+IND0100,Female,176367,0,240,10.1,Finance,62,40,1,4.6,1,0,5,3,Post-Graduate,Tier 3,7.4,Service,3,0
+IND0101,Male,604886,0,414,4.5,Manufacturing,47,42,1,18.3,0,0,1,2,Graduate,Tier 3,8.0,Both,5,0
+IND0102,Male,189454,1,309,1.0,Real Estate,39,29,1,24.1,0,0,4,0,MBA,Tier 3,3.9,Service,7,1
+IND0103,Male,71884,0,300,1.8,Manufacturing,49,30,2,28.2,0,0,3,0,MBA,Tier 1,8.2,Service,7,1
+IND0104,Female,226282,0,251,1.9,Retail,43,34,1,11.2,1,0,4,3,Graduate,Tier 1,6.0,Service,6,0
+IND0105,Male,753797,0,396,8.0,Technology,59,32,0,19.9,0,0,2,0,Post-Graduate,Tier 1,7.2,Product,7,0
+IND0106,Male,1019927,1,508,9.6,Consulting,55,33,1,14.3,0,0,1,0,High School,Tier 1,4.0,Both,6,1
+IND0107,Male,171830,1,338,6.8,Healthcare,50,21,3,20.5,1,0,1,0,MBA,Tier 1,9.1,Service,5,1
+IND0108,Male,1094609,0,433,9.4,Finance,52,35,1,23.3,0,0,4,0,MBA,Tier 3,4.1,Both,6,1
+IND0109,Male,332921,1,127,6.2,Manufacturing,47,21,0,13.2,0,0,1,0,Graduate,Tier 2,7.0,Service,6,1
+IND0110,Male,37843,1,687,2.4,Education,65,22,2,21.4,0,1,4,0,MBA,Tier 2,3.6,Product,3,0
+IND0111,Male,210969,1,361,6.7,Real Estate,60,25,0,14.1,0,0,4,1,Post-Graduate,Tier 2,8.2,Product,2,1
+IND0112,Female,144261,1,112,2.3,Finance,57,24,0,12.6,1,1,3,1,Post-Graduate,Tier 1,5.2,Service,2,0
+IND0113,Male,231582,0,369,3.8,Manufacturing,51,37,1,20.5,0,0,4,0,Post-Graduate,Tier 1,9.4,Service,4,0
+IND0114,Female,39001,1,124,5.0,Healthcare,56,26,3,8.7,1,0,5,1,Graduate,Tier 2,4.1,Service,2,0
+IND0115,Male,657347,0,492,2.9,Food & Beverage,70,30,0,12.9,1,1,4,2,Post-Graduate,Tier 2,4.8,Service,7,0
+IND0116,Male,51750,1,350,5.9,Food & Beverage,63,31,1,25.6,1,0,4,0,MBA,Tier 2,0.6,Both,7,0
+IND0117,Female,39104,0,303,0.0,Manufacturing,57,24,0,15.4,0,0,3,3,Post-Graduate,Tier 2,0.0,Service,1,0
+IND0118,Male,194527,1,389,8.6,Manufacturing,56,31,1,27.6,0,1,1,2,MBA,Tier 2,7.2,Product,5,0
+IND0119,Male,757350,1,485,9.0,Real Estate,56,39,3,13.5,0,0,4,0,MBA,Tier 1,14.2,Product,4,0
+IND0120,Female,95786,0,381,7.8,Food & Beverage,64,34,0,8.3,1,0,3,2,MBA,Tier 1,5.0,Service,1,0
+IND0121,Female,299741,1,243,12.0,Real Estate,48,36,2,15.2,1,1,3,1,MBA,Tier 2,9.4,Service,1,1
+IND0122,Male,116133,1,576,5.3,Manufacturing,68,35,0,15.4,0,0,5,0,Post-Graduate,Tier 1,4.2,Both,3,0
+IND0123,Female,204342,1,219,3.8,Food & Beverage,72,26,0,14.5,1,0,4,3,MBA,Tier 2,5.7,Service,2,0
+IND0124,Male,1378491,0,245,4.7,Finance,43,31,1,33.5,0,0,1,1,Post-Graduate,Tier 2,3.2,Product,1,1
+IND0125,Male,1819370,0,247,0.7,Healthcare,65,37,2,15.3,0,0,1,1,Graduate,Tier 1,5.4,Service,3,1
+IND0126,Female,162045,0,71,9.7,Consulting,50,44,1,17.8,0,0,4,1,Graduate,Tier 1,0.0,Product,1,1
+IND0127,Male,316346,1,318,3.8,Consulting,52,28,1,20.5,0,0,1,0,MBA,Tier 2,8.7,Service,9,0
+IND0128,Male,591977,1,337,6.0,Technology,45,25,1,17.9,0,0,4,0,Graduate,Tier 3,8.8,Service,6,1
+IND0129,Female,24105,0,377,2.8,Retail,54,32,1,14.2,1,0,2,4,MBA,Tier 1,1.9,Service,4,0
+IND0130,Male,428211,0,557,5.7,Food & Beverage,49,42,1,20.9,0,1,2,1,Graduate,Tier 1,0.8,Both,7,0
+IND0131,Female,86780,0,337,8.3,Technology,66,36,1,23.5,1,0,4,2,Graduate,Tier 1,1.0,Service,7,1
+IND0132,Female,154195,1,431,2.6,Technology,38,22,0,29.8,1,0,1,0,MBA,Tier 2,4.1,Both,4,1
+IND0133,Male,557702,1,323,10.9,Healthcare,38,29,0,8.0,0,1,5,0,Graduate,Tier 1,2.6,Both,2,1
+IND0134,Male,155096,0,386,8.4,Manufacturing,51,34,0,11.2,1,0,3,0,High School,Tier 1,6.4,Product,3,0
+IND0135,Male,381626,0,319,0.4,Technology,80,22,3,12.7,0,0,2,0,Post-Graduate,Tier 2,2.6,Service,7,1
+IND0136,Female,197182,0,204,2.6,Food & Beverage,63,35,1,14.2,1,1,3,3,Graduate,Tier 1,6.4,Service,2,0
+IND0137,Female,304601,0,347,2.1,Healthcare,29,35,1,12.8,0,0,2,1,High School,Tier 2,4.5,Service,6,1
+IND0138,Female,90281,0,191,6.7,Healthcare,43,34,0,11.2,1,1,3,1,MBA,Tier 1,12.4,Service,3,0
+IND0139,Female,138374,1,252,0.1,Real Estate,36,27,0,8.9,0,1,4,2,MBA,Tier 3,2.0,Product,5,0
+IND0140,Female,68526,0,447,3.7,Textiles,64,49,1,10.3,1,0,2,2,Post-Graduate,Tier 3,3.1,Service,2,1
+IND0141,Female,138019,1,315,7.0,Finance,43,30,1,8.7,0,1,2,2,Graduate,Tier 1,5.6,Product,3,1
+IND0142,Male,1105255,1,646,2.3,Consulting,60,31,1,14.5,0,0,4,0,MBA,Tier 2,4.0,Service,2,1
+IND0143,Female,16211,0,175,3.2,Healthcare,42,34,0,16.6,1,1,5,3,Graduate,Tier 1,1.7,Service,3,0
+IND0144,Male,1409073,1,343,8.9,Technology,52,43,1,15.7,0,0,3,1,Post-Graduate,Tier 1,8.3,Product,11,1
+IND0145,Female,89406,1,284,2.8,Education,79,35,2,20.7,1,1,4,0,Post-Graduate,Tier 2,0.0,Service,3,0
+IND0146,Male,621829,1,403,9.3,Consulting,45,39,0,21.1,0,0,2,0,PhD,Tier 2,4.3,Service,6,1
+IND0147,Male,3547353,1,285,6.1,Finance,53,31,1,10.9,0,0,4,0,MBA,Tier 3,1.5,Product,3,1
+IND0148,Female,48396,0,191,4.8,Food & Beverage,44,49,0,8.1,1,0,3,1,MBA,Tier 2,3.6,Service,4,0
+IND0149,Male,194706,1,411,4.2,Technology,43,33,1,17.9,0,0,2,0,Post-Graduate,Tier 1,0.0,Service,3,1
+IND0150,Male,713271,0,265,4.2,Healthcare,61,29,2,16.5,0,0,3,0,MBA,Tier 2,4.6,Product,3,0
+IND0151,Female,145376,0,313,8.5,Technology,45,38,0,17.0,1,0,2,0,Post-Graduate,Tier 1,3.0,Service,2,0
+IND0152,Male,435693,0,544,0.0,Technology,59,40,2,17.3,0,0,4,0,MBA,Tier 1,6.3,Product,4,1
+IND0153,Male,672581,0,500,11.7,Technology,46,32,0,15.7,0,0,2,0,Post-Graduate,Tier 2,2.2,Both,4,0
+IND0154,Female,9918,0,156,7.0,Healthcare,55,36,1,19.8,1,0,4,2,Post-Graduate,Tier 2,3.3,Product,6,0
+IND0155,Male,205514,1,547,4.7,Healthcare,57,39,2,19.8,1,0,1,1,Post-Graduate,Tier 1,7.5,Service,5,1
+IND0156,Male,1412157,1,395,9.4,Finance,54,33,1,26.0,0,0,2,0,Graduate,Tier 1,1.8,Product,3,1
+IND0157,Male,474269,1,258,6.8,Technology,55,26,0,22.8,1,0,1,0,Graduate,Tier 1,11.6,Product,3,1
+IND0158,Female,58564,0,126,8.5,Education,48,35,1,15.5,0,0,3,2,Post-Graduate,Tier 1,7.5,Both,2,0
+IND0159,Male,2701484,1,504,9.0,Finance,63,32,1,19.2,1,0,2,1,Post-Graduate,Tier 2,5.3,Service,6,1
+IND0160,Female,26074,0,122,4.2,Healthcare,55,41,0,12.5,1,1,5,2,Graduate,Tier 1,2.0,Product,1,0
+IND0161,Male,1074284,0,334,5.1,Manufacturing,58,24,2,24.9,0,0,4,1,Post-Graduate,Tier 1,7.1,Product,5,1
+IND0162,Male,339243,1,471,10.1,Manufacturing,47,42,2,17.1,0,1,2,0,Post-Graduate,Tier 3,6.9,Service,8,1
+IND0163,Male,327317,1,271,5.3,Food & Beverage,49,35,2,5.7,0,1,3,1,Post-Graduate,Tier 2,2.4,Service,4,0
+IND0164,Female,36331,0,283,1.9,Real Estate,51,44,2,17.1,1,0,2,4,Post-Graduate,Tier 1,6.2,Product,4,0
+IND0165,Female,42360,0,129,3.8,Education,49,40,0,16.1,1,0,4,3,High School,Tier 1,4.5,Product,5,0
+IND0166,Female,161510,1,440,0.0,Food & Beverage,47,32,1,13.0,1,1,4,4,MBA,Tier 2,4.1,Service,4,1
+IND0167,Female,164796,1,246,0.3,Manufacturing,37,32,0,22.3,0,1,4,1,MBA,Tier 1,6.0,Service,6,0
+IND0168,Female,299305,1,310,4.1,Food & Beverage,63,36,0,13.2,1,1,4,3,MBA,Tier 3,5.7,Product,5,1
+IND0169,Male,972570,0,333,3.9,Manufacturing,44,32,0,15.0,1,0,2,3,MBA,Tier 2,4.1,Service,10,1
+IND0170,Female,305081,0,277,6.0,Textiles,49,31,1,20.7,1,1,4,2,Graduate,Tier 1,7.4,Service,3,0
+IND0171,Female,73378,1,255,4.5,Manufacturing,41,30,1,19.3,0,0,4,1,MBA,Tier 3,2.9,Product,2,0
+IND0172,Male,1099194,0,296,9.8,Technology,49,36,1,16.2,1,1,5,0,Graduate,Tier 2,5.2,Service,2,1
+IND0173,Female,78641,0,147,1.1,Retail,42,30,0,14.7,1,1,5,1,Post-Graduate,Tier 2,4.2,Product,2,0
+IND0174,Female,252523,0,416,8.2,Textiles,65,22,1,15.5,1,1,5,0,Graduate,Tier 3,0.0,Service,3,0
+IND0175,Male,127199,1,231,13.2,Finance,67,25,1,24.8,0,0,4,0,MBA,Tier 1,4.8,Service,6,0
+IND0176,Female,34393,1,78,7.1,Food & Beverage,44,44,1,15.2,1,0,4,4,Graduate,Tier 2,1.3,Product,1,0
+IND0177,Male,492803,1,415,8.2,Finance,53,33,1,16.2,0,0,3,0,MBA,Tier 2,0.5,Both,5,1
+IND0178,Female,67160,0,206,12.0,Education,57,34,1,10.6,1,0,3,0,Graduate,Tier 2,4.9,Product,3,1
+IND0179,Male,339719,0,573,10.7,Manufacturing,60,41,2,17.4,0,0,3,0,Post-Graduate,Tier 3,3.7,Both,4,0
+IND0180,Female,71046,1,352,3.8,Education,40,34,0,18.8,0,0,5,2,MBA,Tier 2,5.5,Service,3,1
+IND0181,Female,138586,0,258,4.4,Real Estate,61,40,0,19.8,1,1,4,1,MBA,Tier 2,2.7,Product,6,0
+IND0182,Male,925779,1,394,10.3,Real Estate,66,27,1,11.5,0,0,2,0,High School,Tier 2,2.0,Product,5,1
+IND0183,Female,239697,1,349,2.8,Retail,46,32,1,15.9,1,0,5,0,MBA,Tier 2,4.2,Service,4,1
+IND0184,Female,84332,0,259,6.4,Retail,36,26,0,13.2,1,1,4,2,Graduate,Tier 1,6.6,Service,1,0
+IND0185,Male,227479,1,347,9.0,Education,50,40,2,20.6,0,0,5,2,PhD,Tier 1,7.3,Service,7,1
+IND0186,Male,214327,0,560,6.7,Technology,59,34,0,20.3,0,0,2,2,PhD,Tier 2,0.5,Service,7,1
+IND0187,Female,303388,0,328,6.8,Real Estate,62,34,1,12.5,1,0,3,0,Post-Graduate,Tier 3,4.3,Service,1,1
+IND0188,Female,226016,0,466,4.5,Finance,50,32,1,11.5,1,0,5,2,MBA,Tier 1,0.0,Product,2,0
+IND0189,Female,284344,0,302,4.4,Manufacturing,66,42,0,17.9,1,0,3,2,MBA,Tier 2,0.0,Service,3,0
+IND0190,Female,45288,0,327,7.0,Education,46,40,1,16.3,0,1,4,1,High School,Tier 2,1.8,Product,1,0
+IND0191,Male,765537,1,248,14.9,Manufacturing,49,27,1,17.3,0,0,2,1,Graduate,Tier 1,5.5,Product,5,1
+IND0192,Male,1280593,0,257,5.4,Finance,48,35,3,22.9,0,1,3,1,MBA,Tier 3,5.8,Service,9,1
+IND0193,Female,60938,0,475,2.2,Technology,41,36,0,4.6,1,1,5,0,MBA,Tier 2,9.4,Service,1,0
+IND0194,Male,425279,1,454,8.5,Manufacturing,61,40,1,17.0,0,1,2,0,MBA,Tier 1,7.2,Both,4,1
+IND0195,Male,71607,1,485,11.8,Food & Beverage,69,39,3,11.8,0,0,4,2,Post-Graduate,Tier 1,7.0,Product,2,1
+IND0196,Male,186453,0,458,9.3,Education,45,28,1,13.7,1,0,3,0,Graduate,Tier 1,7.1,Product,3,1
+IND0197,Female,28557,0,323,4.4,Manufacturing,31,29,1,25.2,1,0,5,1,Post-Graduate,Tier 3,3.1,Service,4,0
+IND0198,Male,209403,1,399,4.8,Manufacturing,64,35,3,16.6,1,0,2,0,Graduate,Tier 2,4.1,Service,3,0
+IND0199,Male,609278,1,216,3.4,Technology,67,22,0,11.1,0,0,2,0,PhD,Tier 1,8.8,Service,3,1
+IND0200,Female,76594,0,359,5.8,Education,32,45,0,26.2,1,0,5,0,Graduate,Tier 3,6.6,Product,4,0
+IND0201,Female,145000,0,214,1.6,Real Estate,43,36,0,10.2,1,0,3,2,MBA,Tier 1,3.0,Product,3,0
+IND0202,Male,80894,0,482,7.3,Food & Beverage,54,34,1,11.3,0,0,2,0,Graduate,Tier 3,7.7,Service,3,1
+IND0203,Male,475786,1,378,5.0,Manufacturing,49,30,2,26.2,0,0,2,4,Graduate,Tier 2,5.0,Product,6,1
+IND0204,Male,461718,1,452,4.4,Textiles,55,33,1,21.1,0,0,3,1,Post-Graduate,Tier 1,10.3,Product,4,0
+IND0205,Male,472017,0,446,6.6,Education,45,37,1,15.0,0,0,5,0,PhD,Tier 1,3.2,Both,4,0
+IND0206,Male,413948,0,335,4.4,Finance,60,24,0,20.0,0,0,3,0,MBA,Tier 2,4.7,Both,5,1
+IND0207,Female,27602,1,97,3.3,Education,55,45,1,14.2,1,1,4,1,Post-Graduate,Tier 1,2.1,Service,2,1
+IND0208,Female,95939,0,229,5.0,Finance,43,32,1,5.8,1,1,3,1,MBA,Tier 2,3.5,Service,2,0
+IND0209,Male,73126,1,376,6.9,Food & Beverage,46,42,0,18.3,0,0,1,2,MBA,Tier 1,1.9,Both,7,1
+IND0210,Male,97092,1,313,9.0,Manufacturing,68,32,1,21.5,0,0,1,0,MBA,Tier 2,8.5,Both,4,0
+IND0211,Female,228869,0,414,3.8,Retail,57,29,1,16.2,0,0,4,3,Post-Graduate,Tier 2,0.1,Product,3,0
+IND0212,Male,119264,1,418,5.0,Manufacturing,54,34,1,25.6,0,0,3,1,Post-Graduate,Tier 1,4.6,Both,6,1
+IND0213,Male,199837,1,424,12.8,Finance,65,25,3,19.0,0,0,3,0,Graduate,Tier 1,7.1,Both,3,1
+IND0214,Male,163337,1,378,9.9,Retail,44,30,0,29.8,0,0,1,1,Post-Graduate,Tier 3,7.0,Service,4,0
+IND0215,Male,899682,1,461,5.5,Manufacturing,57,36,1,22.6,0,0,4,1,PhD,Tier 2,0.7,Both,5,0
+IND0216,Female,55093,0,329,4.1,Food & Beverage,30,41,1,20.0,1,1,3,1,Post-Graduate,Tier 2,5.7,Service,3,0
+IND0217,Female,168292,0,255,1.2,Food & Beverage,53,26,0,13.4,1,1,1,2,MBA,Tier 2,5.9,Product,3,0
+IND0218,Male,344060,0,420,3.2,Technology,37,33,0,20.8,0,0,2,0,Post-Graduate,Tier 1,8.6,Service,8,1
+IND0219,Male,1413706,1,326,10.9,Consulting,54,31,2,7.5,1,0,4,1,Post-Graduate,Tier 1,2.0,Service,4,1
+IND0220,Female,171733,0,355,0.4,Consulting,55,42,1,15.5,0,1,4,0,Post-Graduate,Tier 3,6.0,Service,3,0
+IND0221,Male,212353,1,509,7.0,Technology,58,37,0,22.6,0,0,4,0,MBA,Tier 1,7.5,Service,9,1
+IND0222,Male,157978,1,395,4.5,Real Estate,53,27,0,23.0,0,0,4,2,MBA,Tier 3,7.7,Service,7,0
+IND0223,Male,979764,1,453,8.2,Finance,58,21,0,26.3,1,0,4,0,Graduate,Tier 3,6.4,Product,6,1
+IND0224,Female,243416,0,402,2.6,Retail,39,28,2,13.2,1,0,2,1,PhD,Tier 1,8.0,Product,3,0
+IND0225,Female,189884,1,346,10.8,Manufacturing,49,36,1,3.1,1,1,4,1,MBA,Tier 2,0.0,Service,6,0
+IND0226,Female,421709,1,113,3.3,Manufacturing,36,47,0,17.1,0,1,1,2,MBA,Tier 2,2.9,Both,1,1
+IND0227,Male,667621,1,464,8.5,Consulting,54,27,2,9.8,0,0,3,1,Post-Graduate,Tier 1,2.9,Product,3,1
+IND0228,Male,97914,1,348,4.8,Education,62,29,0,11.5,0,0,5,1,High School,Tier 1,6.5,Service,3,0
+IND0229,Female,15990,0,305,5.9,Food & Beverage,57,37,1,12.8,0,0,2,0,MBA,Tier 1,0.1,Both,4,1
+IND0230,Male,1011742,0,366,10.8,Manufacturing,57,30,1,29.4,0,1,1,1,Post-Graduate,Tier 2,1.6,Product,3,1
+IND0231,Female,51194,0,219,4.0,Retail,55,25,0,17.3,1,1,2,5,MBA,Tier 2,0.0,Service,4,0
+IND0232,Male,2810522,1,295,10.6,Education,65,41,0,18.3,0,0,2,2,PhD,Tier 1,4.5,Service,5,1
+IND0233,Female,283803,0,209,5.3,Food & Beverage,55,32,0,13.6,1,1,5,3,High School,Tier 2,3.5,Service,6,0
+IND0234,Female,110969,0,183,11.1,Healthcare,53,34,3,17.0,1,1,2,3,Post-Graduate,Tier 2,2.2,Product,1,1
+IND0235,Female,190277,0,331,3.7,Finance,41,35,0,8.1,0,1,5,2,Graduate,Tier 1,5.1,Service,2,1
+IND0236,Male,229063,0,510,8.6,Real Estate,42,35,1,12.7,1,0,1,0,Post-Graduate,Tier 3,4.7,Product,4,1
+IND0237,Male,389927,0,592,4.8,Technology,40,32,1,14.8,0,0,1,0,Graduate,Tier 1,6.3,Service,4,1
+IND0238,Male,595572,1,148,8.3,Real Estate,55,36,0,25.0,0,0,4,0,Graduate,Tier 2,2.0,Product,6,1
+IND0239,Female,76086,0,160,5.9,Education,55,22,1,11.9,0,1,3,3,Graduate,Tier 2,5.5,Product,2,0
+IND0240,Male,1001182,1,546,6.1,Education,58,39,0,31.8,0,0,3,2,Graduate,Tier 2,4.5,Product,4,1
+IND0241,Male,358315,0,594,8.7,Finance,71,44,1,13.5,0,0,4,1,MBA,Tier 1,6.4,Both,3,1
+IND0242,Female,86412,1,195,0.9,Real Estate,52,32,0,6.6,1,1,1,5,Post-Graduate,Tier 1,9.4,Service,6,0
+IND0243,Male,865750,1,467,1.1,Textiles,69,37,1,4.8,0,0,1,1,Graduate,Tier 1,0.0,Service,5,0
+IND0244,Male,102931,1,438,2.0,Technology,55,39,1,16.7,1,0,3,1,Post-Graduate,Tier 3,0.5,Product,2,1
+IND0245,Female,99799,1,378,5.2,Consulting,42,33,0,11.2,0,0,4,2,Post-Graduate,Tier 2,6.4,Product,1,1
+IND0246,Male,459126,1,526,8.6,Manufacturing,44,31,1,20.7,0,0,5,1,MBA,Tier 2,7.8,Product,4,1
+IND0247,Male,271599,1,378,4.6,Technology,46,40,2,31.4,0,0,1,0,Graduate,Tier 3,3.5,Product,5,1
+IND0248,Female,51406,0,341,3.7,Education,32,42,1,7.9,1,0,3,0,Post-Graduate,Tier 3,7.1,Product,4,1
+IND0249,Male,1083675,1,366,4.7,Finance,60,24,2,28.6,0,0,4,0,MBA,Tier 2,4.9,Both,6,1
+IND0250,Female,91733,0,340,0.7,Retail,36,39,0,11.7,1,0,4,3,Post-Graduate,Tier 2,2.5,Service,2,0
+IND0251,Male,656113,0,273,10.7,Finance,42,41,1,24.4,0,0,3,0,Post-Graduate,Tier 2,1.4,Both,4,1
+IND0252,Male,388979,0,604,7.6,Consulting,54,35,0,19.6,1,0,3,0,Graduate,Tier 1,7.4,Product,4,0
+IND0253,Female,24960,0,357,5.9,Consulting,63,29,2,8.7,0,1,3,1,Post-Graduate,Tier 1,0.0,Both,1,1
+IND0254,Male,958673,1,259,10.9,Healthcare,48,33,1,5.2,0,0,1,0,Post-Graduate,Tier 2,8.3,Both,3,1
+IND0255,Female,67454,1,390,5.6,Food & Beverage,37,45,0,27.4,1,1,4,1,MBA,Tier 1,9.9,Both,4,0
+IND0256,Male,224427,1,368,7.5,Technology,51,23,0,20.0,0,0,2,0,Graduate,Tier 3,7.2,Product,5,0
+IND0257,Male,355850,1,307,7.7,Technology,49,21,2,20.5,0,0,3,0,MBA,Tier 1,1.9,Product,3,0
+IND0258,Male,539607,1,337,4.4,Manufacturing,54,35,1,36.9,1,0,4,0,Post-Graduate,Tier 1,16.0,Product,7,0
+IND0259,Female,67185,0,173,3.4,Food & Beverage,49,27,2,11.9,1,1,4,3,MBA,Tier 2,4.4,Product,5,0
+IND0260,Female,79369,0,387,6.1,Textiles,38,28,1,17.4,1,0,1,1,PhD,Tier 2,5.1,Product,2,0
+IND0261,Male,380131,1,470,5.8,Manufacturing,52,32,2,21.3,0,0,2,0,PhD,Tier 3,2.9,Both,5,0
+IND0262,Female,75396,1,254,5.8,Retail,52,39,1,10.4,0,1,3,0,Graduate,Tier 1,8.4,Service,5,1
+IND0263,Male,345774,1,385,6.6,Technology,54,32,2,14.2,1,0,2,0,Post-Graduate,Tier 2,6.4,Service,2,0
+IND0264,Female,157619,1,518,7.6,Textiles,55,37,1,21.4,1,1,4,4,Graduate,Tier 3,5.7,Product,3,0
+IND0265,Male,626663,1,51,1.3,Technology,46,27,1,16.9,1,0,4,0,Post-Graduate,Tier 1,9.1,Product,3,1
+IND0266,Female,73534,1,164,10.7,Finance,31,32,1,16.9,1,0,5,1,Post-Graduate,Tier 2,0.0,Product,4,0
+IND0267,Male,1320484,0,494,10.0,Finance,61,35,0,27.5,0,0,4,1,MBA,Tier 2,3.4,Service,6,1
+IND0268,Male,167221,1,312,4.9,Technology,49,38,1,24.3,0,0,2,0,Post-Graduate,Tier 1,6.3,Service,10,0
+IND0269,Male,903571,0,385,6.5,Finance,40,41,0,34.2,0,0,4,1,Post-Graduate,Tier 2,6.8,Service,2,1
+IND0270,Male,442543,1,442,8.2,Technology,55,32,0,17.4,1,0,4,0,High School,Tier 1,7.6,Service,7,1
+IND0271,Female,74524,1,300,7.9,Education,51,40,0,22.1,1,1,4,3,MBA,Tier 2,6.4,Service,1,1
+IND0272,Female,154497,1,179,6.4,Education,50,26,1,15.0,1,0,4,2,MBA,Tier 1,0.1,Service,6,1
+IND0273,Male,568472,1,510,3.9,Retail,63,33,1,20.5,0,0,2,0,PhD,Tier 2,5.9,Service,5,0
+IND0274,Female,235859,0,369,5.1,Education,45,31,0,21.8,0,0,3,0,High School,Tier 2,11.1,Both,4,1
+IND0275,Female,106055,0,245,4.6,Food & Beverage,57,37,1,25.8,0,1,3,3,Graduate,Tier 1,8.2,Service,2,0
+IND0276,Female,40030,1,316,5.5,Retail,46,39,0,17.1,0,0,3,4,MBA,Tier 1,1.1,Service,5,0
+IND0277,Male,630720,0,530,9.9,Technology,46,21,0,21.1,0,0,2,0,Graduate,Tier 2,3.7,Service,10,0
+IND0278,Male,274641,1,491,4.7,Technology,52,29,0,16.1,0,0,2,0,Graduate,Tier 1,11.8,Both,8,0
+IND0279,Female,134222,1,298,0.7,Real Estate,41,30,1,18.2,0,0,3,2,Post-Graduate,Tier 1,8.1,Service,5,1
+IND0280,Male,226129,0,513,7.9,Technology,56,30,1,17.0,1,0,3,0,Graduate,Tier 2,9.7,Product,2,1
+IND0281,Female,682216,1,370,6.5,Textiles,52,31,1,5.9,1,1,5,2,Graduate,Tier 1,0.3,Product,1,1
+IND0282,Female,64933,0,287,6.0,Healthcare,43,40,1,9.2,1,0,2,2,Graduate,Tier 1,4.4,Both,3,0
+IND0283,Male,76303,1,497,10.3,Technology,42,26,2,26.9,0,0,1,2,Graduate,Tier 2,6.9,Both,4,0
+IND0284,Female,177764,0,330,1.8,Retail,59,47,0,19.5,1,1,3,6,Graduate,Tier 1,4.7,Service,3,0
+IND0285,Female,190040,0,360,6.6,Food & Beverage,63,25,0,27.3,0,1,4,1,High School,Tier 1,8.3,Both,3,1
+IND0286,Male,842121,1,439,5.3,Textiles,55,44,1,22.3,0,0,1,0,Graduate,Tier 1,9.5,Both,7,1
+IND0287,Male,727423,0,575,7.9,Finance,39,25,2,30.3,1,1,3,1,Graduate,Tier 1,5.8,Product,7,0
+IND0288,Female,88839,0,254,5.2,Real Estate,60,31,0,31.1,1,1,5,4,MBA,Tier 1,5.4,Product,2,0
+IND0289,Male,1430976,1,533,7.5,Textiles,49,26,1,19.8,0,0,1,2,Post-Graduate,Tier 1,8.5,Service,8,1
+IND0290,Male,992938,1,211,8.6,Consulting,64,28,1,9.1,0,0,2,0,Graduate,Tier 1,2.7,Service,8,1
+IND0291,Female,93549,1,231,4.4,Healthcare,58,42,1,10.6,1,0,4,3,Graduate,Tier 3,0.0,Service,6,1
+IND0292,Female,132483,1,293,3.6,Food & Beverage,48,38,0,10.1,1,0,2,0,MBA,Tier 1,3.4,Both,4,0
+IND0293,Female,317852,1,178,5.4,Retail,49,44,1,16.2,0,0,4,1,Post-Graduate,Tier 1,7.1,Both,3,1
+IND0294,Female,226828,0,238,6.5,Retail,57,37,0,9.3,0,1,2,1,Post-Graduate,Tier 1,4.6,Both,3,0
+IND0295,Male,227702,1,275,7.4,Textiles,60,36,2,10.9,1,0,4,0,MBA,Tier 2,8.5,Product,5,0
+IND0296,Male,646576,1,556,8.7,Manufacturing,54,31,1,21.7,0,0,1,1,MBA,Tier 1,4.9,Product,4,1
+IND0297,Male,183107,0,356,5.9,Real Estate,48,41,1,8.9,1,0,1,1,Post-Graduate,Tier 3,6.2,Both,5,0
+IND0298,Female,399691,1,300,1.9,Retail,31,37,0,17.0,0,0,5,4,Graduate,Tier 1,5.4,Service,5,1
+IND0299,Female,115435,0,286,8.7,Real Estate,34,46,0,2.0,1,1,4,1,Post-Graduate,Tier 3,11.2,Service,2,0
+IND0300,Male,648965,1,619,4.5,Technology,57,25,0,22.3,0,0,3,0,MBA,Tier 3,5.0,Product,3,0
+IND0301,Male,240849,1,366,3.3,Retail,53,40,3,18.9,0,0,4,0,High School,Tier 1,4.9,Both,6,1
+IND0302,Male,378522,1,530,5.3,Healthcare,42,40,0,18.3,0,0,4,0,MBA,Tier 1,2.7,Product,2,0
+IND0303,Female,96686,1,400,9.1,Food & Beverage,34,26,2,15.1,0,0,3,3,Post-Graduate,Tier 2,3.2,Both,5,1
+IND0304,Female,174337,0,162,12.8,Technology,55,41,0,11.7,1,0,2,1,MBA,Tier 3,6.2,Both,5,0
+IND0305,Male,410700,0,452,6.0,Technology,49,21,2,17.6,1,0,1,1,MBA,Tier 1,5.0,Service,7,1
+IND0306,Female,48011,1,235,0.2,Consulting,62,49,1,9.3,1,0,2,2,Graduate,Tier 1,9.6,Both,4,0
+IND0307,Female,130230,1,204,11.6,Education,49,35,0,3.4,1,0,3,1,Post-Graduate,Tier 2,1.2,Service,3,1
+IND0308,Female,73420,1,341,8.5,Retail,63,32,2,11.7,0,1,4,1,MBA,Tier 3,5.7,Product,4,1
+IND0309,Male,662124,1,516,2.8,Manufacturing,69,40,1,9.1,0,0,4,1,Post-Graduate,Tier 3,5.3,Product,5,0
+IND0310,Male,203648,1,527,8.4,Manufacturing,56,35,1,8.3,0,0,3,1,MBA,Tier 2,4.7,Service,4,1
+IND0311,Male,338469,1,656,8.7,Finance,44,41,1,15.3,0,0,2,0,MBA,Tier 2,7.9,Product,5,1
+IND0312,Female,84573,0,331,9.1,Retail,50,39,1,8.6,1,1,3,2,High School,Tier 1,4.9,Product,2,0
+IND0313,Female,140488,0,182,3.4,Real Estate,44,42,1,3.6,1,0,5,0,MBA,Tier 2,4.4,Both,1,0
+IND0314,Male,234245,0,567,10.2,Textiles,53,28,2,17.2,0,1,3,0,Graduate,Tier 3,3.7,Product,3,0
+IND0315,Male,493575,0,449,10.3,Healthcare,47,34,1,21.7,0,1,3,1,Graduate,Tier 2,3.8,Product,8,0
+IND0316,Male,208270,0,522,8.2,Finance,54,32,3,16.3,1,0,5,0,Post-Graduate,Tier 2,8.1,Service,5,0
+IND0317,Female,87160,0,296,3.0,Textiles,39,28,0,20.1,0,0,5,2,Post-Graduate,Tier 2,6.8,Both,4,0
+IND0318,Female,74655,0,275,5.9,Healthcare,53,39,1,9.7,1,0,2,2,Post-Graduate,Tier 1,2.8,Product,2,0
+IND0319,Female,76592,0,324,10.2,Finance,46,38,1,22.1,1,0,4,1,PhD,Tier 1,4.7,Service,1,0
+IND0320,Female,43501,0,105,0.8,Food & Beverage,61,30,0,2.3,1,1,5,1,PhD,Tier 3,6.6,Product,6,0
+IND0321,Male,92505,1,447,7.4,Finance,55,33,0,15.0,0,0,3,1,MBA,Tier 3,5.4,Service,9,0
+IND0322,Female,52575,1,342,2.4,Healthcare,39,30,2,17.7,1,0,2,5,MBA,Tier 1,6.8,Service,1,1
+IND0323,Male,280643,1,422,9.2,Retail,52,26,0,32.8,1,0,4,0,MBA,Tier 2,4.0,Service,8,0
+IND0324,Male,606234,1,387,7.4,Manufacturing,34,30,0,24.0,0,0,4,0,Post-Graduate,Tier 2,5.6,Product,1,1
+IND0325,Male,422199,1,538,5.8,Healthcare,41,31,1,18.6,0,0,2,1,Graduate,Tier 1,8.7,Service,5,0
+IND0326,Male,241590,1,427,8.6,Healthcare,58,28,2,28.0,0,1,3,0,Post-Graduate,Tier 3,5.3,Product,6,0
+IND0327,Female,156534,0,277,8.3,Real Estate,36,35,2,10.1,1,0,2,1,High School,Tier 2,2.2,Service,1,0
+IND0328,Male,114176,1,360,9.8,Real Estate,55,28,3,21.4,0,0,3,0,Graduate,Tier 2,0.4,Both,7,1
+IND0329,Female,129452,0,108,2.9,Textiles,38,43,0,8.1,1,0,5,0,MBA,Tier 3,3.6,Product,2,0
+IND0330,Male,413346,0,480,5.0,Food & Beverage,52,33,0,25.6,1,0,3,1,MBA,Tier 2,8.7,Service,7,0
+IND0331,Male,75557,1,390,4.2,Retail,55,31,3,18.5,0,0,3,0,PhD,Tier 2,10.9,Product,9,0
+IND0332,Male,618586,0,290,9.5,Manufacturing,57,28,0,21.1,0,0,4,1,Graduate,Tier 2,4.0,Both,2,1
+IND0333,Female,237565,1,349,9.3,Retail,46,29,1,16.8,0,0,4,2,Graduate,Tier 2,6.1,Product,3,0
+IND0334,Male,365479,1,491,7.5,Manufacturing,49,29,2,11.0,0,0,1,0,Post-Graduate,Tier 1,7.8,Service,5,1
+IND0335,Male,436331,0,278,8.0,Technology,66,32,1,7.5,1,0,1,0,MBA,Tier 1,8.6,Service,3,0
+IND0336,Female,317104,0,354,7.1,Education,43,40,1,19.4,0,0,4,3,Post-Graduate,Tier 3,4.4,Service,3,1
+IND0337,Male,353989,1,500,3.3,Consulting,49,38,1,14.5,0,0,2,0,MBA,Tier 2,4.0,Service,2,1
+IND0338,Male,665496,0,480,9.2,Consulting,63,34,2,31.1,0,0,2,0,PhD,Tier 3,6.8,Both,8,0
+IND0339,Female,6646,0,270,4.5,Education,63,32,0,16.8,0,1,2,2,MBA,Tier 2,6.6,Service,2,0
+IND0340,Female,160481,0,157,7.0,Food & Beverage,53,38,0,9.6,0,0,2,1,Graduate,Tier 3,4.6,Product,5,0
+IND0341,Female,120050,0,274,7.9,Retail,47,41,1,24.8,1,1,3,0,Post-Graduate,Tier 2,5.9,Service,3,0
+IND0342,Male,165975,1,359,10.6,Technology,51,38,3,14.2,0,1,2,0,MBA,Tier 3,8.9,Product,6,0
+IND0343,Female,44679,1,86,2.2,Technology,49,33,2,9.8,1,0,3,3,MBA,Tier 1,2.3,Both,5,1
+IND0344,Male,141770,0,482,6.9,Retail,39,35,2,26.5,0,0,4,1,PhD,Tier 3,5.1,Service,6,0
+IND0345,Male,1280934,1,498,9.6,Real Estate,30,27,1,21.4,0,0,3,0,Post-Graduate,Tier 2,2.7,Both,5,1
+IND0346,Female,45943,1,341,5.1,Real Estate,36,37,1,15.4,1,0,5,3,High School,Tier 3,2.2,Service,2,0
+IND0347,Male,463010,1,535,14.2,Finance,41,27,2,12.8,0,0,3,1,Graduate,Tier 1,10.0,Both,6,1
+IND0348,Female,91233,1,398,8.6,Real Estate,60,44,0,21.2,1,0,5,1,Graduate,Tier 2,7.1,Both,4,0
+IND0349,Female,189624,0,125,3.3,Healthcare,45,35,0,14.3,1,1,4,2,MBA,Tier 2,6.9,Service,4,0
+IND0350,Male,84134,0,351,4.3,Finance,76,30,2,30.2,0,0,2,1,PhD,Tier 3,10.6,Product,2,0
+IND0351,Male,736860,1,492,11.7,Retail,43,32,1,2.0,1,0,1,0,Post-Graduate,Tier 2,2.0,Both,1,1
+IND0352,Male,82445,0,320,7.9,Technology,64,35,1,26.7,0,0,2,0,MBA,Tier 1,4.3,Product,4,0
+IND0353,Female,251072,0,108,8.4,Retail,56,40,0,16.2,1,1,5,2,Post-Graduate,Tier 1,4.0,Both,4,0
+IND0354,Female,45475,1,305,6.6,Food & Beverage,38,27,0,27.8,0,1,4,2,MBA,Tier 2,5.4,Service,3,1
+IND0355,Male,99113,0,502,9.8,Manufacturing,53,39,0,6.9,0,0,1,3,MBA,Tier 2,1.5,Product,6,1
+IND0356,Male,491520,0,579,11.0,Real Estate,66,24,1,20.5,0,0,1,0,Post-Graduate,Tier 2,5.6,Both,3,1
+IND0357,Female,352374,1,203,5.5,Healthcare,43,40,0,20.0,1,0,5,2,Graduate,Tier 2,5.3,Product,4,1
+IND0358,Female,111091,0,470,0.9,Healthcare,36,28,0,9.1,1,1,1,1,Graduate,Tier 1,7.3,Product,6,0
+IND0359,Female,54944,0,29,3.0,Manufacturing,41,36,0,16.5,1,1,4,0,MBA,Tier 1,4.6,Both,1,0
+IND0360,Female,333807,0,295,7.9,Real Estate,71,39,2,23.1,1,1,2,2,PhD,Tier 2,0.0,Service,6,0
+IND0361,Male,97310,0,392,10.0,Technology,53,36,0,18.8,0,0,5,0,Post-Graduate,Tier 2,5.1,Service,8,0
+IND0362,Male,156085,0,474,6.7,Healthcare,61,37,1,21.1,0,0,2,0,MBA,Tier 1,6.4,Both,1,1
+IND0363,Male,328581,0,397,3.8,Manufacturing,44,34,1,21.2,0,0,3,1,PhD,Tier 2,6.2,Product,7,0
+IND0364,Male,409033,1,683,7.4,Finance,56,34,2,13.7,1,0,1,2,Graduate,Tier 1,7.2,Product,4,1
+IND0365,Male,373874,1,522,12.5,Education,51,33,2,13.8,0,0,2,0,MBA,Tier 1,6.7,Both,6,1
+IND0366,Male,44088,1,613,7.1,Technology,40,33,1,20.6,1,0,3,1,Graduate,Tier 1,5.7,Product,12,1
+IND0367,Female,157361,1,350,14.5,Healthcare,37,36,1,2.0,1,1,4,2,MBA,Tier 3,5.1,Service,2,0
+IND0368,Male,167592,1,498,9.3,Manufacturing,66,28,3,13.4,0,1,5,0,Graduate,Tier 2,7.2,Both,7,1
+IND0369,Female,64010,1,279,1.4,Textiles,37,32,1,23.4,0,1,2,3,Graduate,Tier 2,10.8,Both,1,1
+IND0370,Male,1520969,1,403,5.6,Finance,52,36,0,16.9,0,0,5,2,Graduate,Tier 1,7.3,Service,4,1
+IND0371,Female,523992,1,364,8.1,Manufacturing,37,32,1,22.3,1,1,4,0,Post-Graduate,Tier 1,4.2,Product,1,0
+IND0372,Female,29621,1,20,5.7,Education,59,28,0,25.5,0,1,2,0,Post-Graduate,Tier 3,6.1,Both,1,1
+IND0373,Male,863602,1,307,6.1,Manufacturing,77,34,1,24.7,0,0,2,0,Graduate,Tier 1,4.0,Product,8,1
+IND0374,Female,12385,1,244,9.1,Healthcare,59,37,0,11.6,1,1,2,0,MBA,Tier 1,2.5,Service,2,1
+IND0375,Female,42696,0,362,6.6,Food & Beverage,53,44,3,3.0,0,0,5,2,PhD,Tier 3,1.7,Service,4,0
+IND0376,Female,79594,0,245,4.1,Finance,38,48,0,13.6,1,1,5,0,Post-Graduate,Tier 2,7.3,Both,5,0
+IND0377,Male,311938,1,532,10.2,Finance,46,29,3,13.8,0,0,1,3,Post-Graduate,Tier 2,4.6,Service,1,1
+IND0378,Female,42156,1,137,5.0,Textiles,57,44,2,10.1,1,0,3,3,MBA,Tier 1,5.0,Product,3,1
+IND0379,Female,174002,1,251,0.0,Education,44,35,1,8.4,0,0,3,1,Graduate,Tier 3,6.3,Service,3,1
+IND0380,Female,29224,0,268,9.4,Healthcare,74,35,1,24.9,1,1,3,2,Graduate,Tier 3,5.8,Product,2,0
+IND0381,Female,670374,0,283,11.3,Technology,61,45,0,13.2,1,0,2,3,Post-Graduate,Tier 2,5.8,Both,3,1
+IND0382,Male,253298,1,479,3.8,Finance,47,30,0,18.6,0,0,2,1,MBA,Tier 1,7.7,Service,3,0
+IND0383,Male,279741,0,251,8.2,Consulting,57,42,0,12.7,0,0,1,2,Graduate,Tier 1,5.9,Product,2,0
+IND0384,Female,202140,1,342,0.6,Manufacturing,34,31,0,23.0,0,1,3,0,PhD,Tier 1,3.0,Product,5,0
+IND0385,Female,89449,0,374,4.3,Education,53,35,1,11.9,1,1,4,2,MBA,Tier 3,5.2,Service,1,0
+IND0386,Male,984643,1,470,6.7,Manufacturing,78,28,3,7.4,0,0,2,0,High School,Tier 1,5.3,Service,5,0
+IND0387,Male,688270,1,340,7.2,Textiles,61,21,1,23.8,1,0,3,2,High School,Tier 2,6.2,Service,2,0
+IND0388,Female,34527,1,448,7.8,Education,56,29,1,14.8,1,0,4,4,MBA,Tier 3,6.0,Service,2,1
+IND0389,Male,127102,1,447,8.2,Consulting,54,36,0,19.2,0,0,2,1,MBA,Tier 1,12.1,Service,2,1
+IND0390,Female,607733,1,102,2.4,Education,32,39,1,6.7,0,1,4,1,MBA,Tier 1,4.1,Service,4,1
+IND0391,Female,1064462,1,580,4.8,Retail,42,30,0,30.6,1,0,2,2,MBA,Tier 1,1.4,Both,6,1
+IND0392,Female,174655,0,342,4.1,Food & Beverage,25,34,3,8.2,1,0,5,4,MBA,Tier 3,7.8,Service,1,0
+IND0393,Male,550911,0,527,4.7,Consulting,48,29,1,22.3,0,0,3,1,PhD,Tier 3,6.6,Both,4,1
+IND0394,Male,417462,0,467,3.3,Retail,57,25,2,26.5,0,0,2,0,Post-Graduate,Tier 2,8.1,Product,8,1
+IND0395,Male,194665,1,390,10.9,Consulting,42,29,0,24.9,0,0,4,0,Post-Graduate,Tier 2,9.4,Product,5,0
+IND0396,Male,1279262,1,208,8.4,Consulting,46,35,1,26.9,0,0,2,0,MBA,Tier 2,0.6,Both,4,1
+IND0397,Female,76357,1,277,4.9,Textiles,61,31,1,17.4,1,0,4,0,Post-Graduate,Tier 1,1.0,Service,1,0
+IND0398,Female,51810,0,240,6.3,Education,37,29,1,13.2,1,0,1,0,MBA,Tier 2,6.6,Service,5,1
+IND0399,Male,331742,1,433,12.2,Consulting,64,41,0,19.4,1,0,3,0,MBA,Tier 1,7.1,Product,6,0
+IND0400,Male,365253,1,309,10.0,Technology,54,30,2,19.1,0,0,3,1,MBA,Tier 1,9.2,Both,6,1
+IND0401,Male,337576,0,480,8.6,Technology,56,41,1,16.0,0,0,2,0,Post-Graduate,Tier 2,4.8,Both,2,0
+IND0402,Male,171513,1,335,10.6,Consulting,69,36,1,21.5,0,0,2,1,Graduate,Tier 2,0.7,Product,6,1
+IND0403,Male,913118,1,289,4.3,Manufacturing,38,31,2,16.2,0,0,4,0,MBA,Tier 1,8.0,Service,4,1
+IND0404,Male,132287,0,465,1.5,Technology,59,39,2,13.1,0,0,2,0,Post-Graduate,Tier 1,0.0,Product,4,0
+IND0405,Male,2236363,1,637,5.6,Manufacturing,36,33,1,24.1,0,0,1,0,Graduate,Tier 2,6.8,Service,3,1
+IND0406,Male,515414,0,510,5.0,Retail,41,37,1,20.1,0,0,4,0,High School,Tier 3,4.7,Service,8,0
+IND0407,Female,105798,0,322,9.9,Textiles,67,34,0,17.3,1,1,5,2,MBA,Tier 1,6.4,Service,2,0
+IND0408,Male,243918,1,369,5.9,Retail,64,42,1,14.4,0,0,1,0,PhD,Tier 1,0.0,Service,2,1
+IND0409,Male,342411,1,483,6.3,Finance,46,44,0,25.3,0,0,3,1,Graduate,Tier 2,9.2,Product,2,1
+IND0410,Female,69701,0,328,6.4,Textiles,51,26,1,19.1,1,0,3,2,MBA,Tier 2,0.0,Both,3,0
+IND0411,Male,738953,1,381,3.7,Technology,55,34,2,32.1,0,0,2,0,MBA,Tier 3,2.5,Service,11,1
+IND0412,Male,440698,0,674,6.0,Healthcare,43,34,0,20.6,1,0,3,0,High School,Tier 1,7.2,Service,4,0
+IND0413,Female,44758,0,198,11.6,Technology,65,35,0,17.3,1,0,2,1,Post-Graduate,Tier 2,5.7,Service,5,1
+IND0414,Male,767504,0,452,6.2,Technology,49,21,1,23.4,0,0,3,1,Post-Graduate,Tier 2,3.9,Product,7,1
+IND0415,Male,1397116,1,313,2.1,Consulting,59,23,1,16.5,0,0,1,1,High School,Tier 2,1.4,Service,3,1
+IND0416,Female,99966,0,540,0.6,Consulting,63,36,1,16.3,1,0,1,1,Graduate,Tier 3,6.3,Both,4,0
+IND0417,Male,702822,0,216,11.0,Manufacturing,59,36,0,20.3,0,0,3,1,Graduate,Tier 1,0.6,Both,3,1
+IND0418,Male,247487,1,778,8.6,Technology,51,32,2,13.4,0,0,4,0,Post-Graduate,Tier 2,2.5,Product,3,1
+IND0419,Male,368824,1,396,0.5,Technology,61,32,0,9.5,0,0,3,1,PhD,Tier 3,1.9,Product,2,1
+IND0420,Female,342683,1,220,3.4,Finance,50,34,2,6.8,1,1,2,1,Graduate,Tier 1,5.3,Service,5,1
+IND0421,Male,1848248,1,640,9.7,Technology,69,32,1,19.0,0,0,1,2,Post-Graduate,Tier 1,0.0,Product,5,1
+IND0422,Male,374711,1,529,9.8,Technology,77,39,0,13.2,0,0,3,1,High School,Tier 2,0.8,Product,4,0
+IND0423,Female,288044,0,388,5.6,Healthcare,50,32,0,16.6,1,0,5,2,MBA,Tier 1,3.5,Product,2,0
+IND0424,Male,472590,1,549,6.7,Manufacturing,45,35,0,14.5,0,0,2,0,Post-Graduate,Tier 2,4.5,Product,1,1
+IND0425,Female,65917,0,274,6.0,Healthcare,48,33,0,15.9,1,0,5,3,Graduate,Tier 3,5.7,Service,2,0
+IND0426,Female,76231,0,85,8.9,Technology,25,41,1,19.3,0,0,5,2,Post-Graduate,Tier 2,0.2,Service,1,0
+IND0427,Female,562948,0,107,10.2,Retail,50,36,2,20.0,1,0,3,4,MBA,Tier 2,1.0,Product,1,1
+IND0428,Female,224071,0,326,1.3,Textiles,73,36,0,8.9,0,0,3,1,MBA,Tier 2,7.2,Product,1,0
+IND0429,Male,783371,1,617,3.8,Healthcare,66,37,1,18.1,0,0,3,3,Post-Graduate,Tier 3,6.0,Service,4,1
+IND0430,Female,87722,1,413,7.3,Manufacturing,50,44,2,13.6,1,0,4,0,Graduate,Tier 3,6.1,Service,3,0
+IND0431,Male,146863,0,526,11.0,Technology,68,32,0,25.6,0,0,4,3,Post-Graduate,Tier 2,7.1,Product,3,1
+IND0432,Female,30346,0,353,5.5,Textiles,53,39,1,19.4,1,1,4,0,Post-Graduate,Tier 3,4.9,Both,3,1
+IND0433,Female,106662,0,510,5.5,Retail,59,36,1,7.2,1,1,4,0,MBA,Tier 2,9.1,Service,3,0
+IND0434,Male,373285,0,760,7.0,Finance,47,37,1,17.4,0,0,1,2,Post-Graduate,Tier 3,10.7,Service,7,0
+IND0435,Female,31034,0,159,10.4,Textiles,52,46,1,14.0,1,1,4,1,Post-Graduate,Tier 2,5.7,Product,1,0
+IND0436,Female,279493,1,123,2.9,Healthcare,48,34,1,10.3,1,1,3,2,PhD,Tier 2,0.5,Service,3,1
+IND0437,Female,111358,0,259,6.9,Textiles,50,40,1,30.2,1,1,4,4,Post-Graduate,Tier 3,6.1,Product,3,0
+IND0438,Male,123396,0,455,10.5,Finance,49,41,1,25.7,0,0,3,1,MBA,Tier 1,5.3,Service,1,1
+IND0439,Male,315717,0,464,6.1,Finance,46,22,1,24.3,0,0,1,2,Post-Graduate,Tier 2,2.8,Service,6,0
+IND0440,Female,24070,0,39,7.5,Finance,51,39,1,2.0,1,1,5,3,Graduate,Tier 1,4.3,Service,3,0
+IND0441,Male,1515782,1,556,8.8,Technology,72,31,2,18.4,0,1,3,0,MBA,Tier 3,7.0,Both,5,1
+IND0442,Male,424375,1,211,10.8,Consulting,41,37,2,26.7,1,0,1,0,MBA,Tier 1,9.6,Service,7,0
+IND0443,Female,50533,0,527,5.2,Healthcare,35,34,1,15.8,0,1,3,3,MBA,Tier 3,7.4,Product,5,1
+IND0444,Male,3162474,0,576,10.1,Manufacturing,66,45,0,19.7,0,0,2,0,MBA,Tier 1,5.0,Both,4,0
+IND0445,Female,154556,0,279,6.3,Education,70,31,1,8.7,1,0,5,3,MBA,Tier 1,2.9,Product,3,1
+IND0446,Male,432674,1,288,6.1,Retail,51,36,1,23.2,0,0,3,0,Graduate,Tier 2,7.9,Product,2,1
+IND0447,Male,1354234,1,171,9.0,Retail,39,33,1,25.3,0,0,1,0,Post-Graduate,Tier 1,5.0,Both,4,1
+IND0448,Female,58412,1,308,6.8,Healthcare,67,28,0,11.5,1,0,3,1,Graduate,Tier 3,5.9,Product,1,1
+IND0449,Male,110558,1,287,9.0,Manufacturing,54,26,1,19.9,0,1,3,0,High School,Tier 1,10.2,Product,6,1
+IND0450,Female,17692,0,289,7.6,Real Estate,46,37,0,13.6,1,1,3,5,MBA,Tier 1,10.2,Service,1,0
+IND0451,Male,1134970,1,491,4.1,Technology,36,29,1,22.1,0,1,2,0,Graduate,Tier 1,1.9,Both,8,0
+IND0452,Female,78844,0,335,2.9,Technology,41,40,0,16.1,0,1,4,0,Graduate,Tier 1,6.1,Product,4,0
+IND0453,Male,626941,1,514,7.0,Healthcare,35,33,1,12.2,1,0,2,2,Post-Graduate,Tier 2,1.8,Service,8,1
+IND0454,Female,46536,0,154,6.7,Finance,51,32,1,2.0,0,0,4,2,Graduate,Tier 3,3.6,Service,2,0
+IND0455,Female,81892,0,246,3.2,Food & Beverage,52,33,3,28.1,1,0,2,4,High School,Tier 3,2.9,Service,3,0
+IND0456,Female,301694,0,325,0.0,Real Estate,43,40,0,7.9,0,0,2,0,Post-Graduate,Tier 1,4.1,Both,1,1
+IND0457,Male,210730,1,637,8.5,Real Estate,69,31,0,31.3,0,0,1,1,Post-Graduate,Tier 3,8.8,Service,8,1
+IND0458,Female,13411,0,266,5.5,Retail,74,32,1,14.8,1,0,3,3,Graduate,Tier 2,0.0,Both,4,0
+IND0459,Female,60554,0,264,8.5,Education,42,25,1,6.5,0,0,4,2,Graduate,Tier 1,2.3,Service,1,1
+IND0460,Male,420334,1,424,10.5,Manufacturing,54,42,2,8.2,0,1,5,0,MBA,Tier 1,13.4,Both,2,1
+IND0461,Male,113855,1,539,6.8,Healthcare,45,34,0,3.4,1,0,1,0,Post-Graduate,Tier 1,9.6,Both,5,0
+IND0462,Male,767410,0,286,12.5,Technology,54,31,2,29.9,0,0,1,0,Graduate,Tier 3,0.0,Service,5,1
+IND0463,Male,110643,1,420,10.8,Finance,59,28,0,22.0,1,0,3,2,PhD,Tier 2,8.6,Product,3,0
+IND0464,Male,188229,0,258,5.4,Manufacturing,63,28,0,9.5,0,0,1,0,Post-Graduate,Tier 3,2.8,Service,7,1
+IND0465,Male,332932,0,414,12.3,Finance,54,24,2,25.1,0,0,1,2,MBA,Tier 2,8.3,Product,4,1
+IND0466,Male,96125,1,467,6.7,Finance,52,29,1,19.4,1,0,2,1,MBA,Tier 1,2.2,Product,7,0
+IND0467,Male,286236,1,389,7.9,Finance,59,41,1,22.8,0,0,2,1,MBA,Tier 3,5.1,Both,4,0
+IND0468,Male,210663,0,411,9.6,Education,58,29,0,17.6,0,0,2,1,Post-Graduate,Tier 2,5.2,Service,5,0
+IND0469,Male,118826,0,177,3.8,Technology,49,38,3,20.6,0,0,3,1,MBA,Tier 3,8.6,Product,6,1
+IND0470,Male,1902595,1,660,5.4,Finance,48,41,1,18.0,0,0,3,1,Graduate,Tier 2,3.0,Service,7,1
+IND0471,Male,639469,1,376,3.9,Finance,51,35,0,18.0,1,0,1,1,High School,Tier 2,10.9,Product,4,0
+IND0472,Male,274525,0,468,3.7,Retail,61,23,0,28.5,0,0,3,0,High School,Tier 2,0.0,Service,4,0
+IND0473,Male,779459,0,770,6.8,Food & Beverage,65,34,2,21.9,0,0,2,0,Post-Graduate,Tier 3,8.5,Product,4,1
+IND0474,Female,71795,0,273,8.0,Manufacturing,42,36,0,16.3,0,0,2,4,Graduate,Tier 1,7.1,Service,2,1
+IND0475,Female,464959,0,218,6.8,Textiles,61,26,0,22.5,1,0,5,1,Post-Graduate,Tier 2,4.3,Service,1,1
+IND0476,Male,195589,0,559,6.3,Retail,66,24,0,17.4,0,1,2,0,Graduate,Tier 1,6.6,Both,8,0
+IND0477,Male,670107,1,480,7.9,Retail,50,37,0,22.1,1,0,1,0,Post-Graduate,Tier 2,1.6,Product,8,1
+IND0478,Male,178447,1,429,6.1,Technology,52,41,0,11.9,1,0,1,1,Post-Graduate,Tier 1,5.2,Both,6,0
+IND0479,Male,353238,1,365,0.6,Technology,52,42,1,19.8,1,0,3,0,MBA,Tier 1,8.3,Product,3,1
+IND0480,Female,91088,1,196,8.4,Healthcare,67,25,0,17.7,1,1,4,4,Post-Graduate,Tier 3,2.9,Service,4,0
+IND0481,Female,59132,0,280,0.0,Retail,33,36,1,9.2,1,1,5,3,Graduate,Tier 1,0.0,Both,3,0
+IND0482,Female,98369,1,338,0.8,Education,41,36,2,13.9,0,0,2,4,Post-Graduate,Tier 2,7.4,Product,8,1
+IND0483,Male,112520,1,262,11.5,Education,66,28,0,14.6,0,1,2,0,MBA,Tier 1,5.7,Service,5,1
+IND0484,Male,1105267,1,289,7.1,Finance,52,40,2,19.2,0,0,2,0,MBA,Tier 2,1.0,Service,3,1
+IND0485,Female,51980,0,157,3.1,Manufacturing,49,41,0,15.1,1,1,4,1,Post-Graduate,Tier 2,4.6,Product,2,0
+IND0486,Female,76421,0,486,8.1,Technology,63,34,0,12.9,1,1,4,0,Graduate,Tier 2,7.7,Service,2,0
+IND0487,Male,944735,0,592,4.1,Technology,62,38,0,14.1,0,0,4,2,MBA,Tier 2,8.5,Both,6,1
+IND0488,Male,287729,0,312,13.3,Technology,49,24,0,14.7,0,0,3,0,Graduate,Tier 3,11.1,Product,7,0
+IND0489,Male,211643,0,350,7.3,Manufacturing,63,40,3,17.8,0,0,2,1,MBA,Tier 1,9.9,Service,11,0
+IND0490,Male,204073,0,619,3.1,Finance,60,35,1,13.7,0,0,4,1,MBA,Tier 2,4.0,Product,6,0
+IND0491,Female,1323274,0,317,5.2,Healthcare,63,36,0,25.8,1,0,5,5,Post-Graduate,Tier 1,3.0,Service,3,1
+IND0492,Male,1199549,1,270,5.5,Finance,55,41,2,26.3,0,0,2,0,PhD,Tier 2,0.8,Service,7,1
+IND0493,Female,45207,0,266,4.9,Technology,34,33,1,24.8,0,1,5,2,Graduate,Tier 2,0.0,Product,3,0
+IND0494,Male,329791,0,431,4.1,Technology,48,33,1,27.7,0,0,4,2,MBA,Tier 1,3.2,Product,6,1
+IND0495,Male,145423,1,376,11.0,Consulting,82,29,2,19.8,1,0,3,0,Graduate,Tier 1,6.7,Product,7,1
+IND0496,Male,185874,1,393,2.8,Manufacturing,52,28,0,16.2,0,1,2,0,PhD,Tier 1,6.1,Product,3,1
+IND0497,Female,272047,1,427,8.9,Textiles,73,34,0,20.3,1,1,4,1,MBA,Tier 2,2.6,Service,4,1
+IND0498,Male,390020,0,225,8.7,Finance,69,35,3,12.4,1,0,2,1,PhD,Tier 2,8.9,Service,4,0
+IND0499,Female,156195,1,20,7.5,Real Estate,39,36,0,22.4,1,1,5,0,MBA,Tier 2,2.7,Both,3,1
+IND0500,Male,596884,0,432,0.8,Real Estate,48,30,0,21.0,0,0,3,0,Graduate,Tier 1,2.3,Product,4,1
+IND0501,Female,118588,0,331,0.0,Technology,45,31,1,25.8,1,0,2,1,Post-Graduate,Tier 3,1.0,Product,4,0
+IND0502,Male,488805,0,492,6.5,Manufacturing,47,32,0,15.9,0,0,1,0,Post-Graduate,Tier 3,11.7,Service,6,1
+IND0503,Male,139605,1,326,13.9,Healthcare,45,35,1,16.2,1,0,1,0,PhD,Tier 1,4.6,Product,6,0
+IND0504,Female,181762,0,248,8.7,Education,40,33,0,16.7,0,0,2,3,PhD,Tier 2,2.8,Service,4,0
+IND0505,Female,104798,0,452,7.4,Real Estate,60,37,2,14.7,1,1,4,0,Graduate,Tier 1,7.6,Service,7,0
+IND0506,Female,138986,1,140,4.4,Retail,69,44,0,9.4,1,0,4,2,MBA,Tier 1,1.9,Product,4,0
+IND0507,Female,29077,0,355,11.3,Textiles,47,31,0,12.9,1,0,5,3,Post-Graduate,Tier 2,0.5,Product,4,1
+IND0508,Male,133503,1,314,4.5,Technology,50,30,2,17.5,0,0,3,1,High School,Tier 1,7.8,Product,5,1
+IND0509,Female,24763,1,110,6.2,Food & Beverage,55,41,0,21.6,0,0,3,2,MBA,Tier 1,5.0,Product,5,1
+IND0510,Female,56108,0,352,7.0,Consulting,61,37,3,18.0,0,1,2,5,Graduate,Tier 2,3.9,Both,2,0
+IND0511,Male,157176,1,256,8.3,Technology,57,40,2,12.8,0,0,2,1,Graduate,Tier 2,3.1,Service,6,0
+IND0512,Male,205923,1,508,6.3,Manufacturing,49,25,1,19.4,1,0,3,1,MBA,Tier 3,4.3,Product,8,0
+IND0513,Male,2266050,1,476,3.7,Education,56,26,0,22.8,1,0,2,1,MBA,Tier 2,5.7,Both,3,1
+IND0514,Female,72668,1,201,4.5,Healthcare,59,28,1,14.0,1,1,2,2,Post-Graduate,Tier 2,0.0,Product,4,0
+IND0515,Female,16694,0,361,3.2,Real Estate,54,29,0,12.2,0,1,5,1,Graduate,Tier 1,4.9,Product,7,0
+IND0516,Female,46695,0,346,0.0,Education,31,34,2,10.9,1,0,2,3,High School,Tier 1,7.7,Service,4,0
+IND0517,Male,217030,1,384,9.6,Finance,40,39,0,15.9,0,0,1,0,High School,Tier 3,11.8,Service,8,1
+IND0518,Male,997029,1,535,7.4,Food & Beverage,40,25,1,18.6,0,0,3,2,Graduate,Tier 1,0.4,Product,2,1
+IND0519,Female,56013,0,382,4.9,Finance,37,34,3,14.3,1,1,4,0,Post-Graduate,Tier 2,4.6,Service,1,1
+IND0520,Male,226572,0,361,5.8,Food & Beverage,42,31,3,19.5,0,0,2,0,MBA,Tier 2,6.5,Service,2,1
+IND0521,Female,15647,1,322,9.3,Education,64,33,3,13.3,1,0,5,2,Post-Graduate,Tier 1,11.3,Both,4,1
+IND0522,Male,547921,0,453,13.6,Real Estate,60,29,0,9.9,1,0,3,5,Graduate,Tier 2,6.1,Product,7,0
+IND0523,Female,28945,0,295,3.8,Textiles,62,36,0,16.4,0,0,3,1,Graduate,Tier 2,1.9,Service,3,1
+IND0524,Male,75097,1,555,8.8,Manufacturing,51,39,1,10.5,0,0,4,0,Graduate,Tier 3,8.4,Service,2,0
+IND0525,Male,75611,0,535,6.8,Finance,51,29,0,22.3,0,1,2,1,Graduate,Tier 2,2.3,Product,2,0
+IND0526,Male,280105,0,315,4.8,Finance,56,29,0,20.6,0,0,1,0,Post-Graduate,Tier 1,9.2,Service,4,1
+IND0527,Male,382730,1,376,13.6,Technology,48,38,1,16.0,0,0,4,0,Post-Graduate,Tier 3,4.1,Service,9,1
+IND0528,Male,841798,1,347,3.2,Manufacturing,59,32,1,16.6,0,0,2,1,MBA,Tier 2,7.6,Product,12,1
+IND0529,Male,545192,1,372,7.7,Food & Beverage,51,33,0,14.7,0,0,2,1,Post-Graduate,Tier 2,2.4,Product,1,1
+IND0530,Female,78540,1,297,5.4,Manufacturing,39,36,1,16.4,1,0,2,4,Post-Graduate,Tier 3,2.4,Product,4,1
+IND0531,Male,545967,0,375,7.0,Manufacturing,44,36,0,14.8,0,0,3,2,MBA,Tier 1,7.3,Product,1,0
+IND0532,Female,85631,1,233,9.7,Textiles,57,31,0,9.6,1,1,2,2,Graduate,Tier 3,0.3,Product,5,1
+IND0533,Male,211003,1,323,9.0,Manufacturing,50,24,0,17.9,0,1,2,0,MBA,Tier 3,7.8,Service,5,1
+IND0534,Male,1698070,0,388,5.9,Technology,43,28,3,18.4,0,0,1,3,Graduate,Tier 2,6.9,Service,7,1
+IND0535,Male,487718,1,62,8.0,Healthcare,58,38,0,19.8,0,0,3,0,Post-Graduate,Tier 1,11.4,Product,1,0
+IND0536,Female,48376,0,278,5.8,Retail,46,32,0,15.6,0,1,2,1,Post-Graduate,Tier 1,2.0,Service,1,0
+IND0537,Female,95050,0,265,0.0,Finance,30,25,0,14.1,1,0,5,1,Graduate,Tier 3,6.0,Both,2,0
+IND0538,Male,1106038,0,600,5.5,Technology,64,32,3,10.2,0,1,3,0,MBA,Tier 3,8.6,Both,5,1
+IND0539,Male,286878,0,330,7.1,Manufacturing,53,34,1,25.3,0,0,1,0,Graduate,Tier 1,5.2,Service,3,1
+IND0540,Female,217229,0,275,6.1,Healthcare,45,27,0,12.6,0,0,1,0,Post-Graduate,Tier 1,0.2,Service,4,1
+IND0541,Male,125118,1,598,9.9,Healthcare,60,32,0,29.5,1,0,2,0,Graduate,Tier 2,6.7,Both,5,0
+IND0542,Female,289921,0,300,9.1,Textiles,45,33,1,8.9,1,0,5,2,Graduate,Tier 2,4.5,Service,3,0
+IND0543,Male,191229,0,393,7.2,Textiles,48,24,1,24.4,0,0,3,0,Post-Graduate,Tier 2,9.9,Both,2,1
+IND0544,Female,19818,1,20,3.1,Healthcare,46,30,0,13.3,1,0,5,0,Post-Graduate,Tier 1,4.1,Service,2,1
+IND0545,Female,74212,0,356,4.3,Retail,34,40,3,7.0,1,0,2,4,Post-Graduate,Tier 2,0.0,Both,4,0
+IND0546,Male,209321,1,515,12.4,Technology,74,33,0,22.6,0,0,4,1,PhD,Tier 2,10.1,Service,5,1
+IND0547,Male,478548,1,619,8.5,Technology,53,37,1,17.9,1,0,2,0,Graduate,Tier 1,5.2,Product,4,0
+IND0548,Female,117732,0,378,11.3,Retail,62,33,1,16.2,0,0,4,0,Post-Graduate,Tier 3,7.9,Service,3,1
+IND0549,Female,112482,0,376,10.0,Manufacturing,55,35,2,21.0,1,0,2,1,Post-Graduate,Tier 1,8.7,Service,3,1
+IND0550,Female,158321,0,174,5.7,Education,39,35,0,18.7,1,1,4,1,Graduate,Tier 2,0.2,Both,3,0
+IND0551,Male,141267,1,175,8.9,Real Estate,70,42,1,23.4,0,0,1,2,Post-Graduate,Tier 1,5.6,Service,6,0
+IND0552,Male,266917,1,581,11.3,Food & Beverage,59,40,0,14.7,0,1,3,1,MBA,Tier 1,8.7,Both,5,1
+IND0553,Male,144687,1,81,8.6,Consulting,52,36,1,18.6,0,0,3,1,MBA,Tier 2,7.2,Both,4,1
+IND0554,Male,375667,1,576,8.1,Finance,50,37,3,11.3,0,0,2,0,Post-Graduate,Tier 1,6.0,Product,6,0
+IND0555,Male,239691,1,261,11.3,Real Estate,55,36,1,20.1,0,0,4,2,Graduate,Tier 1,7.9,Product,8,0
+IND0556,Female,420337,0,223,0.0,Consulting,53,23,0,30.1,0,0,3,3,Post-Graduate,Tier 1,3.7,Product,5,0
+IND0557,Female,76864,0,328,7.7,Consulting,48,40,1,10.1,0,0,1,2,Post-Graduate,Tier 1,3.9,Product,4,0
+IND0558,Female,72342,1,447,6.2,Education,36,35,0,17.1,1,1,1,5,PhD,Tier 2,4.6,Product,4,0
+IND0559,Male,409547,0,459,9.4,Education,46,31,0,19.4,0,0,2,0,MBA,Tier 3,3.8,Both,6,0
+IND0560,Female,37321,0,178,5.7,Manufacturing,55,38,1,18.2,1,1,4,1,MBA,Tier 3,0.4,Both,1,0
+IND0561,Male,294897,1,643,11.3,Technology,69,44,0,24.8,0,0,2,0,PhD,Tier 1,7.4,Product,5,0
+IND0562,Female,137270,1,113,5.6,Food & Beverage,81,38,1,11.0,1,0,2,1,Graduate,Tier 1,7.8,Service,5,1
+IND0563,Male,217055,0,379,8.3,Retail,46,35,2,15.3,0,0,3,0,Post-Graduate,Tier 3,11.2,Product,4,0
+IND0564,Male,545618,0,473,5.3,Retail,57,39,0,20.8,1,0,3,1,Graduate,Tier 3,4.4,Service,7,1
+IND0565,Male,428130,1,265,4.6,Food & Beverage,41,43,1,23.4,0,0,5,1,Post-Graduate,Tier 1,5.7,Both,5,0
+IND0566,Female,54985,0,306,7.8,Education,52,33,1,2.1,0,1,4,0,Graduate,Tier 3,4.2,Product,3,1
+IND0567,Female,178777,0,178,2.6,Education,49,36,2,11.5,0,0,5,3,Post-Graduate,Tier 3,0.9,Both,2,1
+IND0568,Male,156457,1,299,1.3,Healthcare,45,29,1,15.0,0,0,4,1,Graduate,Tier 2,5.2,Service,8,0
+IND0569,Male,93690,1,359,6.8,Technology,57,31,1,7.8,0,0,4,1,Graduate,Tier 2,0.0,Product,1,1
+IND0570,Male,338894,1,358,3.4,Real Estate,69,33,0,2.0,0,1,3,1,MBA,Tier 1,6.4,Product,4,1
+IND0571,Female,178196,0,145,4.9,Food & Beverage,42,34,0,6.4,1,0,5,1,Post-Graduate,Tier 1,5.1,Both,5,0
+IND0572,Female,40222,0,290,3.1,Food & Beverage,62,37,0,19.2,1,1,3,2,Graduate,Tier 1,7.4,Service,3,0
+IND0573,Female,13610,0,225,9.2,Education,35,31,0,17.6,1,0,2,1,PhD,Tier 3,1.3,Service,1,0
+IND0574,Female,85330,1,327,4.2,Education,45,24,2,11.5,0,1,3,2,Graduate,Tier 1,3.4,Service,3,0
+IND0575,Male,148108,0,535,7.4,Healthcare,48,21,0,16.7,0,0,2,0,MBA,Tier 2,6.5,Service,4,0
+IND0576,Male,229752,0,382,7.5,Technology,58,25,0,25.5,0,0,3,2,High School,Tier 2,6.4,Product,2,1
+IND0577,Male,205362,1,418,10.5,Food & Beverage,45,35,1,17.9,0,0,4,1,MBA,Tier 1,6.1,Product,6,0
+IND0578,Female,80312,0,169,5.2,Education,53,40,2,12.4,0,0,4,1,MBA,Tier 2,1.0,Product,3,0
+IND0579,Female,364149,1,261,4.3,Healthcare,25,36,1,25.6,1,1,4,3,PhD,Tier 1,5.0,Service,1,0
+IND0580,Female,84846,0,232,7.3,Education,63,38,0,14.8,1,0,5,1,Graduate,Tier 3,4.8,Service,5,0
+IND0581,Female,218826,0,91,6.7,Technology,52,35,1,18.6,1,0,3,3,MBA,Tier 2,5.6,Service,5,0
+IND0582,Female,382350,0,345,4.4,Retail,59,32,1,15.6,0,0,4,3,Post-Graduate,Tier 1,1.6,Service,1,1
+IND0583,Female,157158,1,201,8.7,Healthcare,47,38,2,25.9,0,1,4,1,Post-Graduate,Tier 3,2.8,Service,3,1
+IND0584,Male,940895,0,487,2.9,Consulting,62,27,0,14.9,0,1,1,1,PhD,Tier 1,8.3,Service,7,1
+IND0585,Male,417716,1,431,9.4,Manufacturing,51,21,1,23.5,1,0,3,1,MBA,Tier 1,4.0,Service,6,1
+IND0586,Male,613081,0,554,2.2,Manufacturing,41,36,1,20.9,0,0,5,1,Post-Graduate,Tier 2,3.8,Service,4,0
+IND0587,Female,37868,1,296,8.9,Consulting,44,35,0,2.0,0,1,5,1,MBA,Tier 2,11.4,Service,4,1
+IND0588,Female,205434,0,100,8.3,Healthcare,47,41,0,15.7,1,0,4,1,Post-Graduate,Tier 3,4.5,Both,3,1
+IND0589,Male,291768,1,314,7.0,Finance,64,29,1,18.6,0,0,1,0,Graduate,Tier 3,7.5,Product,5,1
+IND0590,Male,370845,1,257,3.5,Technology,66,31,1,24.2,0,0,2,0,PhD,Tier 2,3.4,Product,7,0
+IND0591,Female,549575,0,229,8.3,Education,45,39,1,15.3,0,0,3,3,Post-Graduate,Tier 3,0.2,Service,4,0
+IND0592,Male,423201,0,463,7.2,Education,52,33,2,20.9,0,0,2,1,Post-Graduate,Tier 3,3.2,Service,5,1
+IND0593,Female,92137,0,187,1.8,Retail,42,39,3,2.5,0,0,5,1,Post-Graduate,Tier 1,2.0,Service,1,1
+IND0594,Female,126747,0,233,5.7,Finance,56,28,1,14.9,1,0,2,1,MBA,Tier 2,0.7,Service,1,0
+IND0595,Female,154789,0,368,0.0,Healthcare,56,34,1,11.7,0,1,1,2,PhD,Tier 2,7.6,Service,4,1
+IND0596,Male,559856,1,507,3.9,Manufacturing,59,36,0,24.7,0,0,1,1,Post-Graduate,Tier 1,7.9,Product,4,0
+IND0597,Female,51217,0,431,3.7,Education,43,32,0,8.0,0,0,3,1,High School,Tier 1,4.0,Service,4,1
+IND0598,Female,455267,0,166,4.6,Technology,50,42,1,11.6,1,1,4,2,MBA,Tier 3,5.4,Product,1,0
+IND0599,Male,88860,1,583,9.2,Finance,49,21,1,10.9,0,0,1,4,Post-Graduate,Tier 1,5.6,Both,3,0
+IND0600,Male,628360,0,404,4.8,Manufacturing,47,34,0,20.5,0,0,2,0,Post-Graduate,Tier 3,8.9,Both,1,0
+IND0601,Male,1412877,1,383,13.0,Technology,32,25,3,12.1,0,0,5,0,Graduate,Tier 2,4.4,Product,7,1
+IND0602,Male,47842,0,540,14.1,Finance,53,38,0,23.0,0,0,1,0,High School,Tier 3,5.9,Service,4,1
+IND0603,Male,237135,1,256,6.6,Manufacturing,53,32,2,23.2,0,0,2,1,Graduate,Tier 1,1.0,Both,3,1
+IND0604,Female,44189,0,347,2.7,Finance,34,32,1,8.4,0,1,3,3,High School,Tier 2,4.2,Both,2,1
+IND0605,Female,104313,1,369,5.7,Healthcare,68,33,1,9.4,0,1,4,2,Graduate,Tier 3,3.7,Service,3,1
+IND0606,Female,78784,1,270,0.8,Healthcare,41,39,1,14.4,0,0,4,1,Graduate,Tier 1,1.8,Service,3,1
+IND0607,Female,47522,0,402,6.0,Manufacturing,48,36,0,17.2,1,1,3,0,Post-Graduate,Tier 3,1.7,Product,3,0
+IND0608,Female,65344,1,195,3.5,Education,42,21,0,20.1,0,0,5,2,MBA,Tier 1,9.9,Service,1,0
+IND0609,Male,305309,1,465,7.0,Education,49,29,2,13.0,0,0,3,0,Graduate,Tier 2,5.8,Both,4,1
+IND0610,Female,53384,1,238,5.2,Education,25,41,1,11.7,1,1,2,1,MBA,Tier 1,3.9,Service,5,1
+IND0611,Male,1005649,0,440,12.3,Consulting,56,33,1,17.6,0,0,1,0,Graduate,Tier 3,7.7,Service,6,1
+IND0612,Male,234643,1,413,7.8,Healthcare,30,24,2,19.2,0,0,4,1,MBA,Tier 1,3.4,Service,1,0
+IND0613,Male,95080,1,397,5.7,Technology,69,38,1,19.3,0,0,2,1,MBA,Tier 2,5.3,Product,8,1
+IND0614,Female,64075,0,216,8.8,Manufacturing,44,36,0,13.8,1,0,5,4,Graduate,Tier 3,2.2,Both,6,0
+IND0615,Female,228930,1,206,2.9,Textiles,58,30,0,11.5,1,0,4,2,Graduate,Tier 1,4.6,Service,1,1
+IND0616,Female,59039,1,191,10.5,Manufacturing,65,31,0,9.9,1,1,3,1,PhD,Tier 2,7.6,Product,5,0
+IND0617,Male,1593149,1,176,8.2,Real Estate,53,33,1,14.9,0,0,1,0,MBA,Tier 2,6.9,Service,5,1
+IND0618,Female,42854,0,55,3.0,Real Estate,42,34,2,15.0,1,1,5,4,PhD,Tier 1,4.7,Both,6,0
+IND0619,Male,427456,0,497,9.3,Technology,56,25,1,17.1,0,0,2,0,MBA,Tier 2,6.9,Product,4,0
+IND0620,Male,415682,1,369,13.2,Finance,39,25,1,2.9,0,0,3,1,Post-Graduate,Tier 3,11.1,Product,9,1
+IND0621,Female,105855,1,450,4.4,Retail,37,45,1,9.8,0,1,3,1,MBA,Tier 1,6.2,Service,4,1
+IND0622,Female,84621,0,149,6.0,Healthcare,46,36,0,23.3,0,0,2,1,MBA,Tier 3,1.4,Service,3,1
+IND0623,Male,1722709,0,624,8.7,Retail,67,41,1,16.0,0,0,2,2,Graduate,Tier 2,6.1,Both,5,1
+IND0624,Male,1345300,1,427,10.5,Real Estate,64,35,2,18.9,0,0,3,1,High School,Tier 1,4.4,Service,3,1
+IND0625,Female,63103,0,283,0.7,Technology,45,37,0,24.4,1,1,4,1,Graduate,Tier 1,0.0,Service,1,0
+IND0626,Female,37473,0,145,3.9,Real Estate,54,34,0,15.3,1,1,4,1,Graduate,Tier 2,0.0,Service,3,0
+IND0627,Female,97293,0,324,6.7,Consulting,50,33,0,8.3,1,0,4,0,MBA,Tier 1,10.7,Both,3,1
+IND0628,Male,1145490,1,296,11.0,Manufacturing,57,31,2,17.5,0,0,1,0,Post-Graduate,Tier 1,3.5,Product,6,1
+IND0629,Male,161221,1,608,5.2,Education,51,25,2,13.4,0,0,1,0,High School,Tier 1,5.6,Product,11,0
+IND0630,Female,33209,0,169,8.2,Food & Beverage,53,36,0,7.4,1,1,5,2,High School,Tier 2,7.1,Both,3,0
+IND0631,Male,203922,1,472,2.0,Textiles,43,28,0,9.3,0,0,2,1,MBA,Tier 1,3.1,Service,4,1
+IND0632,Female,6361,0,286,0.0,Technology,45,25,0,14.4,1,0,4,2,Post-Graduate,Tier 2,5.5,Product,2,0
+IND0633,Male,467958,1,483,7.6,Healthcare,59,36,1,21.6,1,0,1,1,MBA,Tier 1,6.0,Product,9,1
+IND0634,Female,232345,0,313,1.9,Manufacturing,50,27,0,18.5,0,1,4,2,Post-Graduate,Tier 2,5.7,Both,5,0
+IND0635,Male,56560,1,373,7.8,Manufacturing,48,45,2,6.1,0,0,1,1,MBA,Tier 3,5.9,Service,3,0
+IND0636,Male,304242,0,381,8.0,Technology,38,27,0,18.8,0,0,4,1,Graduate,Tier 2,9.4,Product,5,1
+IND0637,Female,226809,0,489,5.2,Consulting,29,36,0,20.3,0,1,3,1,Post-Graduate,Tier 3,4.4,Service,3,0
+IND0638,Female,83993,1,224,5.5,Textiles,40,44,0,24.5,0,0,3,5,MBA,Tier 2,2.2,Both,1,0
+IND0639,Male,556393,0,683,11.2,Real Estate,50,25,1,16.9,1,0,3,4,Post-Graduate,Tier 3,8.4,Service,8,0
+IND0640,Female,153560,0,333,0.0,Education,39,35,1,24.3,1,1,5,0,MBA,Tier 3,7.0,Product,4,0
+IND0641,Female,88758,1,177,5.3,Technology,50,48,1,3.6,1,1,4,1,MBA,Tier 2,6.8,Product,3,1
+IND0642,Male,471571,1,351,6.9,Healthcare,56,47,2,28.5,0,0,4,0,Post-Graduate,Tier 2,4.4,Product,4,0
+IND0643,Male,1386486,1,506,6.7,Consulting,54,38,1,9.1,0,0,2,0,MBA,Tier 2,6.1,Product,6,1
+IND0644,Female,112911,1,273,6.4,Education,29,31,0,15.6,1,0,1,2,PhD,Tier 2,9.3,Service,6,0
+IND0645,Female,140524,1,427,2.5,Technology,51,25,0,12.3,1,0,2,0,Graduate,Tier 3,2.2,Product,4,0
+IND0646,Female,281115,0,111,6.0,Retail,48,34,0,11.3,1,0,2,3,MBA,Tier 1,2.3,Both,6,0
+IND0647,Male,502438,0,307,4.7,Technology,64,36,1,27.2,0,0,1,2,Graduate,Tier 1,3.8,Service,9,1
+IND0648,Male,225770,0,170,6.0,Textiles,66,34,0,17.0,0,0,2,1,MBA,Tier 1,4.3,Service,8,0
+IND0649,Female,44964,1,294,1.0,Food & Beverage,25,35,0,15.0,0,0,4,2,Graduate,Tier 2,3.6,Service,3,1
+IND0650,Female,104584,0,420,1.4,Food & Beverage,45,31,0,11.1,1,0,3,1,MBA,Tier 2,4.8,Service,2,1
+IND0651,Female,212276,1,315,1.2,Healthcare,37,33,0,21.1,0,1,4,2,MBA,Tier 3,3.8,Both,6,1
+IND0652,Female,83941,1,99,0.0,Consulting,41,37,1,17.7,0,0,3,1,Post-Graduate,Tier 1,0.9,Product,1,0
+IND0653,Female,342915,0,381,5.6,Textiles,46,30,1,15.1,0,1,4,3,MBA,Tier 3,2.4,Service,5,1
+IND0654,Female,114179,1,217,5.7,Textiles,50,36,0,12.9,0,0,2,2,Post-Graduate,Tier 2,3.2,Service,1,1
+IND0655,Female,31421,0,272,6.3,Healthcare,32,35,0,14.0,0,1,3,2,Post-Graduate,Tier 1,1.9,Both,6,1
+IND0656,Male,978943,1,306,7.9,Consulting,53,32,3,15.4,0,0,2,0,MBA,Tier 1,6.3,Product,5,1
+IND0657,Female,48088,0,436,6.7,Food & Beverage,50,41,1,6.5,1,0,4,2,MBA,Tier 1,2.0,Service,1,0
+IND0658,Female,34247,1,253,2.6,Healthcare,52,45,0,23.9,1,0,4,1,Post-Graduate,Tier 1,7.5,Service,4,0
+IND0659,Male,192784,1,803,4.8,Technology,64,25,1,10.0,0,0,4,0,PhD,Tier 1,6.9,Product,6,1
+IND0660,Male,154644,0,383,10.3,Technology,63,42,2,22.2,0,1,2,1,High School,Tier 2,3.7,Service,5,0
+IND0661,Male,482670,0,344,1.8,Healthcare,48,31,0,23.7,0,0,5,0,MBA,Tier 2,6.1,Both,5,0
+IND0662,Male,449912,0,457,8.3,Finance,72,37,0,23.3,0,0,5,1,Graduate,Tier 2,8.9,Service,4,0
+IND0663,Male,262334,1,366,11.4,Finance,51,36,0,21.4,0,0,1,1,High School,Tier 3,7.9,Product,4,0
+IND0664,Male,164380,0,338,7.7,Consulting,52,40,0,21.4,0,0,2,1,MBA,Tier 2,5.0,Product,7,0
+IND0665,Male,139410,1,238,2.5,Manufacturing,58,37,0,24.3,0,0,2,0,MBA,Tier 1,7.6,Product,6,1
+IND0666,Female,86233,1,299,9.7,Retail,42,31,0,22.0,1,0,2,4,Post-Graduate,Tier 3,5.3,Product,1,1
+IND0667,Male,169065,1,604,6.9,Real Estate,55,38,1,17.6,0,0,3,0,MBA,Tier 1,10.6,Product,9,1
+IND0668,Female,38345,1,158,5.4,Food & Beverage,46,39,0,21.9,1,0,5,0,MBA,Tier 2,0.0,Product,2,1
+IND0669,Male,616121,1,484,4.6,Education,53,21,1,19.2,0,0,2,0,Post-Graduate,Tier 2,8.9,Service,7,1
+IND0670,Male,1449863,1,524,1.6,Manufacturing,61,44,0,12.7,0,0,3,0,Post-Graduate,Tier 2,2.9,Service,3,1
+IND0671,Male,182137,0,356,8.7,Education,55,32,2,6.0,0,0,5,2,Post-Graduate,Tier 1,3.8,Service,6,0
+IND0672,Female,94889,0,183,1.6,Healthcare,49,26,1,17.5,1,0,4,2,Post-Graduate,Tier 2,5.1,Product,9,0
+IND0673,Male,321233,0,382,12.3,Finance,50,45,0,11.8,0,0,2,1,Post-Graduate,Tier 1,7.2,Product,4,0
+IND0674,Male,181289,1,390,6.5,Manufacturing,37,28,3,26.2,0,0,4,1,Graduate,Tier 1,4.4,Service,8,0
+IND0675,Male,826798,0,371,12.1,Textiles,43,41,2,25.0,0,0,1,0,MBA,Tier 1,5.2,Service,6,1
+IND0676,Male,347497,0,459,3.3,Real Estate,53,28,0,11.6,0,0,1,0,MBA,Tier 3,8.0,Service,6,1
+IND0677,Female,895329,0,163,6.8,Technology,33,29,1,2.5,0,0,5,1,MBA,Tier 3,4.0,Service,9,0
+IND0678,Male,594320,0,356,3.5,Manufacturing,52,21,1,23.4,0,0,3,0,Graduate,Tier 1,6.3,Both,3,0
+IND0679,Male,335930,1,304,3.6,Education,45,24,0,16.9,0,1,5,0,Post-Graduate,Tier 2,7.9,Product,4,1
+IND0680,Female,48706,0,407,5.2,Retail,48,42,0,19.7,0,1,4,2,Graduate,Tier 2,2.1,Product,1,0
+IND0681,Female,53726,1,437,10.1,Technology,29,33,0,14.5,0,1,4,0,Graduate,Tier 1,2.3,Service,4,1
+IND0682,Female,45478,0,440,2.6,Food & Beverage,63,35,1,20.5,0,0,2,1,PhD,Tier 1,9.9,Service,2,1
+IND0683,Male,603859,0,499,11.2,Healthcare,45,27,1,22.1,0,0,3,1,Post-Graduate,Tier 2,4.7,Both,7,1
+IND0684,Female,56827,0,191,3.7,Manufacturing,52,38,0,12.6,1,0,4,2,PhD,Tier 1,7.8,Product,4,0
+IND0685,Female,78536,0,137,9.0,Consulting,47,25,0,19.4,0,1,3,3,Post-Graduate,Tier 1,4.7,Product,1,0
+IND0686,Female,51173,1,289,0.5,Consulting,39,39,1,13.6,1,1,3,3,Graduate,Tier 2,4.1,Service,1,1
+IND0687,Female,27170,0,415,6.4,Healthcare,41,47,0,11.8,0,0,1,0,Graduate,Tier 1,1.3,Product,1,1
+IND0688,Female,49937,0,278,2.6,Retail,47,40,0,22.6,1,1,4,2,MBA,Tier 1,10.6,Product,2,0
+IND0689,Female,61167,0,198,0.8,Textiles,32,36,0,19.2,0,1,4,2,Post-Graduate,Tier 1,0.0,Service,2,0
+IND0690,Female,67866,0,175,6.3,Manufacturing,47,38,0,20.7,1,1,5,2,MBA,Tier 1,3.6,Service,4,0
+IND0691,Male,713676,1,653,6.0,Technology,44,31,3,18.9,0,1,2,2,Post-Graduate,Tier 1,9.4,Product,4,1
+IND0692,Male,54447,1,494,6.6,Consulting,55,42,2,10.0,0,0,4,1,Graduate,Tier 2,8.0,Product,5,0
+IND0693,Male,612508,0,273,5.0,Manufacturing,43,44,1,23.9,0,0,2,1,Graduate,Tier 2,8.3,Both,7,1
+IND0694,Male,433912,1,641,6.7,Education,49,43,3,8.8,0,0,3,0,Post-Graduate,Tier 2,10.1,Both,6,1
+IND0695,Female,137404,1,188,6.7,Manufacturing,44,31,1,13.1,0,0,4,3,Post-Graduate,Tier 1,9.3,Both,2,1
+IND0696,Female,303769,1,394,9.0,Technology,39,32,0,16.3,1,1,3,3,Graduate,Tier 3,3.6,Service,1,1
+IND0697,Male,1294802,0,452,7.3,Finance,54,33,0,23.7,0,0,1,2,MBA,Tier 3,0.4,Product,6,1
+IND0698,Female,52297,0,96,4.7,Food & Beverage,37,40,0,18.3,0,0,4,4,PhD,Tier 3,10.6,Service,4,0
+IND0699,Male,86225,0,518,7.8,Manufacturing,54,48,1,18.5,0,0,2,1,PhD,Tier 1,2.5,Service,3,1
+IND0700,Male,797749,0,545,4.3,Retail,58,35,1,18.6,0,0,2,1,Graduate,Tier 3,8.1,Product,13,0
+IND0701,Female,138194,0,205,3.4,Food & Beverage,47,29,1,17.6,1,0,4,2,Post-Graduate,Tier 3,3.5,Product,5,0
+IND0702,Female,74874,1,175,5.3,Real Estate,46,26,0,14.4,1,1,2,1,High School,Tier 2,5.8,Service,3,1
+IND0703,Male,137856,1,599,11.7,Consulting,59,33,1,18.1,0,0,2,2,Graduate,Tier 3,11.7,Service,6,0
+IND0704,Female,93848,0,321,5.8,Food & Beverage,58,25,0,8.0,1,0,4,0,MBA,Tier 3,6.7,Service,3,0
+IND0705,Male,885216,1,416,8.7,Technology,47,31,1,22.7,1,0,4,0,Post-Graduate,Tier 3,9.4,Service,8,1
+IND0706,Female,185581,0,134,1.0,Manufacturing,42,39,0,14.7,0,0,2,3,Post-Graduate,Tier 1,4.2,Service,2,0
+IND0707,Male,90477,0,510,10.5,Healthcare,50,26,1,21.2,1,0,2,0,Graduate,Tier 2,0.9,Both,2,0
+IND0708,Male,1694217,0,303,7.2,Retail,69,44,1,19.4,0,0,2,0,MBA,Tier 2,9.7,Product,5,1
+IND0709,Male,65195,1,481,10.5,Consulting,47,44,1,17.3,0,0,5,0,High School,Tier 1,4.3,Service,6,1
+IND0710,Male,3212648,1,280,1.4,Education,80,25,0,23.8,0,0,3,0,MBA,Tier 2,9.3,Product,7,1
+IND0711,Male,146592,1,465,7.8,Real Estate,64,33,2,22.2,0,0,3,0,Graduate,Tier 3,6.3,Service,5,0
+IND0712,Female,210234,0,261,3.4,Food & Beverage,42,36,1,10.9,0,0,2,1,Post-Graduate,Tier 1,4.1,Product,7,0
+IND0713,Male,585963,0,457,1.3,Manufacturing,51,23,0,20.7,0,0,3,0,Graduate,Tier 2,4.9,Service,7,1
+IND0714,Male,448969,1,586,10.9,Healthcare,49,39,0,22.8,0,0,3,0,Graduate,Tier 1,7.8,Both,9,1
+IND0715,Male,105227,0,526,4.9,Manufacturing,39,25,2,16.4,0,0,3,3,Graduate,Tier 3,9.6,Both,5,0
+IND0716,Male,161977,0,413,9.7,Consulting,57,29,0,9.6,0,0,2,0,Post-Graduate,Tier 1,8.3,Service,5,0
+IND0717,Female,151705,0,488,7.9,Education,45,41,1,15.6,1,1,5,4,MBA,Tier 2,11.4,Both,2,0
+IND0718,Male,154579,0,316,12.3,Finance,51,25,2,23.3,0,0,4,0,Post-Graduate,Tier 1,7.3,Product,4,1
+IND0719,Male,839114,0,527,7.0,Finance,56,32,1,9.3,1,0,2,0,Post-Graduate,Tier 1,1.8,Both,3,1
+IND0720,Female,182385,0,304,4.1,Food & Beverage,40,39,2,15.3,0,0,3,2,High School,Tier 1,8.3,Both,4,1
+IND0721,Male,60403,0,409,7.6,Textiles,38,30,0,15.9,0,0,1,0,Post-Graduate,Tier 1,1.2,Both,3,1
+IND0722,Female,17409,1,333,6.5,Education,42,26,0,13.1,1,1,3,3,Post-Graduate,Tier 1,0.7,Product,2,1
+IND0723,Male,907338,0,274,12.5,Technology,51,46,1,21.8,0,0,4,0,Graduate,Tier 1,5.3,Product,6,1
+IND0724,Female,34049,1,250,1.0,Manufacturing,59,46,1,12.2,1,0,5,3,MBA,Tier 3,8.5,Product,2,0
+IND0725,Female,316468,1,276,16.5,Retail,50,32,0,9.7,0,1,2,3,Post-Graduate,Tier 2,2.4,Product,4,1
+IND0726,Male,934759,1,553,5.8,Food & Beverage,58,21,1,24.9,1,0,5,0,Graduate,Tier 3,4.8,Both,4,1
+IND0727,Male,1853782,0,394,8.0,Textiles,55,31,1,20.1,0,0,1,0,Post-Graduate,Tier 1,2.0,Service,9,1
+IND0728,Male,110571,0,431,5.1,Real Estate,68,31,0,16.8,0,0,3,0,Post-Graduate,Tier 1,7.4,Both,3,1
+IND0729,Male,104018,0,438,7.3,Manufacturing,60,40,2,15.7,1,0,2,0,Post-Graduate,Tier 1,5.1,Service,4,1
+IND0730,Male,142092,1,490,6.0,Education,61,30,1,22.4,0,1,2,0,Graduate,Tier 1,8.8,Product,2,0
+IND0731,Male,263536,1,336,3.6,Manufacturing,39,21,3,28.8,0,0,5,2,High School,Tier 3,8.1,Service,3,0
+IND0732,Male,417728,0,187,9.4,Technology,49,44,2,20.4,0,0,3,1,Post-Graduate,Tier 3,5.5,Service,3,0
+IND0733,Male,992505,0,378,5.1,Real Estate,43,33,1,16.3,0,0,1,1,High School,Tier 1,3.3,Product,5,0
+IND0734,Male,454287,0,735,4.7,Retail,58,32,1,20.3,1,0,3,1,Graduate,Tier 1,7.2,Service,7,1
+IND0735,Female,123721,0,154,2.3,Education,46,39,1,15.2,1,1,5,2,Graduate,Tier 2,0.0,Product,1,0
+IND0736,Male,218652,1,463,8.6,Manufacturing,38,48,0,20.9,0,0,3,2,High School,Tier 1,6.8,Both,7,1
+IND0737,Female,437220,0,328,8.9,Technology,50,33,0,12.5,0,0,5,1,Graduate,Tier 3,2.6,Service,5,0
+IND0738,Female,625227,0,84,2.4,Food & Beverage,61,30,1,21.9,0,0,2,0,Post-Graduate,Tier 1,6.9,Product,3,1
+IND0739,Male,435829,0,506,10.5,Technology,54,48,2,20.0,0,0,4,0,MBA,Tier 1,6.5,Product,1,1
+IND0740,Male,937020,1,419,0.6,Food & Beverage,79,26,2,16.6,1,0,3,0,Graduate,Tier 1,6.7,Product,11,1
+IND0741,Male,106646,0,422,0.9,Retail,54,42,1,26.6,0,0,3,0,Post-Graduate,Tier 2,6.5,Both,5,1
+IND0742,Female,32190,0,107,7.4,Healthcare,48,33,0,13.1,0,1,4,1,MBA,Tier 1,6.0,Product,3,0
+IND0743,Male,558550,1,140,9.4,Technology,46,39,1,10.7,1,0,2,1,Graduate,Tier 2,8.3,Both,8,0
+IND0744,Male,219530,1,402,7.7,Retail,54,35,0,15.5,0,0,1,0,MBA,Tier 1,2.2,Service,7,1
+IND0745,Male,476844,0,481,1.8,Retail,41,29,2,19.1,0,0,2,2,Post-Graduate,Tier 2,8.5,Product,4,0
+IND0746,Male,217126,1,411,8.3,Healthcare,60,26,1,18.1,0,0,1,0,Post-Graduate,Tier 2,8.0,Service,2,1
+IND0747,Male,184014,1,229,10.1,Consulting,62,29,2,17.5,0,0,3,0,MBA,Tier 2,10.3,Service,8,1
+IND0748,Male,618378,1,445,2.9,Finance,47,26,1,5.1,0,0,2,2,PhD,Tier 1,8.2,Product,5,1
+IND0749,Female,18885,0,276,5.2,Food & Beverage,43,37,1,13.2,1,0,1,1,MBA,Tier 2,0.6,Service,5,1
+IND0750,Female,137748,0,194,3.7,Food & Beverage,39,44,1,5.3,1,1,5,2,PhD,Tier 2,5.2,Product,4,0
+IND0751,Female,43971,0,190,4.2,Education,54,24,1,16.0,1,1,3,1,PhD,Tier 2,4.3,Service,3,1
+IND0752,Female,22484,1,274,1.2,Finance,53,22,1,11.3,1,0,2,2,MBA,Tier 1,2.1,Both,2,1
+IND0753,Female,413219,1,311,5.7,Food & Beverage,47,38,0,15.5,0,1,4,1,MBA,Tier 2,4.7,Service,1,0
+IND0754,Male,805523,1,348,7.4,Food & Beverage,51,27,3,2.9,0,0,2,0,MBA,Tier 1,8.2,Both,6,1
+IND0755,Female,124271,1,20,6.5,Food & Beverage,47,35,1,6.2,0,1,5,4,Post-Graduate,Tier 2,2.9,Both,1,1
+IND0756,Male,4048433,1,568,10.8,Finance,46,41,2,11.9,0,0,4,0,Graduate,Tier 1,4.9,Product,4,1
+IND0757,Male,84705,0,334,7.2,Finance,55,33,0,15.2,0,0,2,0,PhD,Tier 3,8.0,Service,4,1
+IND0758,Female,133157,0,397,7.2,Finance,67,32,0,15.6,0,0,3,2,PhD,Tier 1,2.3,Service,1,0
+IND0759,Male,281693,0,533,4.7,Real Estate,62,37,1,9.1,0,0,5,2,Graduate,Tier 2,5.7,Product,3,1
+IND0760,Female,13465,0,242,6.3,Technology,39,33,0,16.1,1,1,2,3,Graduate,Tier 3,4.4,Product,2,0
+IND0761,Female,46385,1,442,6.4,Food & Beverage,30,40,0,11.9,1,0,2,1,PhD,Tier 3,0.0,Product,1,1
+IND0762,Male,442165,0,491,6.6,Retail,51,35,1,25.6,0,0,5,1,MBA,Tier 2,0.4,Service,5,0
+IND0763,Male,95074,0,381,8.6,Technology,48,34,3,11.4,1,0,3,0,Graduate,Tier 1,9.8,Service,6,1
+IND0764,Female,79603,1,197,9.4,Manufacturing,76,43,0,12.4,1,1,2,1,MBA,Tier 1,9.6,Both,1,0
+IND0765,Female,640752,1,346,3.6,Healthcare,65,35,2,10.5,1,0,5,0,MBA,Tier 2,5.7,Product,4,1
+IND0766,Male,199323,1,427,6.9,Consulting,55,37,1,26.4,0,1,1,1,High School,Tier 3,4.3,Both,8,0
+IND0767,Female,98207,1,184,4.9,Retail,60,28,0,20.9,1,1,5,1,Post-Graduate,Tier 1,0.0,Product,1,0
+IND0768,Female,227933,1,257,2.4,Healthcare,40,40,2,14.9,0,1,5,0,MBA,Tier 1,4.7,Service,6,1
+IND0769,Male,152625,1,338,4.6,Technology,38,27,3,12.8,0,0,5,3,MBA,Tier 1,7.6,Service,8,0
+IND0770,Female,30826,1,227,2.0,Retail,39,38,0,16.6,0,1,4,1,MBA,Tier 1,0.0,Service,2,1
+IND0771,Male,762889,0,341,5.4,Technology,66,24,1,14.7,0,1,3,2,Graduate,Tier 3,5.4,Product,2,0
+IND0772,Female,40955,0,483,5.9,Food & Beverage,44,45,1,22.2,1,0,3,3,Post-Graduate,Tier 2,4.1,Both,5,1
+IND0773,Male,994934,0,327,10.7,Consulting,43,31,1,15.7,0,0,3,1,MBA,Tier 1,10.0,Both,7,1
+IND0774,Female,10877,0,366,0.7,Finance,28,39,0,17.8,1,1,4,2,Graduate,Tier 3,5.3,Product,5,0
+IND0775,Male,735689,0,474,8.8,Technology,39,26,0,19.7,0,0,2,1,Post-Graduate,Tier 3,9.4,Both,6,0
+IND0776,Male,374135,0,247,0.3,Technology,64,22,0,17.9,0,1,4,0,Post-Graduate,Tier 1,2.0,Service,5,0
+IND0777,Female,79130,0,268,10.2,Retail,58,35,0,18.2,0,0,3,1,MBA,Tier 2,9.4,Service,4,0
+IND0778,Female,123749,0,177,8.0,Consulting,50,40,0,12.9,1,1,4,3,MBA,Tier 1,1.8,Service,4,0
+IND0779,Male,572676,1,431,7.0,Finance,56,26,2,17.6,1,0,1,1,MBA,Tier 2,2.4,Service,8,1
+IND0780,Male,120662,0,552,8.5,Retail,52,34,2,20.0,0,0,3,1,Post-Graduate,Tier 1,2.8,Product,3,0
+IND0781,Male,208854,0,278,4.1,Retail,51,28,2,18.3,0,0,1,0,Post-Graduate,Tier 1,3.1,Product,4,0
+IND0782,Male,357806,0,577,0.0,Retail,48,34,0,31.3,0,0,2,0,Graduate,Tier 2,9.0,Service,5,0
+IND0783,Male,55903,0,213,8.5,Technology,60,39,2,15.9,0,0,5,0,MBA,Tier 2,5.7,Product,4,1
+IND0784,Male,693885,1,282,8.2,Food & Beverage,52,33,1,30.0,0,0,3,2,MBA,Tier 3,9.5,Product,4,0
+IND0785,Male,161821,0,288,13.2,Consulting,44,25,0,6.6,1,0,2,0,MBA,Tier 2,5.3,Both,3,1
+IND0786,Female,159981,0,232,6.9,Food & Beverage,58,40,0,15.4,1,0,3,0,MBA,Tier 2,10.0,Product,4,0
+IND0787,Male,534993,1,396,8.2,Manufacturing,41,35,1,16.6,0,0,4,1,Post-Graduate,Tier 1,8.8,Both,4,1
+IND0788,Male,376903,1,465,12.4,Textiles,51,36,0,9.9,0,0,2,0,MBA,Tier 2,3.8,Product,4,0
+IND0789,Female,88733,1,196,7.0,Food & Beverage,52,40,0,11.2,1,0,3,1,MBA,Tier 1,3.8,Product,3,1
+IND0790,Male,113471,0,341,8.8,Healthcare,64,49,1,17.4,0,0,1,0,Graduate,Tier 3,1.7,Product,5,0
+IND0791,Female,114224,0,354,8.5,Food & Beverage,43,33,2,21.6,1,0,3,0,Graduate,Tier 2,4.5,Both,6,1
+IND0792,Female,106719,0,253,10.1,Consulting,31,36,0,9.5,1,0,4,1,Post-Graduate,Tier 3,7.0,Both,1,0
+IND0793,Male,394494,1,365,0.0,Healthcare,62,31,0,17.9,0,1,4,0,PhD,Tier 2,0.6,Service,6,0
+IND0794,Male,110303,0,446,5.7,Real Estate,46,42,0,15.7,1,0,2,2,PhD,Tier 1,2.9,Product,4,0
+IND0795,Male,786484,1,195,13.9,Food & Beverage,45,22,2,26.1,0,1,1,0,High School,Tier 2,6.7,Product,5,1
+IND0796,Male,190410,1,576,4.9,Retail,53,27,3,30.3,0,0,1,1,Graduate,Tier 3,5.2,Both,6,1
+IND0797,Male,361286,1,454,8.2,Healthcare,62,23,0,7.7,0,1,2,0,High School,Tier 3,6.3,Service,7,0
+IND0798,Female,6737,0,283,1.4,Food & Beverage,45,35,0,14.6,1,1,5,2,MBA,Tier 1,2.9,Service,1,0
+IND0799,Female,30856,0,293,3.4,Healthcare,32,24,0,11.7,0,1,2,0,Graduate,Tier 2,7.0,Product,4,0
+IND0800,Male,412790,1,244,13.1,Healthcare,43,33,1,22.5,0,0,1,0,High School,Tier 1,3.1,Both,9,1
+IND0801,Male,359034,1,263,1.5,Manufacturing,41,41,1,22.4,1,0,2,0,Post-Graduate,Tier 2,6.4,Product,7,0
+IND0802,Female,127486,0,222,2.5,Education,25,34,1,11.3,0,0,5,1,MBA,Tier 1,7.4,Service,3,0
+IND0803,Male,503497,1,608,12.9,Manufacturing,57,39,3,12.1,0,0,2,0,Post-Graduate,Tier 2,2.0,Service,3,1
+IND0804,Male,143516,1,349,10.9,Manufacturing,57,31,2,24.3,0,0,1,1,PhD,Tier 1,3.2,Product,4,0
+IND0805,Female,154642,1,333,6.4,Manufacturing,43,38,1,8.8,0,0,4,1,High School,Tier 1,5.6,Service,1,0
+IND0806,Male,848799,1,413,6.1,Manufacturing,60,31,1,16.8,0,0,4,0,Post-Graduate,Tier 2,2.4,Both,7,1
+IND0807,Male,141975,0,334,8.1,Healthcare,57,31,3,11.4,1,0,4,0,Graduate,Tier 1,8.0,Both,6,0
+IND0808,Female,39343,1,509,0.0,Real Estate,44,32,2,26.7,1,0,4,0,MBA,Tier 3,2.8,Product,4,0
+IND0809,Male,218298,1,530,4.2,Finance,34,24,1,5.3,0,0,3,1,Post-Graduate,Tier 1,6.9,Both,2,0
+IND0810,Male,1287185,1,494,11.5,Technology,34,34,0,28.1,0,0,1,2,Graduate,Tier 3,9.4,Service,6,1
+IND0811,Female,123869,0,197,1.5,Healthcare,50,35,1,11.7,1,0,5,1,MBA,Tier 1,5.3,Product,2,0
+IND0812,Male,5000000,0,242,8.2,Technology,41,37,2,23.0,0,0,5,0,Graduate,Tier 2,4.6,Product,4,1
+IND0813,Female,132965,0,278,6.9,Food & Beverage,41,21,0,24.9,1,0,2,0,PhD,Tier 3,1.2,Service,1,1
+IND0814,Male,429510,1,422,8.1,Consulting,63,29,2,38.3,1,0,1,2,Graduate,Tier 1,1.2,Service,5,0
+IND0815,Female,57361,1,240,3.8,Food & Beverage,60,38,0,16.5,0,0,2,2,MBA,Tier 2,9.3,Product,2,0
+IND0816,Female,2000000,0,232,3.8,Manufacturing,57,34,2,11.3,1,1,5,1,Graduate,Tier 2,10.4,Service,2,0
+IND0817,Female,33236,0,174,3.0,Manufacturing,50,29,0,11.9,1,1,2,2,Graduate,Tier 1,7.1,Both,4,1
+IND0818,Female,158913,0,33,8.5,Education,40,31,0,18.2,1,0,3,2,High School,Tier 1,0.2,Both,2,0
+IND0819,Female,96122,0,261,2.4,Textiles,42,36,1,19.5,0,1,4,0,Post-Graduate,Tier 3,7.1,Product,6,0
+IND0820,Female,222363,1,502,9.0,Food & Beverage,48,39,2,16.1,1,0,3,1,Post-Graduate,Tier 3,4.9,Product,5,1
+IND0821,Female,33690,0,397,2.1,Finance,62,36,1,18.0,0,1,4,3,Post-Graduate,Tier 1,10.5,Service,2,1
+IND0822,Male,320823,1,606,6.2,Consulting,45,43,2,19.6,0,0,4,0,Post-Graduate,Tier 1,1.1,Service,5,0
+IND0823,Female,291472,0,460,4.0,Textiles,64,34,0,12.5,1,1,4,4,Post-Graduate,Tier 2,7.8,Service,3,0
+IND0824,Male,914100,1,298,8.8,Technology,65,24,1,22.6,0,0,1,0,Graduate,Tier 3,10.8,Product,11,1
+IND0825,Male,618669,1,268,0.0,Real Estate,64,32,1,19.8,1,0,1,0,Post-Graduate,Tier 2,9.6,Both,7,0
+IND0826,Male,230639,0,465,4.5,Healthcare,43,37,2,16.6,0,0,2,2,Post-Graduate,Tier 1,11.5,Service,6,1
+IND0827,Female,94540,0,160,5.8,Food & Beverage,68,21,0,10.5,0,1,5,2,MBA,Tier 3,6.7,Service,4,0
+IND0828,Female,92241,1,143,8.2,Education,56,31,2,10.9,0,0,2,3,Post-Graduate,Tier 1,0.6,Product,5,1
+IND0829,Male,1458769,0,188,5.6,Consulting,49,28,1,20.4,0,0,3,1,MBA,Tier 1,1.3,Product,5,1
+IND0830,Male,295819,0,415,6.0,Finance,42,27,1,7.7,1,0,2,2,MBA,Tier 2,8.7,Service,3,0
+IND0831,Female,221150,0,542,3.0,Food & Beverage,32,28,1,13.3,1,1,4,3,Post-Graduate,Tier 3,4.7,Service,4,0
+IND0832,Male,224580,1,278,4.0,Consulting,50,31,2,17.8,0,0,2,2,MBA,Tier 2,6.1,Product,6,1
+IND0833,Male,148929,0,622,4.2,Technology,59,33,2,15.4,0,0,3,0,MBA,Tier 2,3.7,Product,1,0
+IND0834,Male,143636,1,504,2.7,Finance,76,33,0,8.6,0,0,2,2,Graduate,Tier 1,8.7,Service,5,1
+IND0835,Male,320113,1,447,6.4,Retail,54,22,2,11.2,0,0,4,0,High School,Tier 2,4.0,Service,1,1
+IND0836,Male,89457,1,277,10.0,Technology,51,38,0,27.0,0,0,2,0,Graduate,Tier 2,5.0,Product,7,1
+IND0837,Male,222472,0,289,11.9,Finance,45,27,0,12.1,0,0,4,0,MBA,Tier 1,6.5,Product,4,1
+IND0838,Female,97055,0,301,8.3,Technology,67,41,1,19.9,1,1,1,4,MBA,Tier 3,3.7,Product,3,0
+IND0839,Male,2300959,1,396,7.6,Retail,51,30,0,17.5,1,0,4,1,Post-Graduate,Tier 2,5.4,Both,3,1
+IND0840,Male,328156,0,324,6.7,Technology,47,29,1,3.1,0,0,1,1,Post-Graduate,Tier 3,9.5,Product,5,1
+IND0841,Male,493785,0,411,8.6,Technology,46,46,0,10.7,1,0,2,0,PhD,Tier 1,6.9,Service,5,1
+IND0842,Male,662510,1,50,15.9,Real Estate,40,32,1,14.9,0,0,2,0,Graduate,Tier 2,9.5,Product,6,1
+IND0843,Female,177705,1,362,3.3,Retail,29,26,1,13.3,0,0,3,1,PhD,Tier 1,8.8,Both,3,1
+IND0844,Male,246904,1,349,3.2,Healthcare,46,42,0,26.0,1,0,4,1,Graduate,Tier 2,5.4,Product,5,0
+IND0845,Male,138943,0,517,9.0,Finance,55,27,2,13.9,0,0,3,0,Graduate,Tier 1,11.1,Product,3,1
+IND0846,Male,264897,0,385,6.9,Food & Beverage,55,31,1,21.8,0,0,3,1,Graduate,Tier 2,8.4,Service,4,0
+IND0847,Male,692982,0,483,10.7,Finance,72,24,3,27.8,0,0,2,1,Graduate,Tier 1,9.7,Product,5,1
+IND0848,Female,86702,0,391,11.0,Finance,66,41,1,9.0,1,1,4,1,Graduate,Tier 2,3.9,Product,1,1
+IND0849,Female,97988,1,189,7.9,Healthcare,50,28,1,20.6,1,1,2,1,Graduate,Tier 2,2.6,Product,3,0
+IND0850,Male,119792,1,442,2.0,Finance,55,39,1,23.0,1,0,4,0,Post-Graduate,Tier 2,1.4,Service,2,0
+IND0851,Male,570876,1,343,8.4,Technology,44,38,2,10.5,0,0,2,2,Graduate,Tier 2,7.3,Service,2,1
+IND0852,Male,286880,1,242,2.4,Retail,59,37,2,10.4,0,0,2,1,Graduate,Tier 1,8.6,Product,4,1
+IND0853,Male,642438,1,641,6.2,Technology,69,30,0,21.4,0,0,3,0,MBA,Tier 3,7.1,Product,3,1
+IND0854,Male,140757,1,479,6.6,Healthcare,57,38,0,18.8,0,0,1,1,Graduate,Tier 3,1.7,Both,5,1
+IND0855,Male,549362,1,494,4.6,Consulting,45,38,1,24.1,0,1,5,0,Graduate,Tier 2,10.4,Service,4,0
+IND0856,Female,152044,0,114,6.1,Food & Beverage,54,48,2,19.4,1,1,2,0,Graduate,Tier 2,3.7,Both,4,1
+IND0857,Female,31136,0,370,4.5,Food & Beverage,50,34,0,7.7,1,1,1,1,Post-Graduate,Tier 2,1.8,Both,3,0
+IND0858,Male,145045,0,470,6.0,Manufacturing,49,31,1,22.0,1,0,5,0,Post-Graduate,Tier 1,1.9,Both,6,1
+IND0859,Male,495079,0,420,8.9,Consulting,62,33,0,18.8,0,0,1,1,MBA,Tier 2,5.0,Product,10,0
+IND0860,Female,40687,1,166,6.0,Retail,51,32,0,19.5,1,0,3,3,PhD,Tier 3,7.8,Both,2,0
+IND0861,Male,2136912,1,448,9.0,Finance,58,37,1,17.7,0,0,1,0,Graduate,Tier 3,1.6,Service,4,1
+IND0862,Male,664069,1,409,8.8,Real Estate,63,31,0,14.2,0,0,2,2,MBA,Tier 1,7.6,Service,4,1
+IND0863,Male,456889,1,420,10.2,Real Estate,49,32,1,15.6,0,0,3,0,Graduate,Tier 2,3.2,Product,4,0
+IND0864,Male,1233181,1,204,11.3,Food & Beverage,55,35,2,27.2,0,0,3,2,Graduate,Tier 3,6.8,Service,6,1
+IND0865,Female,37816,0,280,6.2,Finance,53,38,1,12.7,1,0,5,1,Post-Graduate,Tier 2,7.9,Product,1,0
+IND0866,Male,1876437,0,441,7.2,Real Estate,51,32,1,4.7,0,0,3,0,Post-Graduate,Tier 1,1.4,Product,3,1
+IND0867,Male,371927,0,384,7.4,Food & Beverage,47,42,1,19.3,0,0,2,2,MBA,Tier 1,8.4,Service,6,1
+IND0868,Female,126963,0,420,3.2,Technology,35,42,3,7.1,1,1,4,2,MBA,Tier 2,7.7,Both,8,0
+IND0869,Male,463153,1,516,4.9,Education,48,34,0,21.3,0,0,1,0,Graduate,Tier 1,2.8,Both,6,1
+IND0870,Female,104212,0,142,8.4,Finance,44,30,2,10.5,1,1,2,4,MBA,Tier 3,5.8,Both,4,0
+IND0871,Male,32203,0,486,11.1,Manufacturing,62,28,0,15.9,0,1,4,1,PhD,Tier 3,7.0,Product,2,0
+IND0872,Female,26044,1,171,8.8,Retail,30,31,3,25.0,1,1,5,1,PhD,Tier 2,0.9,Service,1,1
+IND0873,Female,24547,1,532,4.2,Finance,54,39,1,10.0,1,0,4,1,Post-Graduate,Tier 2,0.0,Service,4,1
+IND0874,Female,102687,0,193,4.4,Technology,48,41,2,22.6,1,0,5,3,Post-Graduate,Tier 3,6.1,Service,6,0
+IND0875,Male,150211,1,287,13.0,Manufacturing,63,26,2,19.1,0,0,3,1,High School,Tier 2,3.5,Product,8,1
+IND0876,Male,440060,1,539,8.3,Finance,52,40,0,9.6,0,0,1,1,Graduate,Tier 1,3.5,Both,3,1
+IND0877,Male,275818,1,484,4.4,Consulting,52,31,0,18.9,0,0,2,2,PhD,Tier 1,6.5,Service,7,0
+IND0878,Male,155922,1,565,5.0,Education,60,29,1,7.3,0,0,4,0,Graduate,Tier 1,3.7,Service,4,0
+IND0879,Male,92499,1,299,8.4,Technology,46,35,0,11.3,0,0,5,0,High School,Tier 1,0.0,Service,6,0
+IND0880,Female,124186,0,514,2.8,Textiles,53,36,0,14.7,0,0,5,2,Post-Graduate,Tier 3,4.4,Product,2,1
+IND0881,Female,46665,0,114,9.0,Technology,58,44,0,17.2,0,1,2,0,MBA,Tier 3,7.9,Both,5,0
+IND0882,Female,44951,0,318,5.3,Retail,35,35,1,28.4,1,0,4,2,Graduate,Tier 2,0.0,Product,6,0
+IND0883,Female,98432,0,149,2.5,Retail,50,43,0,5.8,1,0,3,2,Graduate,Tier 2,3.3,Service,3,0
+IND0884,Male,2406615,1,218,11.4,Food & Beverage,64,32,0,30.1,0,1,3,1,MBA,Tier 3,4.5,Service,6,1
+IND0885,Male,219724,1,407,12.2,Food & Beverage,49,34,2,12.0,0,1,1,1,Post-Graduate,Tier 2,6.1,Product,8,1
+IND0886,Female,88264,0,364,8.8,Consulting,40,33,0,20.0,0,1,3,1,Post-Graduate,Tier 2,0.0,Service,3,0
+IND0887,Male,348867,1,183,3.5,Finance,36,34,1,11.1,0,0,2,0,MBA,Tier 3,6.2,Both,12,0
+IND0888,Female,93776,1,390,3.8,Consulting,50,36,0,16.5,1,0,5,2,Graduate,Tier 2,4.0,Service,3,0
+IND0889,Male,184264,1,422,11.6,Finance,47,31,2,13.3,0,0,2,0,MBA,Tier 1,6.2,Product,5,0
+IND0890,Male,82368,0,266,4.6,Real Estate,51,27,1,15.5,0,0,4,0,MBA,Tier 1,0.5,Product,7,1
+IND0891,Female,224492,1,63,5.6,Consulting,63,36,1,21.1,0,0,4,2,MBA,Tier 3,5.7,Service,6,1
+IND0892,Female,54312,0,542,3.3,Technology,57,34,1,17.9,1,1,3,5,Graduate,Tier 2,2.8,Service,5,0
+IND0893,Male,201627,1,340,6.3,Healthcare,69,41,3,14.0,0,0,5,1,MBA,Tier 2,4.9,Service,7,1
+IND0894,Male,1698906,0,594,2.9,Food & Beverage,54,37,1,15.3,1,0,2,1,Graduate,Tier 1,3.2,Product,3,1
+IND0895,Male,734203,1,511,10.3,Consulting,45,40,0,30.3,0,0,2,0,Graduate,Tier 1,12.3,Product,6,1
+IND0896,Female,122751,1,189,1.8,Manufacturing,43,31,3,10.0,0,0,3,0,Post-Graduate,Tier 1,2.7,Service,8,0
+IND0897,Male,359499,1,284,4.4,Healthcare,35,39,0,8.8,0,0,3,0,MBA,Tier 1,4.7,Product,4,0
+IND0898,Female,126519,1,249,4.3,Healthcare,53,41,1,7.8,1,0,2,1,MBA,Tier 2,3.0,Service,6,0
+IND0899,Male,393166,0,356,6.5,Healthcare,48,34,1,19.9,0,0,4,0,MBA,Tier 3,0.0,Product,8,1
+IND0900,Male,482628,0,506,8.8,Manufacturing,51,36,1,21.8,0,0,3,2,Graduate,Tier 3,6.6,Product,6,1
+IND0901,Male,186386,0,273,5.2,Retail,65,32,0,16.6,0,0,3,0,Graduate,Tier 1,8.5,Product,3,1
+IND0902,Female,64908,1,20,6.8,Education,43,33,0,20.4,0,0,3,0,Post-Graduate,Tier 3,4.2,Service,2,0
+IND0903,Female,131900,0,252,0.5,Food & Beverage,56,27,1,6.5,1,0,2,2,Post-Graduate,Tier 1,2.2,Service,1,0
+IND0904,Male,217271,1,431,3.1,Finance,58,32,2,21.9,0,0,1,1,High School,Tier 1,2.8,Service,7,0
+IND0905,Male,408366,0,443,9.5,Finance,75,29,2,14.6,1,1,5,1,MBA,Tier 2,8.3,Service,5,0
+IND0906,Female,245532,0,370,0.0,Textiles,68,24,2,11.4,1,1,1,1,High School,Tier 3,5.2,Service,3,0
+IND0907,Female,68508,0,233,1.4,Textiles,42,29,1,8.4,1,0,2,3,PhD,Tier 3,4.2,Service,1,0
+IND0908,Male,372277,1,353,12.7,Manufacturing,70,34,2,12.2,0,0,2,0,MBA,Tier 1,2.4,Service,4,0
+IND0909,Male,804405,0,295,6.5,Finance,50,36,1,20.5,0,0,1,2,Post-Graduate,Tier 3,8.7,Product,3,1
+IND0910,Female,35515,0,356,2.0,Retail,47,33,1,19.1,1,0,5,0,MBA,Tier 2,3.1,Service,3,0
+IND0911,Male,676754,0,450,12.8,Real Estate,54,27,1,15.1,0,0,1,0,Graduate,Tier 1,9.5,Both,6,1
+IND0912,Female,120956,0,249,6.8,Textiles,36,36,1,25.0,1,0,4,0,MBA,Tier 2,3.4,Service,4,0
+IND0913,Female,301708,1,356,6.5,Education,63,34,0,5.5,1,1,5,1,Post-Graduate,Tier 3,6.3,Service,2,1
+IND0914,Female,62214,0,134,5.2,Finance,48,33,0,13.4,0,0,4,2,Graduate,Tier 2,4.3,Product,2,0
+IND0915,Male,832948,0,406,7.9,Finance,45,33,1,14.8,0,0,5,2,Post-Graduate,Tier 3,4.0,Product,6,1
+IND0916,Male,408181,1,374,9.2,Technology,56,30,0,15.1,0,0,5,0,Graduate,Tier 3,1.0,Product,5,1
+IND0917,Male,290215,1,278,2.0,Retail,47,34,3,22.1,0,1,3,1,Graduate,Tier 3,3.4,Service,5,0
+IND0918,Female,146002,0,219,7.6,Food & Beverage,36,41,2,16.7,0,1,3,1,Graduate,Tier 1,3.4,Product,2,1
+IND0919,Female,23257,0,218,6.6,Education,47,35,1,22.2,1,1,3,2,Post-Graduate,Tier 3,5.7,Service,3,1
+IND0920,Female,175281,0,146,0.8,Consulting,51,26,0,17.5,0,1,2,3,Graduate,Tier 1,8.6,Both,3,0
+IND0921,Female,92772,0,139,6.3,Consulting,45,42,1,16.2,1,0,1,2,Graduate,Tier 2,8.7,Service,1,0
+IND0922,Female,90321,0,357,6.2,Education,40,38,0,20.8,0,1,5,2,Post-Graduate,Tier 1,2.8,Service,7,1
+IND0923,Male,327321,1,536,7.2,Food & Beverage,44,36,0,20.0,1,0,4,0,MBA,Tier 2,6.9,Product,7,1
+IND0924,Male,288687,1,237,2.2,Healthcare,40,29,0,19.1,0,0,1,0,MBA,Tier 2,1.9,Product,6,1
+IND0925,Male,183338,1,222,8.8,Real Estate,55,39,0,24.0,0,0,2,0,Graduate,Tier 3,3.8,Both,7,0
+IND0926,Female,61133,0,318,0.7,Finance,48,32,1,16.7,0,1,3,2,Graduate,Tier 2,3.9,Service,3,0
+IND0927,Male,1582445,1,489,8.3,Manufacturing,31,36,1,8.4,0,0,1,0,Post-Graduate,Tier 3,7.1,Service,4,0
+IND0928,Male,414006,1,364,7.1,Technology,73,37,2,22.2,0,0,1,0,PhD,Tier 1,5.6,Product,5,0
+IND0929,Male,232957,1,312,9.5,Finance,56,30,0,26.3,0,0,3,1,MBA,Tier 1,8.0,Product,3,1
+IND0930,Female,137947,1,280,4.1,Food & Beverage,46,40,1,14.4,1,0,4,1,Graduate,Tier 1,4.5,Both,5,1
+IND0931,Female,252618,1,180,3.6,Technology,52,23,0,24.9,1,1,2,2,MBA,Tier 2,0.9,Product,2,0
+IND0932,Female,38136,0,302,7.8,Food & Beverage,46,34,0,16.9,0,0,2,0,Post-Graduate,Tier 1,2.5,Product,2,0
+IND0933,Female,42920,0,121,1.1,Education,68,27,0,11.5,1,1,5,1,PhD,Tier 3,1.7,Service,1,0
+IND0934,Female,212154,1,457,9.0,Real Estate,39,29,2,16.0,1,0,5,1,MBA,Tier 3,0.0,Service,2,1
+IND0935,Male,172950,0,733,3.9,Consulting,56,34,1,13.8,0,1,1,1,Post-Graduate,Tier 1,5.8,Product,5,0
+IND0936,Male,212650,0,252,9.9,Finance,55,38,0,25.4,0,0,2,0,Graduate,Tier 2,3.3,Both,3,0
+IND0937,Male,175444,0,473,3.6,Retail,43,35,3,10.1,0,0,1,0,Post-Graduate,Tier 3,5.7,Both,5,1
+IND0938,Female,35646,0,202,4.7,Manufacturing,74,31,0,9.9,1,1,4,4,High School,Tier 1,4.5,Service,4,0
+IND0939,Male,190278,1,339,7.8,Retail,34,28,0,26.4,0,0,2,0,Graduate,Tier 2,7.7,Product,2,0
+IND0940,Female,108464,0,234,5.1,Education,55,28,1,8.0,0,1,4,0,MBA,Tier 1,4.2,Product,1,0
+IND0941,Female,181771,1,295,8.2,Textiles,48,34,1,25.9,1,0,3,0,Post-Graduate,Tier 1,2.8,Service,2,1
+IND0942,Female,72830,0,299,3.7,Food & Beverage,70,44,0,16.1,1,1,5,3,High School,Tier 3,4.9,Both,4,0
+IND0943,Male,445090,1,443,5.5,Technology,65,40,1,11.3,0,1,3,1,PhD,Tier 1,5.3,Product,4,0
+IND0944,Female,38788,0,265,5.0,Consulting,45,45,1,3.6,1,1,5,0,PhD,Tier 2,5.7,Product,3,0
+IND0945,Male,498732,1,733,6.0,Technology,46,29,1,16.1,0,0,3,2,Graduate,Tier 1,4.6,Both,5,1
+IND0946,Female,15314,0,215,6.4,Consulting,47,47,1,9.0,1,0,5,1,PhD,Tier 1,3.9,Service,3,0
+IND0947,Female,57933,0,106,4.8,Healthcare,39,33,0,10.5,0,0,3,5,Graduate,Tier 2,0.0,Service,2,0
+IND0948,Female,135288,0,181,8.9,Finance,38,35,2,17.1,0,0,5,3,Post-Graduate,Tier 3,2.0,Service,5,0
+IND0949,Male,265318,0,486,0.8,Food & Beverage,59,34,1,16.8,0,0,1,1,Graduate,Tier 1,5.4,Service,8,0
+IND0950,Female,140748,0,228,5.5,Textiles,39,51,3,19.8,1,1,5,1,MBA,Tier 2,5.8,Product,1,1
+IND0951,Female,88401,0,301,7.7,Education,47,36,0,12.2,1,0,4,2,MBA,Tier 1,0.9,Product,3,0
+IND0952,Male,613782,1,449,13.4,Technology,44,34,1,18.9,0,0,1,0,Graduate,Tier 1,8.7,Service,4,1
+IND0953,Female,48636,0,123,4.2,Healthcare,45,31,0,13.9,1,1,2,0,MBA,Tier 1,6.9,Service,3,0
+IND0954,Male,468568,0,370,7.8,Technology,55,32,1,23.0,0,0,3,1,Post-Graduate,Tier 1,7.2,Service,2,0
+IND0955,Female,65123,0,126,0.0,Education,59,31,1,12.0,0,1,5,1,PhD,Tier 1,8.1,Service,5,0
+IND0956,Female,28984,1,232,6.8,Education,50,38,1,15.8,0,1,5,5,Post-Graduate,Tier 2,4.5,Both,2,0
+IND0957,Female,84233,1,246,5.9,Food & Beverage,45,33,1,20.5,0,1,3,3,MBA,Tier 3,3.0,Product,5,1
+IND0958,Male,1929559,1,635,8.1,Food & Beverage,44,40,2,20.3,0,0,1,1,MBA,Tier 2,8.2,Product,6,1
+IND0959,Male,435153,0,416,10.4,Manufacturing,60,32,3,24.8,0,0,3,0,Post-Graduate,Tier 2,5.2,Both,3,0
+IND0960,Female,52630,0,425,5.7,Technology,53,31,0,14.5,0,0,4,3,Post-Graduate,Tier 2,6.6,Both,8,0
+IND0961,Male,167956,1,339,7.7,Finance,59,37,2,24.8,0,1,2,0,PhD,Tier 2,2.7,Service,8,1
+IND0962,Male,654923,0,460,7.6,Finance,45,29,2,19.8,0,0,4,1,Graduate,Tier 2,7.1,Service,7,1
+IND0963,Male,26957,1,153,0.0,Real Estate,64,34,1,20.1,0,0,3,0,Graduate,Tier 3,6.2,Product,2,0
+IND0964,Male,151971,1,630,4.2,Food & Beverage,52,36,2,27.8,0,0,1,0,Graduate,Tier 1,6.1,Service,7,0
+IND0965,Female,95688,1,310,1.9,Retail,59,37,0,15.3,1,0,2,3,PhD,Tier 1,5.0,Service,4,1
+IND0966,Female,189661,0,359,3.3,Technology,54,32,1,8.9,1,1,3,1,Post-Graduate,Tier 3,4.4,Both,4,0
+IND0967,Male,245655,1,355,0.7,Food & Beverage,62,30,1,24.9,0,0,3,2,Post-Graduate,Tier 1,5.8,Service,6,1
+IND0968,Male,257112,1,278,7.5,Manufacturing,58,21,1,13.6,0,0,2,0,PhD,Tier 1,5.7,Product,3,1
+IND0969,Male,521845,1,676,4.0,Finance,62,31,0,21.4,1,0,4,0,High School,Tier 2,1.0,Product,5,0
+IND0970,Male,406563,0,543,3.5,Manufacturing,34,33,0,12.4,0,0,1,0,PhD,Tier 3,3.5,Product,4,0
+IND0971,Male,472928,1,528,4.6,Retail,53,33,1,12.5,0,0,2,1,MBA,Tier 2,8.3,Service,5,1
+IND0972,Female,76045,0,29,5.8,Real Estate,34,21,1,25.3,0,0,4,3,MBA,Tier 2,1.9,Both,1,0
+IND0973,Male,727852,0,417,11.4,Real Estate,52,39,1,18.1,0,0,1,0,Post-Graduate,Tier 2,8.1,Product,7,1
+IND0974,Male,1002547,1,333,11.7,Retail,40,27,2,24.4,0,0,2,1,High School,Tier 3,3.6,Service,5,1
+IND0975,Female,8649,0,219,5.1,Consulting,59,38,1,12.8,1,0,2,2,MBA,Tier 3,3.0,Service,4,0
+IND0976,Male,203231,0,300,9.5,Technology,57,36,3,27.9,0,0,2,0,Post-Graduate,Tier 3,5.3,Product,4,0
+IND0977,Male,311314,1,452,6.9,Consulting,46,37,1,12.6,0,0,1,1,Post-Graduate,Tier 2,7.9,Product,8,1
+IND0978,Female,359226,1,408,7.4,Textiles,59,39,1,19.3,0,0,3,3,Post-Graduate,Tier 1,3.3,Service,5,0
+IND0979,Female,143881,1,397,1.8,Textiles,60,36,1,15.7,0,0,4,4,Post-Graduate,Tier 1,3.7,Product,2,1
+IND0980,Female,71756,0,346,8.0,Real Estate,51,25,0,20.3,1,0,5,2,Post-Graduate,Tier 1,3.4,Service,2,0
+IND0981,Male,499166,1,391,4.1,Technology,52,21,2,12.1,0,0,3,0,Post-Graduate,Tier 2,4.2,Product,7,1
+IND0982,Male,115602,1,385,9.4,Technology,57,39,0,15.6,0,0,3,1,MBA,Tier 3,0.0,Both,6,0
+IND0983,Female,186549,1,390,6.9,Textiles,46,36,1,7.1,1,1,3,1,Graduate,Tier 1,2.4,Both,5,1
+IND0984,Male,78458,1,462,9.5,Healthcare,36,38,1,14.3,0,0,1,0,MBA,Tier 1,7.3,Product,5,0
+IND0985,Male,228879,1,379,12.7,Retail,42,28,1,18.9,0,0,3,0,Graduate,Tier 3,1.9,Product,6,0
+IND0986,Male,683256,0,423,1.1,Healthcare,53,28,0,14.4,0,0,2,0,PhD,Tier 3,3.8,Service,3,0
+IND0987,Male,741342,0,393,2.9,Real Estate,52,28,1,11.3,0,0,3,1,Post-Graduate,Tier 1,10.6,Service,2,1
+IND0988,Female,322192,0,286,6.8,Consulting,45,47,0,14.2,1,0,1,1,MBA,Tier 2,0.3,Service,3,1
+IND0989,Male,619918,1,498,11.6,Finance,63,37,1,23.5,0,0,4,0,Post-Graduate,Tier 2,3.5,Product,5,1
+IND0990,Male,556088,1,335,5.5,Finance,44,29,2,25.7,0,0,4,0,Post-Graduate,Tier 1,6.8,Product,4,0
+IND0991,Male,117350,0,535,13.5,Finance,68,29,2,22.4,1,0,3,1,Graduate,Tier 1,5.7,Service,10,0
+IND0992,Female,28213,1,464,5.9,Retail,48,31,0,24.3,0,0,3,2,MBA,Tier 1,3.8,Service,2,1
+IND0993,Male,616833,1,292,10.4,Real Estate,49,38,2,7.8,0,0,4,1,MBA,Tier 2,7.3,Product,7,1
+IND0994,Female,177381,0,246,4.6,Consulting,62,33,1,13.4,0,0,5,1,Graduate,Tier 3,0.7,Service,1,0
+IND0995,Female,162456,0,137,3.1,Finance,52,45,1,7.9,1,0,4,3,Graduate,Tier 1,2.9,Product,4,0
+IND0996,Male,386744,0,541,1.4,Food & Beverage,57,36,1,29.0,0,1,2,1,Graduate,Tier 2,9.4,Product,5,0
+IND0997,Female,18451,0,365,3.6,Real Estate,44,27,1,8.9,1,1,4,0,Post-Graduate,Tier 2,2.8,Product,2,0
+IND0998,Male,338343,1,500,4.1,Real Estate,49,29,1,19.6,0,0,5,0,MBA,Tier 3,8.8,Service,6,1
+IND0999,Male,216203,1,392,7.9,Manufacturing,62,37,1,22.4,0,0,3,1,MBA,Tier 1,4.3,Both,9,0
+IND1000,Male,114064,0,444,7.6,Textiles,65,30,1,15.1,0,0,2,1,MBA,Tier 2,6.3,Product,6,0
+IND1001,Male,494522,0,220,5.4,Consulting,33,43,1,15.4,0,0,2,0,PhD,Tier 2,8.4,Service,6,0
+IND1002,Male,287361,1,420,0.7,Manufacturing,51,33,3,18.6,0,0,3,0,Post-Graduate,Tier 2,3.9,Service,5,0
+IND1003,Male,88673,1,532,9.9,Education,59,30,2,7.5,0,0,2,0,Graduate,Tier 2,9.0,Product,5,1
+IND1004,Male,623090,0,585,5.0,Manufacturing,65,35,0,15.9,1,0,2,1,MBA,Tier 2,3.7,Product,4,1
+IND1005,Male,580915,1,414,4.4,Retail,58,27,1,21.5,0,0,2,0,Post-Graduate,Tier 2,5.0,Both,2,1
+IND1006,Male,1895142,1,411,6.7,Finance,62,32,1,16.0,0,1,1,3,Graduate,Tier 1,1.5,Product,8,1
+IND1007,Female,83490,0,24,3.1,Consulting,48,40,0,17.1,1,0,4,2,Post-Graduate,Tier 1,3.6,Service,3,0
+IND1008,Female,84301,0,20,10.7,Retail,58,38,0,12.7,1,0,3,4,Graduate,Tier 3,1.4,Service,1,0
+IND1009,Female,408390,0,227,9.2,Food & Beverage,62,35,0,6.9,1,0,3,2,Post-Graduate,Tier 2,0.0,Both,5,1
+IND1010,Male,454039,0,198,9.3,Consulting,52,37,2,16.3,0,0,2,1,Graduate,Tier 3,2.3,Both,6,1
+IND1011,Male,1378374,0,487,11.0,Technology,54,31,0,6.4,0,0,4,0,Post-Graduate,Tier 1,11.1,Product,2,1
+IND1012,Female,89418,0,221,4.8,Technology,27,37,0,15.1,0,0,2,6,Graduate,Tier 1,5.7,Product,2,0
+IND1013,Female,57732,0,20,6.1,Manufacturing,48,39,0,19.2,1,1,3,1,Post-Graduate,Tier 2,2.2,Service,4,0
+IND1014,Male,692072,1,311,2.3,Finance,61,39,0,20.4,0,0,1,1,Graduate,Tier 3,10.2,Service,7,1
+IND1015,Male,597990,1,824,0.0,Finance,41,38,1,14.8,0,0,4,0,Post-Graduate,Tier 2,9.6,Both,4,1
+IND1016,Male,283499,1,476,7.6,Real Estate,52,35,1,10.4,1,0,4,2,Graduate,Tier 1,8.3,Both,6,0
+IND1017,Male,649087,1,612,8.8,Technology,64,32,1,16.7,0,1,1,2,Graduate,Tier 3,5.8,Service,4,1
+IND1018,Female,369325,0,410,6.9,Food & Beverage,66,31,1,18.6,0,0,2,1,MBA,Tier 3,0.0,Service,5,0
+IND1019,Male,291544,1,299,5.2,Consulting,52,29,2,11.0,0,0,1,1,Graduate,Tier 1,8.7,Both,3,1
+IND1020,Male,183857,1,534,13.7,Retail,43,40,0,12.2,0,0,1,2,Post-Graduate,Tier 2,4.1,Product,7,1
+IND1021,Male,417844,0,249,6.1,Finance,44,45,1,28.0,0,0,4,1,Post-Graduate,Tier 1,9.9,Product,7,0
+IND1022,Male,563832,1,474,4.6,Retail,48,30,0,11.5,0,0,3,0,Post-Graduate,Tier 3,5.0,Product,7,1
+IND1023,Male,551378,0,604,7.2,Technology,43,33,1,9.0,0,0,3,0,Post-Graduate,Tier 3,2.3,Both,3,1
+IND1024,Male,1036693,0,341,17.0,Consulting,54,36,3,16.8,0,0,2,2,Post-Graduate,Tier 1,5.8,Product,4,1
+IND1025,Female,137243,0,419,10.1,Technology,52,32,1,15.1,1,1,3,2,Post-Graduate,Tier 1,2.2,Both,2,0
+IND1026,Female,167130,0,267,0.0,Food & Beverage,52,43,0,4.3,0,0,5,1,Post-Graduate,Tier 1,1.1,Both,3,1
+IND1027,Female,67502,0,220,6.0,Finance,46,34,0,10.2,0,0,5,2,Graduate,Tier 3,0.0,Service,3,0
+IND1028,Male,127419,1,582,10.2,Technology,47,25,0,19.4,0,0,1,0,MBA,Tier 3,6.0,Product,5,1
+IND1029,Female,6212,0,264,3.0,Finance,62,32,0,28.6,0,0,4,2,Post-Graduate,Tier 3,7.6,Service,3,1
+IND1030,Female,89004,0,245,4.3,Food & Beverage,58,37,0,14.9,1,1,5,0,Graduate,Tier 1,5.0,Service,5,0
+IND1031,Female,96488,0,294,5.5,Healthcare,48,27,0,7.0,1,0,3,2,MBA,Tier 1,2.4,Service,3,0
+IND1032,Male,213953,0,317,6.6,Consulting,35,32,0,22.7,0,0,2,0,MBA,Tier 2,6.6,Product,5,0
+IND1033,Female,179162,0,264,5.7,Healthcare,33,31,2,22.7,0,1,3,0,Graduate,Tier 1,6.9,Service,1,0
+IND1034,Male,1133271,1,504,14.2,Education,38,29,1,14.4,1,0,2,1,Post-Graduate,Tier 1,7.2,Service,5,1
+IND1035,Male,993595,1,164,8.7,Technology,51,26,0,25.1,0,0,2,0,Post-Graduate,Tier 1,5.4,Product,3,1
+IND1036,Female,78598,0,213,3.2,Manufacturing,38,49,1,14.3,1,0,5,3,Graduate,Tier 2,1.5,Service,3,0
+IND1037,Male,625637,0,525,8.8,Technology,51,34,0,20.9,0,0,1,1,Post-Graduate,Tier 1,3.2,Both,5,1
+IND1038,Male,890443,1,456,10.9,Real Estate,51,51,2,9.3,0,0,4,0,High School,Tier 1,6.5,Product,7,0
+IND1039,Female,22214,0,383,7.1,Consulting,59,31,0,18.8,0,0,5,1,MBA,Tier 2,7.3,Product,3,0
+IND1040,Male,1904081,1,341,5.6,Real Estate,60,46,1,15.3,0,0,2,0,Graduate,Tier 1,2.0,Product,7,1
+IND1041,Female,113223,0,236,3.9,Real Estate,46,29,1,28.0,1,0,2,5,Post-Graduate,Tier 1,1.3,Both,4,0
+IND1042,Male,338077,0,478,12.8,Healthcare,40,46,0,19.4,0,0,1,0,MBA,Tier 1,3.1,Both,3,0
+IND1043,Male,132683,1,498,8.6,Consulting,77,32,1,20.3,0,0,3,1,PhD,Tier 1,9.8,Service,2,1
+IND1044,Female,91793,1,162,8.4,Textiles,38,34,3,11.4,0,0,3,0,Graduate,Tier 2,5.5,Service,4,0
+IND1045,Female,377191,0,215,11.4,Retail,54,39,1,8.1,1,1,5,4,Post-Graduate,Tier 3,1.8,Both,3,0
+IND1046,Female,104320,0,160,12.2,Retail,57,33,0,21.8,1,0,4,1,MBA,Tier 3,3.3,Both,4,0
+IND1047,Male,328036,1,527,9.8,Retail,50,39,1,15.2,0,0,4,0,MBA,Tier 2,7.1,Service,8,1
+IND1048,Male,214431,1,505,8.6,Finance,54,32,3,19.7,0,0,3,0,Post-Graduate,Tier 3,4.5,Service,2,1
+IND1049,Male,442228,1,512,9.6,Technology,46,42,0,6.7,0,0,4,0,MBA,Tier 2,6.5,Service,6,0
+IND1050,Male,161347,1,442,2.9,Finance,71,31,0,19.5,0,0,2,0,Post-Graduate,Tier 1,2.8,Product,2,0
+IND1051,Male,235609,1,309,10.3,Education,38,22,0,23.0,0,0,3,0,PhD,Tier 3,5.4,Product,5,0
+IND1052,Female,108212,0,501,4.6,Food & Beverage,48,38,0,14.7,0,1,4,0,PhD,Tier 2,4.5,Service,3,1
+IND1053,Male,222817,1,540,5.9,Finance,55,29,1,18.5,0,0,3,1,MBA,Tier 2,3.5,Product,6,0
+IND1054,Female,375554,0,160,3.6,Consulting,37,45,1,12.7,0,1,3,0,Graduate,Tier 1,7.0,Product,2,1
+IND1055,Female,33998,1,362,2.6,Healthcare,52,33,0,20.6,1,1,4,2,Post-Graduate,Tier 2,0.3,Product,1,0
+IND1056,Female,10299,0,430,9.0,Healthcare,63,46,2,17.0,0,0,2,3,MBA,Tier 2,8.8,Both,3,0
+IND1057,Female,48380,1,318,4.0,Healthcare,44,35,0,32.6,1,1,2,1,Post-Graduate,Tier 2,7.8,Product,5,1
+IND1058,Female,343898,1,311,3.7,Retail,50,34,2,16.2,1,0,5,2,MBA,Tier 1,6.0,Service,2,1
+IND1059,Female,53227,0,323,7.7,Healthcare,69,38,0,13.3,0,1,3,2,Post-Graduate,Tier 2,0.0,Service,6,0
+IND1060,Male,317363,1,357,6.9,Technology,40,41,0,17.5,0,0,2,0,PhD,Tier 3,5.8,Both,5,0
+IND1061,Female,59456,1,275,4.0,Food & Beverage,47,37,1,16.3,0,1,3,2,Post-Graduate,Tier 1,5.4,Service,2,0
+IND1062,Female,156506,0,215,12.7,Education,58,37,1,12.9,1,1,3,4,Graduate,Tier 2,12.9,Product,1,0
+IND1063,Male,362178,1,407,10.8,Consulting,59,30,1,8.9,0,0,3,0,Post-Graduate,Tier 2,3.8,Product,4,1
+IND1064,Male,277631,0,344,12.3,Real Estate,69,41,2,14.3,0,0,3,0,Post-Graduate,Tier 3,9.5,Product,4,1
+IND1065,Female,46612,0,301,2.4,Textiles,52,26,0,2.2,1,0,4,3,MBA,Tier 1,6.3,Product,2,0
+IND1066,Female,172791,0,441,2.1,Food & Beverage,51,29,0,20.3,1,0,3,2,MBA,Tier 2,3.3,Service,1,0
+IND1067,Female,16169,0,206,13.6,Real Estate,33,26,3,13.6,0,1,4,2,MBA,Tier 3,0.0,Service,1,0
+IND1068,Male,385183,0,537,2.6,Finance,71,25,3,21.9,0,1,2,1,MBA,Tier 2,4.0,Product,5,0
+IND1069,Male,651360,1,510,6.0,Consulting,52,26,0,14.0,0,0,1,1,MBA,Tier 2,7.5,Service,5,0
+IND1070,Male,267421,1,402,8.6,Technology,50,33,1,10.0,0,0,3,0,MBA,Tier 2,7.7,Service,6,0
+IND1071,Male,490812,0,320,6.3,Real Estate,52,34,1,17.3,0,0,5,0,MBA,Tier 1,8.8,Product,4,0
+IND1072,Female,106886,0,327,9.9,Education,50,34,1,15.1,1,0,4,2,MBA,Tier 1,7.1,Product,3,0
+IND1073,Male,68960,0,248,5.9,Real Estate,45,37,0,24.9,0,0,3,0,Post-Graduate,Tier 2,3.8,Both,3,1
+IND1074,Female,208007,1,184,5.1,Technology,52,36,0,12.5,0,0,4,0,Post-Graduate,Tier 2,4.7,Product,5,0
+IND1075,Male,809231,1,190,6.4,Finance,55,31,0,17.9,1,0,1,0,High School,Tier 2,6.1,Both,3,1
+IND1076,Male,109614,1,430,2.1,Technology,45,33,3,17.4,0,0,4,0,PhD,Tier 3,9.2,Both,7,1
+IND1077,Male,685739,1,521,4.7,Finance,52,28,0,17.1,0,0,3,0,Graduate,Tier 2,9.4,Both,2,1
+IND1078,Male,252315,1,681,3.4,Retail,45,45,2,11.5,0,0,1,1,Graduate,Tier 2,11.9,Service,7,1
+IND1079,Male,1468212,0,536,8.5,Textiles,38,43,2,19.8,0,0,4,0,MBA,Tier 2,7.7,Service,5,1
+IND1080,Male,698282,0,518,9.6,Technology,57,28,1,17.0,0,0,2,1,MBA,Tier 1,7.9,Product,6,0
+IND1081,Male,230877,0,251,6.7,Healthcare,45,38,1,13.1,0,0,4,0,Post-Graduate,Tier 3,9.3,Product,3,1
+IND1082,Male,1211985,0,292,11.1,Consulting,46,39,1,21.4,0,0,1,0,MBA,Tier 1,3.7,Both,6,1
+IND1083,Male,166498,0,477,5.3,Real Estate,49,37,0,19.1,0,0,2,0,High School,Tier 2,9.0,Product,7,0
+IND1084,Male,906275,0,293,7.1,Technology,48,27,0,15.7,0,0,1,0,Post-Graduate,Tier 2,2.3,Product,8,1
+IND1085,Female,70838,0,221,4.0,Education,40,36,0,13.9,1,1,2,3,Post-Graduate,Tier 2,3.1,Both,3,0
+IND1086,Male,1911226,1,462,5.9,Manufacturing,74,30,2,15.0,1,0,3,1,MBA,Tier 1,0.0,Both,7,1
+IND1087,Male,288827,0,373,6.9,Retail,55,37,1,18.1,0,0,4,1,Graduate,Tier 1,9.5,Both,2,0
+IND1088,Male,752298,0,351,1.5,Finance,56,52,0,20.4,0,0,3,1,Graduate,Tier 3,6.3,Service,9,0
+IND1089,Male,192929,1,516,2.4,Real Estate,63,30,1,15.7,0,0,5,0,MBA,Tier 2,9.5,Product,4,1
+IND1090,Male,629033,0,422,4.3,Technology,47,24,1,10.1,0,0,4,0,MBA,Tier 2,6.6,Service,7,1
+IND1091,Female,55147,1,293,3.3,Consulting,41,36,0,18.2,1,0,4,6,Graduate,Tier 2,0.1,Both,5,0
+IND1092,Female,59258,0,555,6.8,Healthcare,56,31,1,18.8,1,0,3,2,MBA,Tier 2,4.4,Both,1,1
+IND1093,Male,110925,1,388,8.0,Manufacturing,67,30,0,19.3,0,0,2,1,Post-Graduate,Tier 2,8.8,Both,4,1
+IND1094,Female,93232,1,235,5.9,Retail,42,44,0,18.5,1,1,3,5,PhD,Tier 1,0.9,Service,3,0
+IND1095,Female,64549,0,70,0.0,Education,49,46,1,8.0,1,1,1,2,Graduate,Tier 1,0.0,Both,3,0
+IND1096,Female,89625,1,294,9.4,Textiles,55,24,2,11.6,0,0,4,4,MBA,Tier 3,0.7,Both,3,1
+IND1097,Male,584918,0,581,10.6,Technology,60,32,2,16.3,0,0,4,0,Graduate,Tier 1,2.3,Both,5,1
+IND1098,Male,364653,0,363,7.0,Real Estate,41,35,0,18.5,0,0,1,1,MBA,Tier 1,14.0,Service,7,0
+IND1099,Male,280553,0,362,3.5,Consulting,43,26,1,21.7,0,0,3,2,Graduate,Tier 3,6.5,Service,4,0
+IND1100,Female,12963,0,83,1.6,Consulting,36,43,2,10.8,1,1,3,2,MBA,Tier 2,3.7,Product,1,1
+IND1101,Male,117685,1,131,6.3,Finance,56,28,1,13.4,0,1,4,0,MBA,Tier 1,4.1,Both,2,0
+IND1102,Female,58294,0,68,4.3,Finance,33,29,0,5.9,0,1,2,4,Post-Graduate,Tier 3,6.2,Product,2,0
+IND1103,Male,1185603,0,393,8.0,Finance,68,36,1,15.3,0,0,2,0,MBA,Tier 3,2.7,Both,2,1
+IND1104,Female,106786,0,289,5.9,Technology,55,33,0,21.7,0,0,2,2,Post-Graduate,Tier 2,5.5,Service,4,1
+IND1105,Male,857973,1,263,5.2,Finance,59,26,1,16.7,0,0,5,1,PhD,Tier 2,5.4,Both,4,1
+IND1106,Female,102348,1,248,2.5,Retail,36,31,0,11.4,1,1,4,1,MBA,Tier 3,5.8,Service,1,1
+IND1107,Male,227392,1,313,8.5,Finance,58,26,0,13.5,0,0,3,0,Post-Graduate,Tier 2,6.1,Service,1,0
+IND1108,Female,205361,0,268,8.2,Textiles,47,37,0,19.5,1,0,4,0,Post-Graduate,Tier 3,3.6,Service,6,1
+IND1109,Male,186063,1,500,2.7,Consulting,58,29,0,2.0,0,0,2,1,MBA,Tier 3,4.8,Service,7,0
+IND1110,Male,278231,1,301,5.4,Healthcare,55,36,0,26.6,0,0,5,0,MBA,Tier 2,7.6,Product,4,0
+IND1111,Male,387648,1,508,5.0,Retail,56,30,1,14.5,0,0,2,0,Post-Graduate,Tier 1,9.4,Service,3,0
+IND1112,Female,44125,1,441,5.5,Retail,59,34,0,9.3,1,1,4,3,Graduate,Tier 1,4.1,Service,4,0
+IND1113,Male,166238,1,351,12.1,Consulting,55,25,1,26.4,0,0,5,1,MBA,Tier 1,0.2,Service,6,1
+IND1114,Female,69843,0,347,4.3,Textiles,39,33,0,6.2,1,0,4,1,Post-Graduate,Tier 2,4.1,Service,5,1
+IND1115,Female,249856,1,345,4.4,Textiles,59,32,1,13.9,0,0,4,2,Post-Graduate,Tier 1,6.8,Both,4,0
+IND1116,Male,3189767,1,299,11.9,Retail,60,39,0,24.3,0,1,3,4,Post-Graduate,Tier 1,2.2,Product,6,1
+IND1117,Female,36795,0,414,3.7,Education,50,44,1,15.0,1,1,5,1,PhD,Tier 1,6.8,Service,3,0
+IND1118,Male,62242,0,555,2.4,Food & Beverage,46,31,1,16.7,0,0,5,0,MBA,Tier 2,7.4,Service,3,0
+IND1119,Male,315402,0,654,1.3,Food & Beverage,54,36,2,20.8,0,0,3,1,Post-Graduate,Tier 1,2.8,Product,7,0
+IND1120,Male,2513278,1,498,8.6,Finance,44,36,1,14.5,0,0,2,1,MBA,Tier 1,2.1,Service,5,1
+IND1121,Male,101294,0,364,5.3,Real Estate,61,26,0,19.5,0,1,2,1,Graduate,Tier 2,8.5,Product,6,0
+IND1122,Male,190319,1,471,10.1,Food & Beverage,62,24,1,17.1,0,0,3,1,Graduate,Tier 1,5.1,Service,2,1
+IND1123,Male,170839,0,272,5.2,Manufacturing,68,29,1,17.2,0,0,1,1,Post-Graduate,Tier 2,3.4,Both,8,1
+IND1124,Male,484639,1,334,0.0,Real Estate,54,30,1,27.6,0,0,1,0,Graduate,Tier 2,3.4,Service,2,1
+IND1125,Female,61486,0,288,3.3,Real Estate,48,27,1,7.0,0,1,3,1,Post-Graduate,Tier 1,8.9,Product,2,1
+IND1126,Female,32236,0,244,8.2,Real Estate,37,28,0,18.1,0,0,4,1,MBA,Tier 3,2.9,Service,2,0
+IND1127,Male,540318,1,256,6.0,Manufacturing,58,37,1,31.3,0,0,3,0,PhD,Tier 2,8.3,Both,4,0
+IND1128,Male,261930,1,521,9.5,Healthcare,50,34,1,9.9,0,0,1,0,Graduate,Tier 2,12.9,Both,6,0
+IND1129,Male,167786,1,479,3.7,Consulting,40,24,0,23.9,0,0,1,0,Post-Graduate,Tier 1,3.5,Product,1,0
+IND1130,Male,337759,1,533,8.1,Consulting,57,30,3,15.5,0,0,4,0,MBA,Tier 2,7.6,Product,4,0
+IND1131,Male,134539,0,390,2.1,Manufacturing,42,38,0,19.3,0,0,5,0,Graduate,Tier 3,4.2,Both,7,0
+IND1132,Male,287214,0,454,3.6,Manufacturing,60,36,0,22.1,0,0,1,1,PhD,Tier 1,8.1,Service,3,1
+IND1133,Female,32258,0,440,3.6,Real Estate,40,38,1,24.8,0,1,2,0,Post-Graduate,Tier 1,1.0,Service,9,1
+IND1134,Female,30307,0,271,3.0,Textiles,32,41,1,17.4,1,1,5,4,Post-Graduate,Tier 2,5.0,Product,1,0
+IND1135,Male,126620,0,482,4.3,Manufacturing,47,34,0,11.2,0,0,3,2,Graduate,Tier 1,6.9,Both,4,1
+IND1136,Female,88532,0,205,0.0,Education,45,30,0,7.0,0,1,5,2,MBA,Tier 2,1.7,Both,3,1
+IND1137,Male,335289,1,345,8.1,Consulting,40,37,2,15.9,0,0,2,1,Graduate,Tier 2,10.0,Both,2,1
+IND1138,Male,507469,1,206,1.4,Manufacturing,55,33,1,15.7,0,0,1,0,High School,Tier 1,3.1,Product,14,0
+IND1139,Male,1714440,1,163,12.1,Technology,41,23,3,17.7,0,1,3,1,Post-Graduate,Tier 3,8.1,Both,6,1
+IND1140,Male,486808,1,493,11.8,Technology,50,32,1,23.7,0,0,3,0,Graduate,Tier 2,9.8,Both,3,0
+IND1141,Female,24870,0,143,7.7,Food & Beverage,58,33,0,19.5,1,1,5,1,Post-Graduate,Tier 1,4.5,Both,1,0
+IND1142,Male,212923,1,612,5.3,Real Estate,53,37,1,15.8,0,0,2,0,Graduate,Tier 1,6.8,Service,3,0
+IND1143,Female,14692,0,269,12.8,Food & Beverage,46,40,1,20.2,1,1,3,4,Graduate,Tier 2,0.0,Service,5,1
+IND1144,Male,442695,1,498,8.8,Education,59,27,1,15.3,0,0,4,1,Post-Graduate,Tier 1,4.5,Product,4,1
+IND1145,Female,273016,0,304,7.8,Textiles,52,43,0,16.9,1,0,4,2,MBA,Tier 1,8.8,Both,2,0
+IND1146,Male,847554,1,354,8.0,Technology,48,33,1,13.6,0,0,1,0,Post-Graduate,Tier 1,10.5,Both,6,1
+IND1147,Female,46231,1,212,4.9,Textiles,62,42,0,16.6,1,1,5,2,Graduate,Tier 3,6.9,Product,6,0
+IND1148,Male,257106,0,353,3.5,Healthcare,53,36,0,21.7,0,0,5,0,Post-Graduate,Tier 3,4.0,Service,6,0
+IND1149,Male,1352966,0,470,11.2,Technology,50,35,1,13.9,0,0,1,0,Post-Graduate,Tier 1,1.1,Service,3,1
+IND1150,Male,33120,1,454,11.3,Consulting,40,31,0,18.0,0,0,1,1,MBA,Tier 1,5.2,Both,6,0
+IND1151,Female,40458,0,312,6.9,Retail,84,38,0,21.4,1,0,4,2,PhD,Tier 1,0.0,Both,5,0
+IND1152,Female,424270,1,90,4.4,Retail,47,41,0,15.3,0,1,5,2,Post-Graduate,Tier 1,2.2,Service,1,0
+IND1153,Male,234192,1,345,7.3,Manufacturing,54,29,2,15.4,1,0,4,1,MBA,Tier 3,5.8,Product,3,0
+IND1154,Female,181438,1,394,4.2,Education,34,43,1,20.7,1,0,4,2,Post-Graduate,Tier 2,4.2,Service,4,1
+IND1155,Female,71698,1,348,3.6,Real Estate,49,25,0,14.7,1,0,4,1,Graduate,Tier 2,4.5,Product,7,0
+IND1156,Female,214631,0,311,0.9,Technology,39,33,0,12.5,0,0,4,1,Graduate,Tier 3,9.5,Service,4,1
+IND1157,Male,3505222,0,451,10.6,Retail,33,26,2,24.3,0,0,3,1,PhD,Tier 1,8.8,Product,2,1
+IND1158,Male,358572,1,678,6.8,Real Estate,46,34,0,10.6,0,0,2,1,Graduate,Tier 1,3.7,Product,7,1
+IND1159,Male,823295,0,440,7.4,Finance,55,42,1,21.2,0,1,4,0,Post-Graduate,Tier 1,2.3,Service,5,1
+IND1160,Male,619219,0,387,14.4,Technology,55,33,1,10.0,0,0,2,0,MBA,Tier 3,7.3,Service,6,1
+IND1161,Female,27426,0,195,0.4,Textiles,25,39,2,8.1,1,0,4,3,High School,Tier 2,6.9,Service,5,0
+IND1162,Male,96621,1,616,6.1,Consulting,65,32,1,16.8,0,1,1,0,Graduate,Tier 2,4.8,Product,9,1
+IND1163,Female,174836,0,329,6.4,Food & Beverage,45,30,0,2.0,0,1,2,4,MBA,Tier 1,0.0,Service,3,0
+IND1164,Male,122256,1,302,8.5,Real Estate,35,38,1,15.1,0,0,3,0,Post-Graduate,Tier 1,6.6,Service,7,0
+IND1165,Female,44890,0,140,1.3,Healthcare,36,40,3,13.2,1,1,4,2,Graduate,Tier 3,3.8,Service,3,1
+IND1166,Male,250544,0,535,13.5,Education,52,24,1,23.7,0,0,2,1,MBA,Tier 2,3.4,Service,9,0
+IND1167,Male,503919,0,536,9.0,Consulting,46,29,2,12.7,1,0,3,1,Graduate,Tier 2,9.5,Service,3,0
+IND1168,Female,243205,1,219,2.2,Food & Beverage,64,34,3,7.4,0,1,3,2,Post-Graduate,Tier 2,0.0,Service,1,0
+IND1169,Female,126092,1,511,3.7,Technology,39,37,1,5.8,0,1,5,1,MBA,Tier 1,0.0,Service,2,1
+IND1170,Male,245927,1,401,10.2,Manufacturing,48,28,1,14.8,0,1,1,0,Post-Graduate,Tier 3,0.9,Both,8,0
+IND1171,Male,135097,0,159,4.9,Real Estate,63,26,1,13.6,0,0,4,0,High School,Tier 3,1.4,Service,5,0
+IND1172,Female,88714,1,20,2.0,Retail,58,44,3,17.3,0,1,2,1,Post-Graduate,Tier 2,10.6,Service,4,1
+IND1173,Female,217823,1,144,1.4,Textiles,55,35,0,20.9,0,1,5,2,Graduate,Tier 1,5.9,Service,2,0
+IND1174,Male,220401,1,416,6.9,Education,51,42,1,15.9,0,0,1,0,MBA,Tier 2,7.7,Service,6,1
+IND1175,Male,387896,1,470,2.9,Consulting,54,28,2,23.3,0,0,3,0,Graduate,Tier 2,3.3,Product,3,1
+IND1176,Female,34019,0,404,10.2,Food & Beverage,30,29,2,28.3,0,0,4,1,Graduate,Tier 3,2.2,Product,3,0
+IND1177,Female,32375,0,242,6.8,Manufacturing,27,26,2,10.1,1,0,3,3,Post-Graduate,Tier 1,0.0,Product,2,0
+IND1178,Male,547288,1,543,6.6,Technology,61,37,0,24.6,0,0,5,1,High School,Tier 1,4.3,Product,4,1
+IND1179,Female,211662,0,475,1.6,Retail,37,34,1,13.8,1,1,3,0,Post-Graduate,Tier 3,8.7,Service,1,0
+IND1180,Female,111692,1,312,5.6,Consulting,57,48,0,12.1,1,0,4,2,High School,Tier 1,7.0,Product,3,1
+IND1181,Female,29789,0,395,7.7,Healthcare,48,42,0,10.5,0,0,1,1,Post-Graduate,Tier 1,0.0,Product,5,1
+IND1182,Female,46655,0,498,6.5,Technology,26,26,0,9.5,1,0,4,1,MBA,Tier 3,6.1,Both,3,0
+IND1183,Male,1323503,0,102,6.0,Manufacturing,52,24,2,21.6,0,0,3,0,High School,Tier 2,2.1,Service,4,1
+IND1184,Female,254225,0,20,5.5,Food & Beverage,47,25,0,17.9,0,0,4,0,MBA,Tier 1,6.2,Service,5,0
+IND1185,Male,128819,0,267,8.2,Food & Beverage,50,45,0,10.8,1,0,4,1,MBA,Tier 1,7.6,Both,6,0
+IND1186,Female,119348,0,335,11.3,Consulting,38,42,0,12.4,1,0,4,0,Post-Graduate,Tier 1,0.0,Both,2,0
+IND1187,Male,629561,1,96,6.4,Manufacturing,61,34,3,16.2,1,0,1,1,Graduate,Tier 1,6.6,Product,5,1
+IND1188,Male,661764,0,410,6.1,Manufacturing,32,39,1,21.4,0,0,2,1,Post-Graduate,Tier 1,3.4,Product,6,0
+IND1189,Female,161751,1,405,2.0,Manufacturing,56,40,1,5.5,0,0,2,2,Post-Graduate,Tier 3,5.0,Product,4,0
+IND1190,Female,54105,0,251,4.9,Healthcare,57,30,1,11.5,0,1,4,0,PhD,Tier 1,4.9,Service,3,0
+IND1191,Female,40458,0,231,2.6,Retail,41,41,0,19.9,0,1,5,4,MBA,Tier 2,9.4,Service,1,0
+IND1192,Female,15037,1,174,5.4,Food & Beverage,66,39,1,17.0,1,1,5,4,Post-Graduate,Tier 2,4.9,Both,1,1
+IND1193,Male,233428,0,535,4.3,Manufacturing,57,35,0,19.4,0,0,2,1,Graduate,Tier 2,5.0,Product,5,1
+IND1194,Female,78594,0,165,5.3,Food & Beverage,34,37,1,14.9,1,0,2,0,Graduate,Tier 3,0.0,Service,5,0
+IND1195,Female,100478,0,143,3.1,Textiles,36,27,0,12.7,0,1,3,2,Graduate,Tier 1,2.7,Product,1,0
+IND1196,Female,30817,0,80,8.8,Healthcare,36,36,1,20.6,1,1,3,1,Graduate,Tier 1,9.0,Both,1,0
+IND1197,Male,302710,1,361,10.0,Technology,61,23,1,13.3,0,0,1,2,High School,Tier 2,4.7,Product,3,1
+IND1198,Male,663678,1,453,4.8,Consulting,63,26,1,14.9,0,0,2,1,MBA,Tier 1,5.8,Both,6,1
+IND1199,Female,382766,0,403,4.7,Real Estate,40,24,0,20.1,0,0,3,0,High School,Tier 2,5.4,Service,2,1
+IND1200,Male,1450332,1,404,2.8,Finance,48,27,0,21.8,0,1,2,0,MBA,Tier 2,4.2,Service,7,1
+IND1201,Male,129312,1,420,5.0,Real Estate,45,31,1,14.7,0,0,2,1,PhD,Tier 2,10.9,Service,2,1
+IND1202,Male,197213,1,667,11.1,Healthcare,40,38,1,20.8,0,0,4,3,MBA,Tier 2,6.4,Product,5,1
+IND1203,Female,192129,0,430,1.5,Technology,43,28,1,24.8,0,1,5,0,Post-Graduate,Tier 1,3.4,Both,3,1
+IND1204,Male,81981,1,466,8.3,Healthcare,49,21,0,24.9,1,0,3,0,PhD,Tier 1,2.0,Service,5,1
+IND1205,Male,707384,1,513,7.1,Retail,70,31,2,11.8,0,0,2,0,High School,Tier 1,1.9,Service,9,1
+IND1206,Male,277215,0,446,5.7,Real Estate,71,34,2,27.2,0,0,2,2,Graduate,Tier 2,1.8,Both,4,0
+IND1207,Male,829876,1,438,6.0,Healthcare,36,34,3,17.8,0,0,3,1,MBA,Tier 3,2.6,Product,5,1
+IND1208,Female,90192,0,318,4.3,Consulting,46,31,0,2.0,1,1,3,1,MBA,Tier 3,0.0,Both,2,1
+IND1209,Female,141198,0,204,0.0,Food & Beverage,49,36,0,14.8,1,1,4,1,PhD,Tier 1,2.8,Both,1,1
+IND1210,Female,154866,0,242,8.9,Education,60,32,1,13.5,1,0,3,2,Post-Graduate,Tier 1,6.6,Both,5,0
+IND1211,Female,99533,1,44,8.4,Real Estate,44,39,1,15.0,0,1,5,2,Post-Graduate,Tier 2,4.7,Product,2,1
+IND1212,Female,145825,0,452,3.9,Consulting,49,29,1,7.1,0,1,4,2,Graduate,Tier 3,3.7,Service,1,1
+IND1213,Female,21904,1,215,0.8,Real Estate,71,30,1,10.8,1,1,5,1,High School,Tier 3,4.4,Service,4,1
+IND1214,Male,570342,0,512,8.5,Technology,52,28,2,20.0,1,0,2,0,Post-Graduate,Tier 1,8.6,Product,2,1
+IND1215,Male,134914,1,397,3.4,Real Estate,73,29,1,30.9,0,0,3,2,Post-Graduate,Tier 1,10.2,Service,7,0
+IND1216,Male,53742,1,414,8.0,Consulting,67,33,0,16.4,0,1,3,2,Post-Graduate,Tier 2,7.1,Product,7,0
+IND1217,Male,226359,0,509,12.8,Technology,57,24,0,15.4,0,1,2,1,PhD,Tier 2,5.5,Both,2,0
+IND1218,Male,225301,1,310,8.2,Real Estate,60,35,1,27.6,0,0,3,0,Post-Graduate,Tier 2,1.2,Both,5,1
+IND1219,Male,208245,1,485,3.9,Manufacturing,51,41,1,25.3,0,0,4,0,Graduate,Tier 2,6.6,Service,5,1
+IND1220,Male,625698,1,519,1.1,Consulting,48,39,0,7.8,0,0,3,2,Post-Graduate,Tier 3,7.5,Product,4,1
+IND1221,Male,1026053,0,361,5.7,Technology,57,43,3,20.9,0,0,2,1,Graduate,Tier 2,3.4,Service,8,1
+IND1222,Female,509417,0,482,8.1,Textiles,42,32,0,4.0,1,0,4,4,Post-Graduate,Tier 2,0.6,Both,6,1
+IND1223,Female,49824,1,169,6.9,Education,52,36,0,15.2,1,0,5,3,Post-Graduate,Tier 2,3.4,Service,4,0
+IND1224,Male,2051211,1,354,11.5,Technology,50,33,3,20.7,0,0,3,0,PhD,Tier 3,3.0,Product,3,1
+IND1225,Female,39567,0,404,6.6,Finance,58,48,0,14.2,1,0,3,2,Graduate,Tier 1,3.4,Product,2,0
+IND1226,Female,38151,0,389,10.1,Food & Beverage,64,32,2,11.2,1,0,1,5,High School,Tier 2,9.1,Both,2,0
+IND1227,Female,287013,0,251,10.2,Retail,41,34,1,17.1,1,1,4,0,Post-Graduate,Tier 1,2.5,Service,2,0
+IND1228,Male,584480,0,503,2.2,Manufacturing,46,34,0,12.6,0,0,2,0,PhD,Tier 2,8.4,Both,7,1
+IND1229,Male,1951606,1,531,3.2,Education,39,44,0,13.4,0,0,2,0,Post-Graduate,Tier 1,8.3,Both,7,1
+IND1230,Male,872066,1,612,7.8,Finance,73,32,3,18.7,1,0,5,0,Post-Graduate,Tier 2,6.3,Product,3,1
+IND1231,Female,72597,0,150,9.3,Consulting,69,34,1,28.4,1,0,5,2,MBA,Tier 1,0.0,Both,3,0
+IND1232,Male,633096,1,276,14.0,Technology,65,38,2,19.8,0,0,3,1,MBA,Tier 1,6.0,Service,7,0
+IND1233,Male,145096,0,146,1.6,Technology,42,28,0,21.6,0,0,2,0,High School,Tier 2,8.5,Product,5,1
+IND1234,Male,208248,1,379,7.3,Manufacturing,58,33,1,16.7,0,0,4,0,Graduate,Tier 3,6.4,Service,5,1
+IND1235,Female,44476,0,78,5.2,Technology,54,37,0,23.1,1,0,3,0,MBA,Tier 2,3.5,Both,2,0
+IND1236,Male,113514,1,380,6.2,Retail,45,30,0,5.9,0,0,3,0,Graduate,Tier 1,5.2,Service,4,0
+IND1237,Female,320028,1,379,4.5,Textiles,55,41,0,2.9,1,1,2,0,MBA,Tier 1,6.1,Product,1,1
+IND1238,Female,104599,0,395,5.0,Retail,58,42,1,15.5,1,0,4,0,MBA,Tier 3,1.1,Service,5,1
+IND1239,Female,167145,0,163,2.2,Education,53,33,0,6.5,1,1,2,2,MBA,Tier 1,8.4,Both,2,0
+IND1240,Male,77960,0,554,6.0,Finance,47,35,0,22.8,0,0,2,1,Graduate,Tier 1,5.9,Service,7,0
+IND1241,Male,1292020,1,371,10.6,Consulting,51,43,1,16.1,0,0,3,0,High School,Tier 1,5.7,Service,6,1
+IND1242,Male,1354959,0,617,8.2,Retail,45,24,1,9.7,1,0,2,4,Post-Graduate,Tier 2,8.1,Service,6,0
+IND1243,Female,308987,0,245,1.6,Education,37,37,1,20.2,0,1,3,4,MBA,Tier 1,7.1,Service,5,0
+IND1244,Male,269923,1,474,5.3,Real Estate,50,26,2,15.7,1,0,1,0,Post-Graduate,Tier 1,4.4,Both,3,0
+IND1245,Male,1770079,1,521,7.8,Technology,58,34,1,27.3,0,0,3,0,High School,Tier 1,9.9,Service,6,1
+IND1246,Male,606351,0,479,12.3,Technology,54,26,0,21.2,1,0,1,0,Graduate,Tier 3,6.7,Product,5,1
+IND1247,Male,535537,0,436,3.5,Technology,60,23,2,16.3,0,0,1,0,Post-Graduate,Tier 1,5.9,Product,11,0
+IND1248,Male,1443060,1,491,4.0,Manufacturing,66,29,1,15.7,0,0,1,2,Graduate,Tier 1,3.0,Service,4,1
+IND1249,Male,392771,1,296,4.0,Technology,58,39,2,11.6,1,0,2,1,MBA,Tier 3,7.7,Service,3,0
+IND1250,Female,54776,0,174,7.0,Finance,51,46,0,26.2,0,0,1,1,MBA,Tier 1,6.1,Service,6,0
+IND1251,Female,34970,0,248,1.6,Healthcare,61,39,1,21.9,0,0,2,2,Post-Graduate,Tier 3,11.0,Service,4,0
+IND1252,Female,54582,1,382,5.8,Education,41,34,0,15.1,0,0,3,2,Graduate,Tier 1,5.9,Service,6,0
+IND1253,Female,124493,0,212,5.5,Education,62,39,0,5.0,1,1,4,2,Post-Graduate,Tier 3,4.8,Product,2,1
+IND1254,Female,253884,1,136,1.2,Manufacturing,50,27,1,12.7,1,0,3,1,Post-Graduate,Tier 1,5.8,Product,1,0
+IND1255,Female,30927,1,402,2.3,Food & Beverage,51,33,0,22.2,0,0,4,1,MBA,Tier 2,5.6,Service,1,0
+IND1256,Female,38684,0,450,4.6,Retail,50,31,0,15.6,1,1,4,2,MBA,Tier 2,6.1,Service,2,0
+IND1257,Female,307487,0,358,7.0,Food & Beverage,44,34,2,5.2,1,0,3,1,Graduate,Tier 2,5.5,Product,4,1
+IND1258,Female,81903,1,326,6.8,Retail,32,39,2,11.4,1,1,4,1,Graduate,Tier 1,10.1,Service,1,0
+IND1259,Male,1844511,1,579,11.2,Technology,58,35,0,7.1,0,0,4,1,MBA,Tier 3,2.2,Product,3,1
+IND1260,Male,58505,0,406,5.0,Finance,53,44,1,21.8,0,0,4,0,Post-Graduate,Tier 1,6.7,Service,8,1
+IND1261,Female,252755,0,94,7.7,Education,47,37,0,15.8,1,0,5,0,Post-Graduate,Tier 1,0.0,Service,3,0
+IND1262,Male,885890,0,373,8.5,Manufacturing,51,49,1,11.5,0,0,1,0,MBA,Tier 3,2.3,Service,4,1
+IND1263,Female,413506,0,436,8.1,Food & Beverage,35,47,0,19.2,1,1,3,1,Post-Graduate,Tier 1,0.5,Both,6,1
+IND1264,Male,54156,1,531,1.1,Healthcare,50,34,1,17.0,0,0,2,1,Graduate,Tier 1,5.3,Product,7,0
+IND1265,Female,29524,1,396,1.6,Retail,48,46,1,25.3,1,0,5,6,Post-Graduate,Tier 3,1.7,Service,4,1
+IND1266,Male,264976,0,366,0.6,Consulting,59,26,1,36.0,0,0,2,1,Post-Graduate,Tier 1,1.5,Service,11,0
+IND1267,Male,536017,1,290,5.6,Real Estate,37,32,1,17.9,1,0,2,0,Post-Graduate,Tier 1,0.0,Service,9,0
+IND1268,Female,208597,0,82,3.1,Retail,37,29,0,15.9,0,0,3,2,MBA,Tier 2,6.8,Product,1,0
+IND1269,Male,48376,1,506,9.4,Consulting,60,45,0,19.8,0,0,3,1,Post-Graduate,Tier 1,4.7,Service,8,0
+IND1270,Female,49914,0,63,3.8,Textiles,40,35,1,14.2,1,0,5,1,MBA,Tier 3,0.0,Service,5,0
+IND1271,Male,252491,0,311,2.8,Consulting,48,33,0,19.1,0,0,1,2,Post-Graduate,Tier 1,6.3,Service,5,0
+IND1272,Female,59876,0,109,7.4,Technology,45,37,2,11.8,1,0,2,1,PhD,Tier 1,4.8,Both,4,0
+IND1273,Male,194874,0,423,11.0,Technology,50,40,1,19.3,0,0,5,0,Post-Graduate,Tier 2,5.2,Product,5,0
+IND1274,Female,229369,0,72,2.9,Healthcare,52,31,0,13.8,0,1,5,2,MBA,Tier 2,3.4,Service,4,1
+IND1275,Male,98614,1,410,11.4,Technology,55,28,1,22.4,0,0,3,0,Post-Graduate,Tier 3,7.2,Product,7,0
+IND1276,Male,476045,1,399,6.9,Healthcare,48,36,1,12.1,0,0,3,0,MBA,Tier 2,5.9,Service,8,1
+IND1277,Male,1656930,1,560,6.6,Healthcare,62,40,1,19.5,0,0,1,1,Graduate,Tier 1,3.7,Service,3,1
+IND1278,Male,1214243,0,457,9.0,Healthcare,65,21,3,21.0,0,0,2,0,Post-Graduate,Tier 2,0.9,Product,4,1
+IND1279,Male,239790,1,646,10.3,Technology,57,44,1,12.1,0,0,3,2,Graduate,Tier 2,7.4,Service,2,1
+IND1280,Female,74855,0,306,6.4,Healthcare,61,35,1,5.2,1,1,3,1,Post-Graduate,Tier 2,2.3,Service,2,1
+IND1281,Male,279723,1,481,3.2,Technology,40,32,0,21.8,1,0,2,1,Post-Graduate,Tier 1,1.8,Service,6,0
+IND1282,Female,27001,0,148,0.7,Education,54,39,2,11.7,1,1,2,2,High School,Tier 2,2.6,Service,1,0
+IND1283,Female,73513,0,153,7.9,Technology,38,26,3,14.3,1,0,5,5,MBA,Tier 2,9.2,Service,6,0
+IND1284,Female,42386,0,217,0.0,Manufacturing,58,24,1,22.9,1,0,5,2,PhD,Tier 3,5.5,Both,3,0
+IND1285,Male,274769,1,444,5.8,Food & Beverage,50,42,2,23.8,1,0,1,1,Graduate,Tier 2,3.5,Product,2,0
+IND1286,Male,326536,1,371,4.5,Finance,57,47,1,16.1,0,0,3,0,MBA,Tier 3,4.8,Service,9,0
+IND1287,Female,280832,1,182,4.9,Retail,54,24,0,24.1,1,1,4,0,Post-Graduate,Tier 3,1.1,Product,2,1
+IND1288,Male,105907,0,596,8.7,Finance,55,23,0,21.8,0,0,3,0,Graduate,Tier 1,2.9,Product,5,0
+IND1289,Male,501275,1,249,7.9,Food & Beverage,51,31,0,26.1,0,0,1,0,Post-Graduate,Tier 2,6.5,Both,3,1
+IND1290,Male,381955,1,339,4.1,Finance,40,32,0,31.2,0,0,1,1,High School,Tier 3,10.9,Both,6,0
+IND1291,Female,58072,0,194,6.4,Technology,57,21,0,9.0,1,0,3,0,Graduate,Tier 2,3.1,Product,3,0
+IND1292,Female,102832,0,268,11.8,Food & Beverage,55,40,1,20.2,1,0,3,6,MBA,Tier 1,0.0,Service,2,0
+IND1293,Male,1759940,1,445,7.8,Textiles,44,33,1,23.0,0,0,3,0,Graduate,Tier 1,11.5,Both,3,1
+IND1294,Female,130766,1,65,2.8,Textiles,35,25,0,17.8,0,0,5,0,MBA,Tier 3,1.2,Service,3,0
+IND1295,Female,162048,1,177,7.3,Retail,37,30,1,19.8,0,1,5,0,High School,Tier 2,4.1,Service,2,1
+IND1296,Male,366751,1,491,8.2,Consulting,49,35,1,15.1,0,0,5,0,MBA,Tier 2,4.2,Service,4,0
+IND1297,Female,158098,1,306,8.6,Retail,39,40,2,23.4,1,0,3,1,PhD,Tier 1,0.0,Product,1,1
+IND1298,Female,191361,1,263,3.8,Education,40,29,1,9.3,1,0,3,1,MBA,Tier 3,4.9,Product,2,1
+IND1299,Female,93095,0,233,12.6,Food & Beverage,59,41,0,19.1,1,1,5,1,Post-Graduate,Tier 1,2.8,Product,1,0
+IND1300,Male,100827,1,320,3.4,Consulting,52,29,1,28.5,0,0,2,0,Post-Graduate,Tier 2,8.4,Product,4,1
+IND1301,Male,507537,1,479,8.5,Healthcare,46,28,1,22.0,0,0,2,2,Post-Graduate,Tier 1,5.4,Service,6,0
+IND1302,Female,24837,0,303,0.7,Textiles,65,26,3,18.2,1,0,4,3,Post-Graduate,Tier 2,4.6,Product,2,0
+IND1303,Male,203844,1,320,6.3,Finance,59,31,3,12.5,0,0,2,1,Post-Graduate,Tier 3,7.0,Service,6,1
+IND1304,Female,80196,1,288,1.1,Retail,44,41,0,21.8,0,1,3,1,High School,Tier 2,9.7,Service,3,1
+IND1305,Female,69581,0,176,5.4,Retail,61,34,1,12.6,0,0,1,1,MBA,Tier 1,1.7,Service,5,1
+IND1306,Female,324031,0,532,4.3,Consulting,39,37,0,14.2,0,0,1,3,Post-Graduate,Tier 2,6.1,Service,2,1
+IND1307,Male,133600,1,548,9.7,Consulting,50,38,0,16.0,0,0,1,0,MBA,Tier 2,1.9,Product,2,1
+IND1308,Male,177606,0,449,10.5,Finance,58,37,3,22.7,0,0,2,0,High School,Tier 2,6.8,Both,4,0
+IND1309,Female,40615,1,80,2.5,Textiles,46,25,2,24.8,1,1,5,3,High School,Tier 2,3.5,Service,1,0
+IND1310,Female,227977,0,266,4.7,Food & Beverage,44,34,1,9.0,0,0,3,3,Post-Graduate,Tier 2,3.7,Service,3,1
+IND1311,Female,14555,0,449,6.0,Healthcare,60,22,0,16.2,1,0,2,2,Graduate,Tier 3,1.3,Both,2,0
+IND1312,Female,965301,0,253,6.3,Textiles,49,30,2,15.8,0,0,4,2,Post-Graduate,Tier 1,2.1,Both,4,1
+IND1313,Male,438069,1,149,0.8,Technology,53,31,2,19.1,0,0,4,1,MBA,Tier 1,8.4,Product,5,1
+IND1314,Male,1325947,1,513,8.1,Technology,77,31,0,20.1,0,0,5,0,Post-Graduate,Tier 2,3.0,Product,5,1
+IND1315,Male,1283468,1,390,6.5,Real Estate,43,33,1,18.2,0,0,3,0,Post-Graduate,Tier 2,8.1,Product,5,1
+IND1316,Male,57948,0,438,5.6,Real Estate,54,30,0,7.8,0,0,2,0,Graduate,Tier 1,4.3,Service,3,1
+IND1317,Male,501314,0,222,6.4,Technology,42,40,0,18.0,0,0,2,0,Graduate,Tier 1,6.0,Service,4,1
+IND1318,Male,162889,0,231,9.9,Manufacturing,62,28,3,23.4,1,0,2,1,Post-Graduate,Tier 3,2.3,Service,6,0
+IND1319,Male,152478,1,678,4.2,Manufacturing,51,29,1,8.4,0,0,1,0,MBA,Tier 2,6.3,Service,3,1
+IND1320,Male,342482,0,391,8.8,Retail,52,28,3,15.3,0,0,3,1,Graduate,Tier 2,4.8,Service,3,0
+IND1321,Male,2410242,0,692,10.7,Consulting,47,38,0,33.5,0,1,3,2,MBA,Tier 3,6.4,Service,7,1
+IND1322,Male,505405,1,501,6.0,Technology,58,36,0,13.8,0,0,3,1,Post-Graduate,Tier 3,6.9,Product,8,1
+IND1323,Female,10891,1,214,3.8,Food & Beverage,60,35,2,22.2,1,0,4,2,Post-Graduate,Tier 2,4.4,Service,4,0
+IND1324,Female,134831,1,412,7.5,Manufacturing,25,37,2,16.6,1,0,3,3,Graduate,Tier 1,9.9,Both,2,1
+IND1325,Female,154065,0,156,8.6,Finance,49,37,0,13.6,0,0,4,3,MBA,Tier 2,5.1,Service,2,1
+IND1326,Female,157927,1,229,3.9,Retail,71,37,2,16.4,1,0,4,2,MBA,Tier 2,5.1,Service,2,0
+IND1327,Female,146423,0,103,2.6,Food & Beverage,58,39,2,15.5,0,1,4,0,MBA,Tier 1,4.1,Service,3,1
+IND1328,Female,84906,1,340,4.0,Manufacturing,49,42,1,22.4,0,0,3,4,MBA,Tier 2,6.0,Product,4,0
+IND1329,Male,520061,1,432,5.6,Technology,56,36,0,20.4,0,0,3,0,Post-Graduate,Tier 1,2.1,Service,4,1
+IND1330,Female,91322,1,247,5.6,Retail,62,34,0,13.0,1,1,5,2,MBA,Tier 2,0.0,Both,3,0
+IND1331,Male,127769,1,575,8.0,Manufacturing,47,40,0,11.1,0,0,2,2,Post-Graduate,Tier 2,4.4,Both,5,0
+IND1332,Male,441301,1,500,14.3,Finance,59,49,2,26.9,0,0,2,0,Graduate,Tier 2,0.0,Both,6,1
+IND1333,Female,42677,1,374,7.0,Manufacturing,58,41,0,13.0,0,0,3,2,Graduate,Tier 1,4.9,Service,3,1
+IND1334,Male,64989,1,663,8.6,Manufacturing,63,42,0,19.2,0,0,5,1,Post-Graduate,Tier 2,9.3,Both,6,1
+IND1335,Female,45236,0,284,3.8,Food & Beverage,27,29,2,6.5,1,1,4,5,Post-Graduate,Tier 1,0.5,Service,7,0
+IND1336,Female,142849,1,60,7.7,Healthcare,46,33,0,29.5,0,1,3,1,MBA,Tier 1,1.6,Service,2,1
+IND1337,Male,732429,0,415,8.3,Technology,69,43,1,13.9,1,0,4,0,Post-Graduate,Tier 1,9.9,Service,3,0
+IND1338,Male,187769,0,360,2.8,Education,57,43,1,13.9,0,0,3,1,Post-Graduate,Tier 1,9.8,Both,1,0
+IND1339,Male,1321892,1,478,10.5,Finance,53,33,0,19.9,0,0,1,1,MBA,Tier 3,3.7,Product,6,1
+IND1340,Female,134070,0,579,5.6,Food & Beverage,62,34,0,15.0,1,0,4,1,Post-Graduate,Tier 2,5.5,Service,3,0
+IND1341,Female,90076,1,232,12.9,Education,49,40,1,6.9,1,1,2,2,Post-Graduate,Tier 1,10.1,Product,3,1
+IND1342,Female,96104,0,255,4.5,Technology,74,29,0,19.6,1,1,4,4,MBA,Tier 2,1.9,Service,1,0
+IND1343,Male,646540,0,489,13.4,Real Estate,65,26,0,17.1,0,0,1,1,Graduate,Tier 2,5.5,Product,6,1
+IND1344,Female,71677,1,190,5.3,Healthcare,58,32,1,8.6,0,1,2,3,Graduate,Tier 2,7.5,Both,3,1
+IND1345,Male,199758,1,388,7.4,Technology,58,29,2,23.7,0,0,3,2,High School,Tier 3,2.7,Service,7,1
+IND1346,Male,883749,1,342,6.0,Education,54,31,1,17.6,0,0,5,3,Graduate,Tier 2,6.9,Service,7,0
+IND1347,Male,400696,1,561,2.2,Finance,59,44,1,9.8,0,0,2,0,Graduate,Tier 1,9.9,Service,8,1
+IND1348,Male,217174,1,363,7.0,Consulting,34,22,0,23.6,0,0,1,0,Post-Graduate,Tier 1,3.9,Product,4,0
+IND1349,Male,278835,1,395,9.3,Technology,47,30,0,19.5,1,0,2,1,Post-Graduate,Tier 2,7.7,Product,1,0
+IND1350,Male,733366,1,445,8.2,Manufacturing,61,41,1,18.8,0,0,1,1,MBA,Tier 3,7.4,Both,5,1
+IND1351,Female,201298,0,313,3.9,Education,51,34,1,20.7,0,0,5,2,MBA,Tier 1,6.5,Service,2,1
+IND1352,Male,108192,0,566,1.5,Consulting,48,28,1,21.2,0,1,4,3,Graduate,Tier 1,3.4,Service,10,0
+IND1353,Male,229447,1,453,11.5,Education,53,27,0,16.4,1,0,3,0,Graduate,Tier 3,6.1,Product,3,0
+IND1354,Male,354119,1,275,6.5,Retail,70,40,2,12.0,0,0,1,0,Graduate,Tier 2,12.3,Service,6,0
+IND1355,Male,924031,0,444,4.5,Finance,51,21,1,22.0,0,0,1,1,MBA,Tier 1,3.0,Product,3,0
+IND1356,Female,417989,1,239,12.1,Textiles,44,26,0,10.5,1,0,4,1,High School,Tier 2,6.6,Service,4,1
+IND1357,Female,132216,1,201,2.6,Technology,59,34,3,7.5,1,1,4,0,MBA,Tier 1,6.3,Service,1,0
+IND1358,Female,319907,1,327,3.7,Manufacturing,71,38,0,15.7,1,1,5,3,Post-Graduate,Tier 3,2.3,Service,2,0
+IND1359,Male,221167,1,648,6.9,Education,56,27,1,21.8,0,0,2,0,Post-Graduate,Tier 2,6.0,Product,5,1
+IND1360,Male,296142,1,565,8.7,Real Estate,56,42,0,17.3,0,0,4,2,MBA,Tier 2,5.3,Service,3,1
+IND1361,Female,418884,0,191,0.8,Food & Beverage,39,40,0,13.0,0,1,4,1,High School,Tier 2,6.0,Service,3,1
+IND1362,Male,101144,1,326,6.9,Finance,61,33,2,16.2,0,0,4,0,MBA,Tier 2,10.5,Product,4,1
+IND1363,Female,28603,0,94,4.5,Food & Beverage,52,42,3,22.2,0,0,5,2,Graduate,Tier 1,2.3,Product,3,0
+IND1364,Female,128389,0,378,0.0,Food & Beverage,45,35,1,12.1,1,0,2,2,PhD,Tier 2,6.0,Service,3,0
+IND1365,Male,372693,1,580,1.6,Textiles,64,41,2,27.8,0,0,1,1,MBA,Tier 2,0.2,Both,4,1
+IND1366,Male,422382,0,427,5.7,Manufacturing,45,39,0,24.5,0,0,2,0,Post-Graduate,Tier 1,8.2,Both,3,0
+IND1367,Female,214601,0,348,2.9,Food & Beverage,46,47,1,5.5,1,0,4,6,MBA,Tier 2,4.6,Both,1,0
+IND1368,Male,339833,1,371,0.5,Technology,63,28,2,15.7,0,0,2,0,Graduate,Tier 2,3.0,Service,7,1
+IND1369,Female,35331,0,93,3.0,Retail,55,39,0,24.9,0,0,4,7,MBA,Tier 3,7.1,Product,1,0
+IND1370,Female,162731,0,130,6.5,Technology,47,40,1,12.5,1,0,1,7,MBA,Tier 1,6.7,Product,1,0
+IND1371,Male,39505,1,340,8.1,Consulting,58,28,0,15.6,0,0,4,0,Post-Graduate,Tier 1,2.9,Product,7,0
+IND1372,Female,97510,0,241,0.0,Education,50,25,0,10.7,1,0,5,0,Post-Graduate,Tier 1,6.9,Both,3,0
+IND1373,Male,1566908,0,282,7.1,Consulting,58,29,1,15.9,0,0,3,2,Post-Graduate,Tier 3,5.3,Service,3,1
+IND1374,Male,756492,1,691,11.4,Healthcare,73,34,2,24.2,0,0,1,0,PhD,Tier 1,5.3,Service,6,1
+IND1375,Male,416803,1,462,8.7,Technology,42,34,1,24.4,0,0,4,1,High School,Tier 1,9.7,Both,6,1
+IND1376,Male,317858,1,647,8.2,Textiles,60,25,0,3.9,0,0,2,0,Graduate,Tier 2,0.0,Service,6,1
+IND1377,Male,173798,1,491,7.1,Technology,37,30,3,11.0,0,0,2,1,High School,Tier 2,7.5,Product,3,1
+IND1378,Male,208483,1,91,12.2,Real Estate,65,31,1,18.3,0,0,3,1,Post-Graduate,Tier 2,5.0,Service,2,0
+IND1379,Female,124065,1,320,9.0,Healthcare,56,34,2,15.2,1,0,3,2,Graduate,Tier 1,4.0,Both,2,1
+IND1380,Female,183520,0,397,3.3,Retail,52,51,1,14.0,0,0,3,2,High School,Tier 1,6.6,Product,4,1
+IND1381,Male,215325,1,484,4.5,Manufacturing,60,25,2,14.7,0,0,2,2,Post-Graduate,Tier 3,5.5,Product,4,1
+IND1382,Male,87990,1,300,9.7,Education,48,32,1,16.6,1,0,3,2,MBA,Tier 1,1.1,Product,4,0
+IND1383,Male,798414,1,164,4.6,Technology,54,28,3,24.3,0,0,3,1,MBA,Tier 1,4.4,Product,3,0
+IND1384,Male,1294628,1,348,4.9,Textiles,51,38,1,12.1,0,0,3,0,Post-Graduate,Tier 3,5.7,Both,4,0
+IND1385,Female,12351,0,317,6.1,Manufacturing,50,41,1,6.4,1,1,3,1,MBA,Tier 3,4.7,Service,3,0
+IND1386,Male,386212,1,176,10.5,Finance,54,38,0,17.2,0,0,3,0,Graduate,Tier 1,0.0,Product,6,0
+IND1387,Male,294361,0,218,6.0,Food & Beverage,52,27,1,21.3,0,0,5,2,MBA,Tier 1,3.6,Service,5,0
+IND1388,Male,388401,1,442,5.3,Education,60,41,1,11.7,0,0,2,0,MBA,Tier 1,2.4,Product,3,1
+IND1389,Female,197955,1,366,0.3,Food & Beverage,56,52,1,21.5,1,0,4,2,Graduate,Tier 1,6.7,Product,2,1
+IND1390,Male,96566,0,617,7.8,Retail,64,27,2,11.1,0,0,1,1,Graduate,Tier 2,2.7,Both,3,0
+IND1391,Male,507767,1,315,11.2,Education,67,30,1,11.0,0,0,1,1,Post-Graduate,Tier 2,6.4,Product,11,0
+IND1392,Female,231161,0,264,6.7,Finance,48,32,0,21.1,0,1,3,3,Graduate,Tier 3,5.7,Service,4,1
+IND1393,Male,555502,0,445,9.6,Manufacturing,58,21,0,30.5,0,0,2,0,Graduate,Tier 1,4.2,Service,5,1
+IND1394,Male,197150,0,623,10.0,Manufacturing,41,39,2,11.0,0,0,5,0,MBA,Tier 2,6.9,Product,7,0
+IND1395,Female,106918,1,323,12.3,Finance,55,32,1,2.0,1,0,2,2,MBA,Tier 1,5.9,Product,6,0
+IND1396,Female,43503,0,271,6.7,Finance,54,36,1,12.8,1,1,4,3,MBA,Tier 3,5.0,Both,1,0
+IND1397,Male,903440,1,464,8.4,Healthcare,52,26,2,18.8,0,1,4,1,Post-Graduate,Tier 1,4.1,Service,4,1
+IND1398,Male,159154,0,679,13.2,Finance,65,28,1,9.5,0,0,1,0,Graduate,Tier 1,6.3,Both,3,1
+IND1399,Female,90258,0,310,7.5,Food & Beverage,58,36,1,20.7,1,1,4,2,MBA,Tier 2,6.2,Service,4,0
+IND1400,Female,63083,0,302,3.7,Healthcare,51,30,0,17.3,1,1,5,1,MBA,Tier 2,8.5,Product,4,0
+IND1401,Male,230160,1,559,11.2,Education,44,36,0,18.1,0,0,4,0,MBA,Tier 2,4.1,Both,5,1
+IND1402,Male,74896,1,294,6.3,Technology,49,35,0,9.8,0,0,2,0,MBA,Tier 3,3.7,Product,3,0
+IND1403,Male,2386691,1,354,8.4,Consulting,58,41,1,27.4,0,0,2,1,MBA,Tier 1,2.4,Both,6,1
+IND1404,Male,109149,1,241,7.0,Food & Beverage,63,47,1,24.6,0,0,3,0,MBA,Tier 2,3.2,Product,3,0
+IND1405,Female,185235,1,227,8.3,Real Estate,45,31,0,7.3,1,0,5,2,MBA,Tier 2,7.7,Service,1,0
+IND1406,Female,96759,0,177,8.2,Education,47,34,2,20.2,1,0,4,1,MBA,Tier 2,6.5,Both,5,0
+IND1407,Male,252917,0,288,1.7,Food & Beverage,49,35,1,25.5,0,0,1,0,Post-Graduate,Tier 1,7.7,Product,6,0
+IND1408,Female,257533,0,21,7.6,Healthcare,41,44,0,22.8,0,1,2,3,Post-Graduate,Tier 1,9.0,Product,3,0
+IND1409,Female,75096,0,288,3.9,Education,40,40,1,10.1,1,0,5,2,Graduate,Tier 3,5.3,Service,4,0
+IND1410,Male,522053,0,349,4.8,Technology,52,34,0,23.4,0,0,3,0,Post-Graduate,Tier 2,10.0,Product,5,0
+IND1411,Male,212300,1,381,8.4,Education,63,31,2,16.2,0,0,3,1,High School,Tier 2,4.8,Both,1,0
+IND1412,Male,631963,0,451,10.5,Finance,61,40,0,11.6,1,1,4,1,PhD,Tier 2,8.1,Product,5,1
+IND1413,Male,627517,0,395,3.9,Finance,74,28,2,6.3,0,0,3,0,PhD,Tier 3,5.9,Product,3,0
+IND1414,Female,433199,0,308,5.3,Retail,55,35,1,3.2,1,1,3,5,MBA,Tier 1,3.8,Service,4,1
+IND1415,Male,185124,1,495,6.4,Technology,51,28,0,20.1,0,0,1,0,Graduate,Tier 3,6.0,Both,10,0
+IND1416,Male,306611,1,276,5.6,Finance,49,35,1,10.1,0,1,5,0,MBA,Tier 3,10.5,Service,4,0
+IND1417,Female,29642,1,239,6.9,Food & Beverage,60,36,0,20.4,1,1,3,0,PhD,Tier 2,1.9,Service,1,1
+IND1418,Male,898136,1,570,7.8,Healthcare,55,27,2,15.1,0,0,2,1,High School,Tier 1,0.7,Product,5,1
+IND1419,Male,690755,1,464,6.5,Textiles,61,35,1,25.1,0,0,3,1,Graduate,Tier 3,5.0,Both,3,1
+IND1420,Female,47858,0,241,5.4,Finance,43,31,2,5.5,0,1,4,1,Post-Graduate,Tier 3,4.2,Service,5,0
+IND1421,Male,418238,1,399,7.4,Finance,59,31,1,18.1,0,0,2,0,MBA,Tier 3,9.8,Product,4,1
+IND1422,Male,199071,1,359,11.2,Manufacturing,56,29,0,16.3,1,0,4,1,Post-Graduate,Tier 3,7.0,Product,2,0
+IND1423,Female,76229,0,272,0.0,Food & Beverage,48,32,0,15.5,1,1,3,3,Graduate,Tier 2,2.6,Service,2,0
+IND1424,Male,390622,0,381,9.8,Manufacturing,55,35,1,9.8,1,0,3,1,MBA,Tier 2,7.9,Product,5,1
+IND1425,Female,139003,0,356,4.3,Food & Beverage,57,36,1,21.9,0,1,1,2,MBA,Tier 2,10.2,Service,2,0
+IND1426,Female,138771,0,166,3.0,Retail,43,34,0,8.7,1,1,3,3,Post-Graduate,Tier 2,5.3,Service,4,0
+IND1427,Female,43690,0,411,7.0,Finance,45,35,2,19.3,1,0,3,1,Post-Graduate,Tier 1,3.9,Product,1,1
+IND1428,Female,153346,0,262,8.9,Retail,61,43,2,18.9,0,0,3,2,Post-Graduate,Tier 1,4.0,Service,2,0
+IND1429,Male,570753,1,312,4.7,Finance,60,27,2,13.9,1,0,3,1,MBA,Tier 3,3.7,Product,5,1
+IND1430,Male,371931,0,420,3.2,Manufacturing,54,40,1,16.4,0,0,2,2,Graduate,Tier 3,5.3,Service,5,0
+IND1431,Male,344216,0,510,7.7,Consulting,43,40,1,23.9,0,1,4,2,MBA,Tier 1,3.7,Service,2,1
+IND1432,Female,267108,0,283,8.3,Real Estate,57,47,0,12.3,0,1,3,0,Post-Graduate,Tier 1,9.9,Product,2,1
+IND1433,Female,53622,0,225,6.8,Textiles,46,28,1,13.6,1,1,4,2,Post-Graduate,Tier 3,4.0,Product,1,0
+IND1434,Female,86262,0,287,7.2,Healthcare,33,21,3,14.9,1,0,4,0,Graduate,Tier 3,3.0,Service,1,0
+IND1435,Male,166990,1,419,1.7,Technology,62,37,1,13.3,1,0,2,0,PhD,Tier 2,0.0,Service,4,0
+IND1436,Male,55847,0,455,8.7,Technology,69,40,1,21.9,0,0,3,1,MBA,Tier 2,7.2,Both,6,1
+IND1437,Male,1197654,1,451,7.6,Healthcare,60,47,0,14.3,1,0,4,1,Post-Graduate,Tier 2,5.3,Service,4,1
+IND1438,Male,282815,0,395,4.3,Manufacturing,47,40,2,28.0,0,0,2,0,Graduate,Tier 3,0.8,Product,9,0
+IND1439,Male,426310,1,930,7.3,Consulting,62,23,1,22.0,1,0,2,0,Post-Graduate,Tier 3,4.9,Product,7,1
+IND1440,Female,75937,1,471,10.0,Education,47,37,1,12.9,1,0,1,5,MBA,Tier 1,6.3,Service,2,0
+IND1441,Female,131268,0,353,5.0,Food & Beverage,52,32,2,9.7,1,1,4,1,PhD,Tier 3,0.5,Service,2,0
+IND1442,Male,418121,1,430,4.0,Healthcare,68,21,2,26.3,0,1,3,1,Graduate,Tier 3,8.6,Product,1,1
+IND1443,Female,187672,1,486,1.2,Retail,38,38,3,13.8,1,0,5,0,MBA,Tier 1,4.5,Both,2,1
+IND1444,Male,260613,1,576,5.6,Real Estate,61,33,0,25.4,0,0,4,0,Graduate,Tier 1,4.6,Product,4,1
+IND1445,Male,900122,1,429,6.8,Healthcare,51,28,1,27.7,0,0,2,1,Post-Graduate,Tier 3,8.7,Service,4,1
+IND1446,Male,335527,0,645,10.3,Finance,52,33,0,11.8,1,1,4,1,Post-Graduate,Tier 2,4.3,Service,6,0
+IND1447,Male,673709,1,520,7.2,Manufacturing,64,31,1,28.0,1,0,1,3,Graduate,Tier 3,9.3,Product,3,1
+IND1448,Female,244503,0,197,11.0,Real Estate,56,39,1,8.0,1,0,4,1,Graduate,Tier 3,1.2,Both,4,0
+IND1449,Female,166742,0,409,2.3,Education,65,34,0,19.9,1,0,4,2,Graduate,Tier 3,7.1,Service,5,1
+IND1450,Male,469398,0,508,6.7,Consulting,57,29,0,20.4,0,0,3,0,PhD,Tier 3,7.3,Product,5,0
+IND1451,Female,124136,0,346,0.0,Technology,33,38,1,13.8,1,0,5,4,Post-Graduate,Tier 1,5.1,Product,4,0
+IND1452,Male,1764903,1,454,9.2,Food & Beverage,63,21,1,12.1,0,0,3,2,MBA,Tier 3,9.8,Service,3,1
+IND1453,Male,431367,1,621,3.3,Technology,51,26,2,28.3,0,0,4,0,Post-Graduate,Tier 2,3.4,Service,4,1
+IND1454,Male,478077,0,274,5.4,Manufacturing,60,29,1,6.9,0,0,1,2,Graduate,Tier 2,0.6,Service,4,1
+IND1455,Female,129234,1,194,6.9,Retail,56,45,0,11.2,1,1,5,2,MBA,Tier 3,5.1,Service,4,1
+IND1456,Female,50284,0,239,6.4,Food & Beverage,55,37,1,10.8,1,0,4,0,Post-Graduate,Tier 2,7.6,Product,5,0
+IND1457,Male,78497,1,218,2.6,Food & Beverage,61,33,1,19.8,0,0,3,0,MBA,Tier 2,7.4,Service,7,0
+IND1458,Male,474651,1,303,10.9,Consulting,69,30,0,30.2,0,0,1,0,MBA,Tier 3,9.3,Product,7,1
+IND1459,Male,98525,1,220,4.5,Consulting,56,36,1,20.0,0,0,2,0,PhD,Tier 1,2.1,Product,6,0
+IND1460,Female,46600,0,72,3.6,Retail,40,40,0,2.0,0,1,1,2,Post-Graduate,Tier 1,5.4,Product,4,0
+IND1461,Female,35266,0,279,1.2,Consulting,28,36,0,4.9,1,1,2,4,MBA,Tier 2,4.2,Product,3,0
+IND1462,Female,74181,1,285,3.8,Education,43,47,0,16.0,0,1,3,1,MBA,Tier 1,4.7,Both,4,0
+IND1463,Female,80628,1,20,6.3,Finance,47,42,0,19.2,1,0,2,0,PhD,Tier 3,7.4,Both,4,1
+IND1464,Male,132229,1,727,11.3,Finance,47,36,0,16.8,0,1,2,2,MBA,Tier 3,1.8,Both,6,1
+IND1465,Male,239618,0,379,7.1,Food & Beverage,63,25,1,13.9,0,0,4,0,Post-Graduate,Tier 2,11.5,Service,2,0
+IND1466,Female,64694,0,279,4.2,Retail,53,31,0,20.9,0,1,4,0,Post-Graduate,Tier 2,3.9,Product,2,0
+IND1467,Female,95996,0,204,2.9,Food & Beverage,46,25,2,16.8,1,1,4,3,MBA,Tier 2,7.4,Service,4,0
+IND1468,Male,219970,1,374,8.9,Real Estate,49,39,2,22.1,0,0,3,0,MBA,Tier 3,1.5,Service,2,0
+IND1469,Male,282274,0,383,4.2,Manufacturing,55,25,1,13.3,0,0,1,1,PhD,Tier 2,6.0,Product,4,1
+IND1470,Male,238350,1,430,14.4,Healthcare,66,35,1,27.1,0,0,2,1,Post-Graduate,Tier 1,5.9,Product,11,0
+IND1471,Female,61201,0,257,10.0,Real Estate,60,42,1,7.8,1,1,4,1,MBA,Tier 2,4.1,Product,3,1
+IND1472,Female,195749,0,136,5.6,Education,44,38,0,7.1,1,0,1,4,Post-Graduate,Tier 2,5.6,Service,4,0
+IND1473,Female,32518,1,89,5.8,Education,51,40,0,15.8,1,0,2,2,MBA,Tier 1,2.0,Service,2,1
+IND1474,Female,64875,1,344,5.6,Healthcare,56,47,2,19.4,1,1,2,1,MBA,Tier 2,6.6,Both,2,1
+IND1475,Male,515217,0,356,4.9,Manufacturing,56,38,1,11.7,1,0,3,1,Post-Graduate,Tier 3,2.9,Service,6,0
+IND1476,Male,339234,0,468,7.8,Finance,56,41,1,23.5,0,0,3,0,MBA,Tier 2,3.4,Service,4,1
+IND1477,Male,66762,0,675,5.1,Healthcare,53,34,0,15.0,0,0,4,0,High School,Tier 2,3.2,Both,1,1
+IND1478,Female,66854,1,263,7.2,Technology,47,32,0,27.1,1,1,3,1,MBA,Tier 2,1.3,Service,4,0
+IND1479,Male,255596,0,461,9.7,Education,47,26,1,27.7,0,1,2,1,Graduate,Tier 2,5.8,Product,6,0
+IND1480,Male,104368,0,658,2.6,Technology,65,41,0,20.9,0,0,3,0,Graduate,Tier 2,4.2,Product,5,1
+IND1481,Male,688608,0,566,11.2,Finance,54,35,2,31.1,0,0,3,3,MBA,Tier 1,6.4,Product,4,0
+IND1482,Male,354415,1,655,5.0,Consulting,54,27,0,17.6,0,0,5,0,Post-Graduate,Tier 2,5.9,Service,3,0
+IND1483,Female,151231,0,20,1.5,Food & Beverage,40,49,1,10.6,0,0,2,0,MBA,Tier 2,5.1,Service,2,0
+IND1484,Male,78930,0,609,6.9,Consulting,50,32,2,23.3,0,0,4,1,MBA,Tier 2,4.6,Product,7,0
+IND1485,Male,174552,1,242,5.5,Technology,62,31,0,8.7,0,0,5,0,MBA,Tier 2,6.5,Service,6,0
+IND1486,Male,235542,0,231,8.5,Finance,47,22,1,9.8,0,0,3,0,Graduate,Tier 2,8.5,Service,9,1
+IND1487,Male,369159,1,471,3.0,Technology,60,40,2,21.5,1,0,2,0,Graduate,Tier 3,8.1,Service,8,0
+IND1488,Male,222757,1,588,6.9,Textiles,58,32,0,7.0,0,1,3,0,PhD,Tier 1,9.1,Product,5,1
+IND1489,Male,2770938,0,409,11.3,Finance,48,30,1,15.8,0,0,1,0,Post-Graduate,Tier 2,4.9,Product,7,1
+IND1490,Male,452692,1,348,8.8,Technology,59,35,0,22.9,0,0,1,1,Graduate,Tier 2,4.5,Product,9,1
+IND1491,Male,231217,0,524,6.9,Education,38,39,1,23.6,1,0,5,1,MBA,Tier 1,10.3,Product,5,1
+IND1492,Female,124263,0,228,5.0,Retail,44,38,0,4.5,1,1,5,3,MBA,Tier 2,8.9,Service,4,0
+IND1493,Female,45271,0,237,4.4,Food & Beverage,53,38,1,10.6,0,1,5,0,Post-Graduate,Tier 1,1.3,Service,3,1
+IND1494,Male,55721,1,433,7.6,Healthcare,55,36,1,15.0,1,0,3,0,Graduate,Tier 1,10.8,Service,4,1
+IND1495,Male,219660,1,350,4.9,Technology,65,45,2,16.6,0,0,5,1,Post-Graduate,Tier 2,10.5,Both,5,1
+IND1496,Male,839857,1,321,9.0,Retail,56,48,1,15.8,0,0,3,2,Graduate,Tier 1,7.8,Service,5,1
+IND1497,Female,106719,0,249,7.8,Education,39,39,2,8.2,1,0,4,4,Graduate,Tier 1,6.1,Service,1,0
+IND1498,Female,257619,1,164,3.4,Food & Beverage,42,40,1,14.2,1,1,5,2,PhD,Tier 1,4.4,Service,2,0
+IND1499,Male,283495,1,336,1.2,Manufacturing,64,24,1,7.5,1,0,1,0,High School,Tier 1,5.8,Product,3,0
+IND1500,Male,195525,1,432,7.4,Education,68,21,2,21.2,0,0,4,0,Post-Graduate,Tier 3,9.0,Both,3,1
+IND1501,Female,101227,1,243,2.0,Food & Beverage,25,36,2,26.2,1,0,5,1,MBA,Tier 2,7.4,Service,5,1
+IND1502,Male,139210,1,247,12.1,Healthcare,46,35,1,12.5,1,0,2,1,High School,Tier 3,8.5,Product,6,1
+IND1503,Female,132675,1,223,3.8,Technology,64,35,1,10.2,1,0,3,2,Post-Graduate,Tier 3,4.6,Service,4,1
+IND1504,Female,89827,1,65,8.7,Food & Beverage,50,41,1,8.7,1,0,4,2,MBA,Tier 3,2.5,Product,4,1
+IND1505,Male,323023,0,411,13.6,Consulting,58,31,0,13.5,0,0,3,0,Post-Graduate,Tier 1,6.7,Service,6,1
+IND1506,Male,369296,0,404,9.9,Education,54,37,1,29.1,0,0,2,2,Post-Graduate,Tier 2,7.3,Service,6,0
+IND1507,Male,238085,1,376,8.7,Retail,55,21,1,17.6,0,0,2,1,PhD,Tier 1,7.0,Service,1,1
+IND1508,Male,142510,0,529,7.9,Finance,67,41,1,17.1,0,0,2,0,MBA,Tier 1,1.5,Product,4,0
+IND1509,Female,30434,0,179,4.2,Textiles,58,43,2,19.6,1,0,2,3,Post-Graduate,Tier 1,2.7,Service,4,0
+IND1510,Male,343477,1,342,9.9,Finance,36,21,0,11.7,0,0,4,0,Post-Graduate,Tier 1,9.2,Product,4,0
+IND1511,Female,261675,0,228,9.7,Education,56,39,0,14.3,1,0,4,1,MBA,Tier 2,5.7,Product,2,0
+IND1512,Female,64182,1,165,6.3,Textiles,47,39,0,26.6,0,0,3,0,MBA,Tier 2,3.7,Product,7,1
+IND1513,Male,727847,1,602,11.8,Real Estate,46,39,1,23.7,0,0,2,0,Post-Graduate,Tier 1,4.7,Product,6,1
+IND1514,Male,457245,1,496,13.1,Technology,49,36,3,19.4,0,0,1,0,Graduate,Tier 2,6.3,Product,3,1
+IND1515,Female,354762,0,189,9.0,Education,59,30,0,14.2,1,1,2,2,Post-Graduate,Tier 1,2.4,Service,3,1
+IND1516,Female,64817,0,366,6.7,Education,50,22,1,10.0,0,0,3,3,Post-Graduate,Tier 2,5.7,Service,4,0
+IND1517,Male,738335,1,462,7.7,Healthcare,58,43,1,7.9,0,0,3,1,Post-Graduate,Tier 2,4.7,Service,6,1
+IND1518,Male,468534,0,557,7.3,Technology,53,21,1,20.6,0,0,3,0,MBA,Tier 1,5.2,Both,5,1
+IND1519,Female,72538,0,436,5.2,Textiles,76,35,0,13.7,0,0,3,3,Graduate,Tier 1,4.8,Service,3,1
+IND1520,Male,355855,1,313,4.1,Real Estate,71,35,0,22.2,0,0,1,0,Graduate,Tier 2,5.1,Service,6,0
+IND1521,Male,175373,1,467,8.9,Healthcare,57,39,2,29.1,0,0,1,1,Post-Graduate,Tier 1,12.1,Product,5,0
+IND1522,Female,30531,0,261,5.5,Education,34,25,0,29.2,1,1,5,3,MBA,Tier 2,3.5,Service,5,0
+IND1523,Female,58670,1,160,4.4,Technology,43,41,0,13.7,0,0,3,3,Graduate,Tier 2,5.4,Service,2,1
+IND1524,Female,20715,0,554,8.6,Technology,44,34,0,13.6,0,0,4,2,MBA,Tier 3,9.4,Service,2,0
+IND1525,Male,273249,1,508,1.5,Food & Beverage,65,38,2,4.5,0,0,3,1,Post-Graduate,Tier 3,11.6,Product,4,1
+IND1526,Male,189613,1,647,7.8,Textiles,46,30,1,7.9,0,0,2,1,Post-Graduate,Tier 3,6.6,Service,6,1
+IND1527,Male,129290,0,542,6.7,Finance,47,42,1,10.2,0,0,2,2,MBA,Tier 1,6.5,Both,7,0
+IND1528,Male,1066319,1,413,7.0,Technology,49,32,1,13.0,0,0,4,0,Graduate,Tier 2,11.9,Service,6,1
+IND1529,Male,334527,1,525,10.8,Retail,41,44,0,27.5,0,0,4,1,MBA,Tier 1,7.7,Both,2,0
+IND1530,Male,381927,1,679,8.6,Retail,52,26,1,7.3,0,0,3,0,MBA,Tier 1,2.7,Product,2,1
+IND1531,Male,98185,0,379,10.5,Consulting,42,24,0,12.3,0,0,2,1,MBA,Tier 2,5.8,Product,3,0
+IND1532,Male,116514,0,491,9.3,Technology,55,32,2,18.4,0,0,3,1,Graduate,Tier 2,9.0,Service,3,1
+IND1533,Male,116649,1,258,12.3,Technology,67,38,3,15.2,0,1,1,1,Graduate,Tier 1,0.0,Product,5,0
+IND1534,Male,359172,1,351,8.9,Consulting,49,33,0,20.1,0,0,2,0,MBA,Tier 2,8.4,Both,5,1
+IND1535,Female,55625,1,247,2.4,Education,54,29,1,20.3,0,0,1,3,Graduate,Tier 3,1.9,Service,1,0
+IND1536,Male,218625,1,337,7.9,Consulting,56,33,1,17.7,0,0,4,0,PhD,Tier 2,0.3,Both,2,0
+IND1537,Female,257506,1,330,10.2,Food & Beverage,37,36,0,18.9,0,0,5,3,Post-Graduate,Tier 1,0.0,Both,4,0
+IND1538,Male,307905,1,299,6.5,Finance,55,40,0,19.4,0,0,1,0,PhD,Tier 1,8.6,Both,6,1
+IND1539,Male,919841,0,222,3.0,Manufacturing,66,34,1,19.8,0,0,2,0,MBA,Tier 1,7.5,Both,8,1
+IND1540,Male,247604,1,808,8.3,Real Estate,63,35,0,6.2,0,0,2,1,MBA,Tier 1,11.2,Product,8,1
+IND1541,Male,161646,0,425,10.2,Real Estate,50,36,1,19.7,0,0,2,1,Graduate,Tier 1,7.1,Product,3,1
+IND1542,Female,442787,0,81,5.4,Manufacturing,36,31,0,20.4,1,0,5,3,Graduate,Tier 2,4.5,Service,1,0
+IND1543,Male,984193,0,570,8.4,Food & Beverage,75,35,2,11.4,0,0,2,1,Graduate,Tier 1,8.7,Both,5,1
+IND1544,Female,46508,0,430,6.0,Textiles,42,32,0,19.3,1,0,3,4,PhD,Tier 3,4.5,Product,4,0
+IND1545,Male,259013,1,550,9.8,Education,62,38,1,22.6,1,0,5,1,MBA,Tier 3,4.7,Both,5,0
+IND1546,Female,233139,0,249,0.0,Textiles,54,45,0,23.6,0,0,4,3,Post-Graduate,Tier 1,6.2,Product,4,0
+IND1547,Female,192560,1,260,4.5,Real Estate,64,41,0,19.7,0,1,5,2,PhD,Tier 3,0.8,Service,2,1
+IND1548,Male,579256,0,352,7.6,Finance,55,33,1,12.4,0,0,2,0,Post-Graduate,Tier 1,5.6,Service,7,1
+IND1549,Female,13606,0,344,6.7,Retail,38,40,0,12.8,1,0,4,3,PhD,Tier 1,3.9,Both,1,0
+IND1550,Male,773873,1,240,7.8,Manufacturing,56,28,2,24.3,1,0,1,1,Graduate,Tier 1,4.0,Both,1,1
+IND1551,Male,455637,0,258,7.8,Finance,46,31,1,16.9,0,0,2,0,MBA,Tier 1,1.8,Product,4,0
+IND1552,Male,1157676,1,270,5.9,Technology,62,31,1,22.3,0,0,2,1,MBA,Tier 3,7.0,Product,2,1
+IND1553,Male,1020500,1,631,3.1,Technology,64,30,1,17.2,1,0,3,0,Post-Graduate,Tier 1,5.0,Both,4,0
+IND1554,Female,82306,0,409,5.2,Finance,41,45,0,22.5,1,1,5,3,MBA,Tier 1,8.8,Both,7,0
+IND1555,Male,220928,0,585,7.3,Consulting,66,29,0,6.7,0,1,5,1,Post-Graduate,Tier 2,0.0,Service,2,0
+IND1556,Male,664896,1,501,5.5,Technology,54,30,1,16.3,0,0,2,1,Graduate,Tier 3,3.7,Product,4,1
+IND1557,Female,35735,1,481,4.5,Education,72,46,0,16.9,0,1,4,2,MBA,Tier 2,3.6,Service,3,0
+IND1558,Male,255078,1,470,4.6,Real Estate,55,35,1,20.7,0,0,3,3,MBA,Tier 1,9.5,Service,3,1
+IND1559,Female,113402,0,323,3.4,Manufacturing,40,29,0,8.5,1,1,4,0,Post-Graduate,Tier 2,6.7,Service,1,0
+IND1560,Male,464404,0,401,9.9,Education,63,38,2,23.3,0,0,2,0,Graduate,Tier 3,10.7,Both,6,0
+IND1561,Male,210243,1,398,3.5,Finance,43,37,1,22.7,0,0,2,0,MBA,Tier 3,6.5,Product,8,0
+IND1562,Female,48423,1,369,4.5,Healthcare,43,35,0,10.4,0,0,5,1,MBA,Tier 1,10.5,Product,1,1
+IND1563,Female,88881,1,213,6.3,Real Estate,55,31,0,24.4,1,1,4,1,MBA,Tier 1,3.4,Service,4,1
+IND1564,Female,440473,0,299,3.7,Healthcare,47,28,0,16.9,0,1,3,0,Graduate,Tier 3,0.0,Service,2,1
+IND1565,Male,491481,1,466,2.8,Technology,54,27,1,20.4,0,0,4,0,Graduate,Tier 2,2.8,Service,8,0
+IND1566,Male,709920,0,579,4.1,Technology,51,41,0,17.2,0,1,4,0,High School,Tier 1,2.4,Both,3,0
+IND1567,Female,151413,1,298,4.7,Consulting,42,41,0,21.8,1,1,3,4,Graduate,Tier 2,3.0,Product,4,0
+IND1568,Male,234175,1,311,4.4,Manufacturing,57,32,1,16.9,1,0,3,0,Graduate,Tier 3,6.0,Product,5,0
+IND1569,Female,60460,1,347,8.5,Real Estate,61,42,0,6.9,0,0,2,1,Graduate,Tier 2,2.5,Product,1,1
+IND1570,Male,280191,0,584,6.1,Technology,62,29,1,16.0,0,0,4,0,Post-Graduate,Tier 1,4.1,Service,7,0
+IND1571,Female,72098,0,39,3.2,Healthcare,49,29,3,17.9,1,0,2,1,MBA,Tier 2,10.1,Both,1,1
+IND1572,Female,101606,0,190,9.5,Retail,43,36,2,9.3,1,0,4,3,Post-Graduate,Tier 2,10.7,Product,1,0
+IND1573,Male,174429,1,580,8.9,Food & Beverage,52,38,1,24.6,0,0,3,0,MBA,Tier 2,5.6,Product,3,1
+IND1574,Male,614638,0,625,9.3,Technology,80,30,2,14.2,0,0,4,0,High School,Tier 3,3.9,Service,13,0
+IND1575,Male,211403,0,480,5.5,Textiles,69,28,2,17.8,0,0,1,1,MBA,Tier 2,11.4,Product,5,0
+IND1576,Male,137608,1,341,13.8,Textiles,69,26,1,21.7,0,0,1,2,Post-Graduate,Tier 1,8.0,Service,5,1
+IND1577,Female,149916,0,131,4.0,Consulting,68,34,0,5.9,1,0,3,5,MBA,Tier 1,0.8,Product,2,0
+IND1578,Female,574027,0,308,4.3,Textiles,48,33,1,14.9,1,0,2,1,Post-Graduate,Tier 2,6.1,Service,6,0
+IND1579,Female,45569,1,83,4.3,Retail,39,41,1,15.8,1,1,3,2,MBA,Tier 2,2.7,Both,8,1
+IND1580,Female,26839,0,250,0.0,Textiles,35,32,2,16.3,1,1,4,1,Post-Graduate,Tier 3,3.6,Both,3,0
+IND1581,Male,145203,1,545,5.0,Manufacturing,54,29,2,19.3,0,0,3,0,Post-Graduate,Tier 2,2.9,Product,3,0
+IND1582,Female,251081,0,179,5.9,Real Estate,54,43,1,6.1,1,1,3,3,Post-Graduate,Tier 2,2.7,Product,2,0
+IND1583,Male,478084,1,318,4.9,Manufacturing,46,31,3,14.8,0,0,4,0,Post-Graduate,Tier 2,1.4,Service,11,1
+IND1584,Male,588063,0,429,7.9,Finance,47,21,0,16.4,0,0,2,1,Post-Graduate,Tier 3,4.1,Product,9,1
+IND1585,Male,536133,1,426,16.1,Technology,49,24,1,16.8,0,0,5,2,Post-Graduate,Tier 2,8.7,Service,4,1
+IND1586,Female,56700,1,179,3.8,Consulting,36,28,1,3.5,0,1,3,3,Graduate,Tier 1,8.0,Service,2,0
+IND1587,Female,86188,1,265,3.2,Retail,38,37,0,11.5,1,1,3,6,Post-Graduate,Tier 2,5.7,Product,6,0
+IND1588,Male,140665,0,332,5.0,Education,51,34,3,16.0,0,0,3,1,MBA,Tier 1,7.6,Product,9,1
+IND1589,Female,288919,1,163,5.9,Education,50,29,1,10.6,0,0,2,3,Post-Graduate,Tier 2,6.2,Service,2,0
+IND1590,Male,375055,1,347,8.8,Manufacturing,61,29,3,17.4,0,0,3,0,MBA,Tier 2,3.2,Product,6,1
+IND1591,Female,152955,0,303,0.0,Education,45,27,1,11.7,0,0,4,1,Post-Graduate,Tier 1,5.4,Service,1,0
+IND1592,Male,588335,1,481,9.0,Real Estate,49,36,1,22.7,0,0,3,0,Graduate,Tier 3,6.0,Service,3,1
+IND1593,Female,84388,0,186,5.2,Retail,43,37,1,18.8,1,1,2,2,Post-Graduate,Tier 1,0.0,Both,4,0
+IND1594,Male,418304,0,309,8.2,Technology,55,21,0,24.1,0,0,5,0,MBA,Tier 2,0.7,Service,6,1
+IND1595,Female,159473,1,215,3.1,Retail,49,39,0,25.0,1,0,5,1,MBA,Tier 3,3.7,Service,2,1
+IND1596,Male,512695,1,665,9.9,Real Estate,75,25,3,13.1,0,0,2,0,PhD,Tier 2,4.0,Product,6,1
+IND1597,Female,13792,0,215,8.8,Retail,51,27,1,2.0,0,1,3,1,Graduate,Tier 2,4.5,Both,2,0
+IND1598,Female,145995,1,311,2.7,Food & Beverage,66,45,2,10.7,0,0,4,4,Post-Graduate,Tier 1,6.8,Service,3,1
+IND1599,Male,523674,0,395,8.1,Technology,49,31,0,21.4,0,0,2,0,Graduate,Tier 1,1.2,Both,5,1
+IND1600,Female,62202,0,381,5.9,Education,74,37,2,16.2,1,1,2,1,Graduate,Tier 2,4.2,Both,2,0
+IND1601,Male,114881,1,461,7.8,Technology,56,42,1,17.3,0,0,2,1,PhD,Tier 2,6.5,Both,9,1
+IND1602,Male,646312,1,335,7.7,Technology,43,39,0,13.4,0,0,3,0,Graduate,Tier 3,2.9,Service,4,1
+IND1603,Female,184879,1,179,3.9,Retail,39,42,0,15.4,1,0,4,1,PhD,Tier 1,2.0,Service,1,1
+IND1604,Male,932611,0,419,7.2,Healthcare,61,30,0,22.3,0,0,1,1,Post-Graduate,Tier 3,5.7,Product,10,1
+IND1605,Male,124218,0,211,3.6,Technology,43,28,1,8.8,0,0,3,0,Post-Graduate,Tier 2,7.0,Product,11,0
+IND1606,Female,43361,0,317,1.0,Education,41,31,3,12.6,1,0,1,1,Graduate,Tier 2,3.0,Service,2,0
+IND1607,Male,101072,1,572,0.0,Food & Beverage,58,34,0,29.6,0,1,2,0,MBA,Tier 2,11.0,Both,7,0
+IND1608,Female,57288,0,475,3.9,Textiles,52,34,2,19.1,0,1,3,4,MBA,Tier 1,3.7,Service,3,0
+IND1609,Female,33454,0,325,7.9,Consulting,38,32,2,15.5,1,1,4,0,MBA,Tier 1,6.5,Service,2,0
+IND1610,Male,645206,1,361,4.1,Real Estate,60,41,1,9.9,0,0,4,1,Graduate,Tier 3,2.7,Product,5,1
+IND1611,Male,59993,1,456,5.3,Real Estate,55,31,1,17.8,0,0,3,0,MBA,Tier 2,2.5,Service,4,0
+IND1612,Male,98685,1,305,2.8,Technology,55,36,0,18.8,0,0,2,0,Graduate,Tier 2,7.0,Product,2,0
+IND1613,Male,775282,0,424,12.3,Technology,54,21,2,21.5,0,0,1,0,Graduate,Tier 2,4.4,Service,1,1
+IND1614,Female,78698,0,203,2.2,Retail,61,33,0,4.4,0,0,5,0,MBA,Tier 2,1.8,Product,4,1
+IND1615,Male,208449,0,326,15.0,Food & Beverage,56,46,1,12.1,0,1,1,1,Graduate,Tier 1,5.5,Product,4,0
+IND1616,Female,104490,0,198,5.5,Consulting,50,44,2,12.4,1,0,4,2,Post-Graduate,Tier 3,4.2,Service,3,0
+IND1617,Female,38252,0,368,5.8,Technology,68,35,1,8.4,0,1,5,1,Graduate,Tier 3,4.0,Service,1,0
+IND1618,Male,249783,1,495,5.7,Real Estate,54,28,2,7.1,0,0,2,2,High School,Tier 3,7.6,Product,4,0
+IND1619,Female,171387,0,137,4.8,Consulting,43,43,0,11.6,0,0,4,2,MBA,Tier 2,1.5,Service,5,0
+IND1620,Male,109110,1,603,1.7,Finance,54,31,1,16.4,0,0,3,2,MBA,Tier 2,2.9,Product,6,0
+IND1621,Female,139469,0,213,5.1,Retail,51,29,1,17.1,0,0,5,3,Post-Graduate,Tier 2,3.4,Product,2,0
+IND1622,Female,83905,0,191,5.9,Real Estate,36,39,1,11.2,0,0,2,2,Post-Graduate,Tier 1,1.7,Service,3,0
+IND1623,Female,289928,0,285,0.0,Real Estate,60,32,1,3.4,0,0,1,0,Post-Graduate,Tier 3,1.4,Both,2,0
+IND1624,Female,233887,1,268,7.7,Education,60,32,2,24.2,1,0,4,1,MBA,Tier 1,3.5,Service,5,0
+IND1625,Female,79906,0,318,3.8,Manufacturing,54,24,0,18.3,1,0,4,2,High School,Tier 3,5.4,Service,1,0
+IND1626,Female,134531,0,214,2.3,Food & Beverage,49,40,0,20.2,1,0,5,4,MBA,Tier 2,0.0,Service,10,0
+IND1627,Female,112591,0,170,5.5,Textiles,51,44,0,14.8,1,0,4,1,PhD,Tier 3,6.3,Service,3,0
+IND1628,Female,76047,0,263,6.7,Real Estate,36,32,0,17.7,1,1,4,1,Graduate,Tier 1,8.5,Product,5,1
+IND1629,Male,814348,0,356,7.0,Finance,60,22,1,21.4,0,0,2,1,MBA,Tier 1,8.1,Service,6,1
+IND1630,Female,95005,0,201,3.9,Food & Beverage,58,41,0,2.0,1,0,5,1,Post-Graduate,Tier 1,7.4,Both,4,0
+IND1631,Male,145579,0,390,6.7,Technology,75,21,1,13.5,0,1,2,0,Post-Graduate,Tier 3,8.7,Service,7,1
+IND1632,Male,476461,1,549,7.8,Healthcare,44,32,1,20.7,1,1,3,0,Graduate,Tier 2,1.6,Service,6,1
+IND1633,Female,408033,0,181,10.3,Education,40,26,1,14.1,1,0,4,2,MBA,Tier 1,7.1,Service,1,0
+IND1634,Male,1244321,0,189,6.2,Real Estate,49,36,3,18.8,0,0,4,2,MBA,Tier 1,7.6,Service,7,1
+IND1635,Female,252663,1,53,1.0,Healthcare,46,29,0,22.9,1,0,3,0,High School,Tier 3,3.2,Both,5,0
+IND1636,Male,428093,1,482,13.1,Technology,55,23,1,28.0,0,1,5,0,High School,Tier 1,7.2,Product,2,1
+IND1637,Male,1447569,1,644,6.2,Food & Beverage,59,33,0,27.6,0,0,2,1,Graduate,Tier 2,1.5,Product,6,1
+IND1638,Male,189788,1,433,10.3,Technology,63,27,1,14.9,1,0,4,0,Graduate,Tier 2,2.8,Both,3,0
+IND1639,Female,140383,1,243,3.6,Manufacturing,60,41,0,8.8,1,0,5,0,Post-Graduate,Tier 2,7.8,Service,2,1
+IND1640,Female,207742,0,268,5.9,Healthcare,50,29,1,22.0,0,1,3,2,Post-Graduate,Tier 1,0.0,Service,4,1
+IND1641,Male,165683,1,607,2.6,Technology,60,35,1,22.4,0,0,4,0,Graduate,Tier 2,4.3,Product,4,1
+IND1642,Female,196548,0,287,5.5,Education,40,33,1,13.5,0,0,5,1,Graduate,Tier 1,2.8,Service,2,1
+IND1643,Female,178137,0,199,3.4,Real Estate,39,32,0,10.1,1,1,3,4,Post-Graduate,Tier 2,8.3,Product,3,0
+IND1644,Female,77066,0,253,3.1,Food & Beverage,53,28,1,22.7,1,0,3,1,MBA,Tier 3,6.2,Service,5,0
+IND1645,Male,170014,1,400,10.0,Manufacturing,52,37,0,21.8,0,0,3,0,Post-Graduate,Tier 2,5.6,Product,8,0
+IND1646,Female,121367,0,227,8.9,Technology,49,22,1,20.5,0,0,5,2,Graduate,Tier 1,4.2,Service,2,0
+IND1647,Female,87107,1,309,5.4,Consulting,55,36,0,11.8,1,0,5,1,Graduate,Tier 2,0.0,Service,4,1
+IND1648,Male,231483,1,424,10.4,Manufacturing,47,43,3,17.8,0,0,3,0,Post-Graduate,Tier 3,7.5,Product,6,0
+IND1649,Female,88096,0,373,8.8,Retail,48,29,0,13.4,1,1,4,4,Graduate,Tier 2,4.7,Service,2,0
+IND1650,Female,384809,0,130,8.3,Education,44,34,0,10.5,1,0,4,2,MBA,Tier 3,8.7,Product,2,1
+IND1651,Male,606947,1,353,4.0,Real Estate,44,30,2,23.3,0,0,2,0,Post-Graduate,Tier 1,3.3,Product,5,1
+IND1652,Male,478060,1,345,7.8,Food & Beverage,50,37,0,19.6,1,0,2,1,Graduate,Tier 1,5.7,Service,6,0
+IND1653,Male,365116,0,299,9.3,Finance,70,28,0,21.5,0,0,4,1,MBA,Tier 1,5.5,Product,6,1
+IND1654,Female,115897,0,561,8.0,Healthcare,38,33,0,23.5,0,1,4,1,Post-Graduate,Tier 2,6.1,Product,7,0
+IND1655,Male,555762,1,480,0.0,Consulting,49,27,1,22.6,0,1,5,1,Graduate,Tier 3,0.0,Service,1,1
+IND1656,Female,112661,0,270,4.5,Education,66,30,2,22.5,1,1,3,1,Graduate,Tier 3,9.1,Both,5,1
+IND1657,Female,96272,0,281,5.1,Healthcare,26,43,0,11.2,1,1,2,0,MBA,Tier 2,8.6,Product,1,0
+IND1658,Female,31722,0,131,8.5,Retail,47,33,0,18.4,1,0,3,0,Graduate,Tier 1,2.9,Both,2,0
+IND1659,Male,229386,1,574,6.9,Healthcare,57,28,1,11.9,0,0,2,0,MBA,Tier 1,8.2,Product,10,1
+IND1660,Male,1669535,1,463,6.8,Manufacturing,78,28,1,22.1,0,0,3,0,High School,Tier 3,7.3,Service,2,1
+IND1661,Female,163131,0,124,9.9,Food & Beverage,51,33,3,10.0,0,1,3,2,MBA,Tier 1,3.1,Service,8,1
+IND1662,Male,700967,1,512,2.5,Technology,46,23,2,19.6,0,0,3,0,Post-Graduate,Tier 2,9.3,Service,5,1
+IND1663,Male,144139,0,402,9.3,Technology,53,30,0,15.6,0,0,2,1,MBA,Tier 2,10.1,Service,2,0
+IND1664,Male,886385,0,295,6.7,Technology,61,25,2,19.5,0,0,2,0,MBA,Tier 1,1.6,Service,4,1
+IND1665,Female,82610,1,162,2.9,Retail,53,31,2,10.6,1,0,4,2,MBA,Tier 2,6.9,Service,2,0
+IND1666,Male,301125,0,129,11.4,Technology,42,38,1,17.1,0,0,1,0,PhD,Tier 3,1.4,Product,2,1
+IND1667,Female,28083,1,260,9.9,Textiles,44,23,0,17.5,1,1,5,2,MBA,Tier 1,1.6,Both,4,1
+IND1668,Male,3402182,1,473,5.3,Technology,38,40,1,27.1,0,0,1,0,Post-Graduate,Tier 3,2.5,Service,3,1
+IND1669,Female,109043,1,201,3.0,Food & Beverage,38,35,1,9.9,1,0,3,5,High School,Tier 1,3.5,Product,1,1
+IND1670,Female,57825,0,227,4.5,Retail,50,32,0,14.1,1,0,5,1,Post-Graduate,Tier 2,5.0,Service,1,0
+IND1671,Male,1174750,0,133,11.4,Technology,60,35,3,17.2,0,0,3,0,MBA,Tier 1,0.4,Service,7,1
+IND1672,Male,431288,1,530,10.6,Retail,34,41,1,14.3,0,0,3,0,Post-Graduate,Tier 1,6.7,Both,5,1
+IND1673,Female,83353,0,333,6.9,Textiles,67,37,2,26.1,1,0,3,1,Graduate,Tier 3,6.6,Product,3,1
+IND1674,Male,18930,1,303,6.3,Retail,53,33,0,15.7,1,1,2,2,PhD,Tier 1,10.0,Service,5,1
+IND1675,Female,103621,0,428,8.8,Consulting,39,29,2,24.1,0,0,2,1,Post-Graduate,Tier 3,9.6,Product,2,1
+IND1676,Female,170916,0,122,3.8,Real Estate,71,30,1,12.0,1,0,4,2,Post-Graduate,Tier 3,0.1,Service,3,0
+IND1677,Female,76849,0,299,6.8,Manufacturing,61,32,0,17.2,0,0,2,2,Graduate,Tier 2,0.0,Product,3,1
+IND1678,Male,438507,1,373,3.2,Technology,37,26,2,16.1,0,0,3,0,Post-Graduate,Tier 1,6.8,Service,1,1
+IND1679,Male,89502,0,344,9.2,Education,59,40,1,19.0,0,0,5,1,MBA,Tier 2,6.1,Service,3,0
+IND1680,Male,258714,0,473,5.3,Finance,49,37,1,6.3,1,0,2,1,PhD,Tier 1,2.8,Service,5,1
+IND1681,Female,95916,0,409,7.9,Food & Beverage,50,35,0,14.4,0,0,4,0,Graduate,Tier 1,5.5,Product,2,0
+IND1682,Female,185250,0,337,1.4,Finance,31,37,0,19.9,1,0,4,1,Post-Graduate,Tier 3,4.9,Service,3,0
+IND1683,Male,378366,1,365,8.5,Technology,64,36,2,18.4,0,0,1,1,MBA,Tier 2,6.7,Both,7,1
+IND1684,Female,167610,0,243,8.4,Real Estate,48,36,3,10.8,1,1,4,2,Graduate,Tier 2,2.6,Product,2,1
+IND1685,Male,1432110,1,324,4.1,Retail,60,25,1,18.2,0,1,4,1,MBA,Tier 1,12.1,Product,10,1
+IND1686,Male,1597764,1,317,8.2,Consulting,66,31,1,15.4,0,0,2,0,Post-Graduate,Tier 2,5.2,Service,7,1
+IND1687,Female,69408,0,200,6.4,Education,44,52,0,25.0,0,1,5,4,Graduate,Tier 1,8.8,Product,2,0
+IND1688,Female,539248,0,194,6.6,Finance,46,38,0,23.4,0,0,1,0,MBA,Tier 1,4.3,Service,4,1
+IND1689,Male,114970,1,477,5.9,Technology,48,32,1,18.7,0,0,2,1,MBA,Tier 2,5.1,Product,6,0
+IND1690,Female,171619,0,222,2.9,Food & Beverage,58,38,1,13.8,0,0,3,4,MBA,Tier 3,5.3,Service,5,0
+IND1691,Female,269648,0,182,10.3,Retail,51,36,2,5.7,1,0,5,3,Post-Graduate,Tier 2,8.5,Service,2,1
+IND1692,Male,351655,1,390,11.9,Healthcare,42,24,0,18.0,0,0,4,0,MBA,Tier 1,5.2,Both,6,1
+IND1693,Male,325055,1,206,7.1,Technology,58,28,3,20.4,0,0,2,0,MBA,Tier 1,5.3,Service,3,0
+IND1694,Female,198217,0,229,8.2,Healthcare,58,34,2,14.4,1,0,3,2,Post-Graduate,Tier 2,2.5,Product,3,1
+IND1695,Male,307356,1,335,7.7,Technology,49,43,0,19.1,0,0,3,0,Post-Graduate,Tier 1,11.2,Service,6,1
+IND1696,Female,163234,0,174,6.7,Technology,36,39,0,17.7,0,0,3,4,MBA,Tier 2,7.8,Both,5,1
+IND1697,Male,424331,1,389,11.7,Manufacturing,31,34,0,20.5,0,0,3,0,Graduate,Tier 3,2.1,Both,6,1
+IND1698,Female,353835,0,206,2.2,Healthcare,45,36,0,9.4,1,1,5,3,MBA,Tier 2,3.8,Both,1,1
+IND1699,Male,535846,0,548,6.5,Healthcare,70,41,1,23.3,0,0,3,1,Graduate,Tier 2,1.8,Service,3,0
+IND1700,Female,148153,1,417,3.9,Textiles,25,34,2,22.3,1,1,4,1,Post-Graduate,Tier 2,1.7,Service,1,1
+IND1701,Female,40413,0,136,5.0,Technology,34,26,0,12.5,0,0,4,2,Post-Graduate,Tier 2,2.6,Service,1,0
+IND1702,Male,70603,1,414,11.0,Consulting,53,31,1,21.9,1,0,5,1,PhD,Tier 1,0.8,Both,5,1
+IND1703,Male,413271,0,564,11.1,Healthcare,56,37,2,11.7,1,0,2,0,MBA,Tier 1,5.0,Product,4,0
+IND1704,Male,103691,1,350,6.0,Technology,53,30,3,7.1,0,0,2,0,MBA,Tier 1,10.3,Both,10,0
+IND1705,Female,70381,0,69,4.0,Food & Beverage,66,42,0,18.1,1,1,4,0,PhD,Tier 1,1.1,Service,4,0
+IND1706,Male,513292,1,386,5.2,Real Estate,55,21,0,14.5,0,0,2,0,MBA,Tier 1,10.2,Service,6,1
+IND1707,Male,401933,1,373,7.3,Education,46,32,2,22.8,1,0,1,0,Post-Graduate,Tier 2,7.5,Service,5,1
+IND1708,Female,134397,0,293,0.0,Healthcare,48,46,1,9.9,1,0,5,3,Graduate,Tier 3,0.5,Product,3,0
+IND1709,Male,895764,0,304,1.3,Real Estate,55,26,1,23.4,0,0,1,0,High School,Tier 3,11.2,Service,7,0
+IND1710,Male,247435,0,280,3.0,Technology,56,34,0,20.2,0,0,2,1,Post-Graduate,Tier 1,7.3,Service,4,0
+IND1711,Male,751878,1,270,4.2,Technology,47,31,1,25.0,0,0,3,1,Graduate,Tier 3,5.0,Both,2,1
+IND1712,Female,195571,0,350,0.0,Healthcare,35,32,0,11.8,0,1,3,0,Post-Graduate,Tier 1,4.5,Service,2,1
+IND1713,Male,83341,0,424,4.1,Consulting,61,33,1,14.4,0,0,2,2,Graduate,Tier 2,9.4,Both,5,1
+IND1714,Male,1237004,0,302,4.8,Technology,49,33,3,18.0,1,1,4,2,Graduate,Tier 1,7.0,Product,3,1
+IND1715,Female,111402,1,250,1.2,Real Estate,43,34,0,12.7,0,0,3,3,Graduate,Tier 2,1.9,Both,4,1
+IND1716,Male,927672,0,234,6.2,Manufacturing,49,30,2,12.6,0,0,2,0,MBA,Tier 2,5.9,Service,2,0
+IND1717,Female,133927,1,272,1.7,Textiles,55,23,0,9.3,0,1,4,0,Post-Graduate,Tier 2,5.9,Service,4,1
+IND1718,Male,432129,0,169,7.0,Finance,57,21,2,20.1,0,0,3,1,Post-Graduate,Tier 1,3.9,Service,5,1
+IND1719,Male,228259,1,330,10.0,Real Estate,68,21,1,31.2,0,0,3,0,PhD,Tier 3,5.0,Service,6,0
+IND1720,Female,63494,1,392,9.3,Real Estate,73,38,1,10.4,1,1,2,1,Post-Graduate,Tier 3,0.8,Both,4,1
+IND1721,Female,74920,0,190,5.3,Textiles,48,36,0,9.7,0,0,4,2,MBA,Tier 1,2.1,Service,3,0
+IND1722,Female,146190,1,198,2.4,Food & Beverage,51,37,1,19.3,1,0,5,1,MBA,Tier 1,9.7,Service,2,1
+IND1723,Female,67179,0,232,7.1,Food & Beverage,63,24,1,7.7,1,1,4,1,MBA,Tier 3,3.9,Product,3,0
+IND1724,Female,36552,1,152,5.6,Retail,53,33,0,17.9,1,0,3,1,Graduate,Tier 1,5.5,Service,2,1
+IND1725,Female,629555,0,377,4.0,Technology,47,36,0,19.3,1,0,2,3,Post-Graduate,Tier 3,6.0,Service,6,1
+IND1726,Female,101335,1,146,0.0,Manufacturing,48,30,1,14.3,0,0,4,1,Post-Graduate,Tier 2,3.4,Service,1,0
+IND1727,Female,82329,1,165,2.1,Consulting,40,35,2,14.1,1,1,5,2,MBA,Tier 2,1.1,Both,3,0
+IND1728,Male,176746,1,274,5.8,Real Estate,47,33,2,17.3,0,1,5,1,Post-Graduate,Tier 1,4.9,Product,4,0
+IND1729,Female,28619,0,238,1.5,Education,51,39,0,6.7,1,0,3,3,Post-Graduate,Tier 1,5.1,Both,8,0
+IND1730,Male,1256879,1,708,6.1,Real Estate,54,33,0,19.5,0,0,3,0,Graduate,Tier 2,6.8,Service,8,1
+IND1731,Female,72128,0,213,5.1,Education,46,28,0,17.5,0,0,3,2,Graduate,Tier 1,1.8,Service,2,1
+IND1732,Male,376764,0,251,4.0,Food & Beverage,58,37,0,16.5,0,1,1,1,MBA,Tier 3,1.4,Service,7,0
+IND1733,Male,1571919,1,308,9.0,Textiles,41,30,1,16.1,0,0,1,2,Post-Graduate,Tier 1,2.2,Both,2,1
+IND1734,Male,309047,1,486,8.2,Technology,64,32,2,20.5,0,0,1,1,MBA,Tier 1,5.8,Both,7,1
+IND1735,Male,369496,1,507,9.4,Finance,55,41,1,8.1,0,0,3,1,MBA,Tier 3,5.9,Service,7,1
+IND1736,Male,803966,0,377,4.0,Technology,54,44,1,12.8,0,0,2,0,High School,Tier 3,8.7,Service,6,1
+IND1737,Female,59019,0,67,6.7,Finance,40,28,0,19.2,0,1,3,2,MBA,Tier 2,2.8,Service,2,0
+IND1738,Male,480478,0,611,10.2,Healthcare,56,23,2,24.9,0,0,1,1,Post-Graduate,Tier 3,1.1,Both,2,1
+IND1739,Female,86823,0,146,7.1,Consulting,56,36,1,12.9,1,0,3,2,Graduate,Tier 3,5.9,Service,2,0
+IND1740,Female,46552,0,351,2.9,Real Estate,63,41,0,11.8,1,1,4,0,MBA,Tier 2,6.7,Product,3,0
+IND1741,Female,54354,0,161,3.5,Retail,67,36,0,16.0,1,0,1,2,MBA,Tier 3,0.3,Product,5,0
+IND1742,Female,279300,0,185,3.5,Retail,61,38,1,14.4,1,0,4,0,MBA,Tier 1,0.8,Both,2,0
+IND1743,Female,162787,0,223,4.5,Finance,45,37,1,4.1,0,1,4,0,Post-Graduate,Tier 3,0.0,Product,2,1
+IND1744,Female,274688,0,461,6.3,Consulting,59,32,0,18.0,1,0,4,2,MBA,Tier 3,0.0,Service,4,1
+IND1745,Female,32435,0,261,7.2,Food & Beverage,56,35,1,24.0,0,0,2,1,Post-Graduate,Tier 2,5.2,Product,4,0
+IND1746,Female,109665,0,469,12.0,Education,44,26,0,13.4,0,1,3,1,MBA,Tier 2,6.3,Service,3,1
+IND1747,Male,339851,1,486,3.6,Real Estate,61,34,3,16.1,0,0,1,1,MBA,Tier 1,7.2,Service,6,1
+IND1748,Female,57927,0,126,8.2,Manufacturing,37,34,0,18.7,0,1,4,0,Post-Graduate,Tier 1,5.2,Both,1,0
+IND1749,Female,249230,0,180,5.5,Technology,47,49,0,21.5,1,1,3,3,Post-Graduate,Tier 1,7.6,Both,1,0
+IND1750,Female,280477,0,151,0.0,Retail,50,28,0,7.6,1,1,5,4,PhD,Tier 1,3.1,Product,2,0
+IND1751,Female,73415,0,238,5.1,Education,37,48,0,8.9,1,1,2,4,MBA,Tier 3,6.7,Service,5,0
+IND1752,Female,45256,0,241,10.0,Textiles,52,31,1,9.8,0,0,3,4,MBA,Tier 1,6.0,Service,4,0
+IND1753,Female,38389,0,361,8.3,Textiles,42,30,2,25.8,1,0,2,2,Post-Graduate,Tier 1,5.4,Service,5,1
+IND1754,Female,151940,0,219,3.9,Textiles,49,25,1,17.4,0,0,4,1,MBA,Tier 2,4.7,Service,1,0
+IND1755,Female,59674,0,331,6.2,Textiles,51,30,1,15.8,1,0,3,3,High School,Tier 2,3.0,Product,2,0
+IND1756,Male,214616,1,237,7.8,Consulting,57,37,2,27.4,0,0,1,0,MBA,Tier 3,17.1,Both,5,0
+IND1757,Female,113948,0,109,1.7,Food & Beverage,56,41,0,13.2,1,0,2,4,MBA,Tier 1,1.1,Service,1,0
+IND1758,Female,86310,1,310,1.5,Retail,46,30,1,9.4,1,1,5,1,PhD,Tier 1,4.2,Service,2,1
+IND1759,Female,72290,1,355,1.4,Manufacturing,45,30,1,9.8,1,1,4,5,Graduate,Tier 2,8.6,Service,2,0
+IND1760,Female,16345,0,302,7.1,Textiles,47,39,1,14.8,1,1,2,2,Graduate,Tier 1,2.3,Product,3,0
+IND1761,Male,264725,1,290,9.0,Manufacturing,55,25,0,17.8,0,0,2,2,Graduate,Tier 1,7.9,Service,10,1
+IND1762,Male,284317,0,445,0.9,Manufacturing,57,38,1,15.0,1,1,3,1,MBA,Tier 2,0.0,Product,6,1
+IND1763,Female,100752,1,343,1.7,Healthcare,48,38,0,14.8,1,1,2,2,MBA,Tier 3,5.6,Service,2,1
+IND1764,Female,189808,1,418,0.0,Education,68,44,0,20.5,1,0,4,1,PhD,Tier 3,2.5,Both,2,1
+IND1765,Male,1611215,0,402,6.5,Technology,42,23,1,18.5,0,0,1,0,Post-Graduate,Tier 1,8.1,Service,5,1
+IND1766,Female,45788,0,112,3.2,Education,56,25,0,2.9,0,0,3,0,MBA,Tier 3,0.8,Product,2,0
+IND1767,Female,366645,0,316,5.7,Technology,49,32,1,25.5,0,1,2,2,Graduate,Tier 2,0.0,Service,7,1
+IND1768,Male,745840,1,541,11.7,Retail,74,44,2,17.4,0,1,2,0,MBA,Tier 3,5.8,Service,2,1
+IND1769,Male,312537,1,272,3.1,Real Estate,54,33,1,14.2,0,0,2,0,Graduate,Tier 3,5.4,Both,1,1
+IND1770,Male,303604,0,324,17.3,Finance,56,38,3,13.5,0,0,1,0,Post-Graduate,Tier 2,6.6,Product,5,0
+IND1771,Female,54886,1,252,5.2,Technology,62,34,0,6.9,1,0,4,0,Graduate,Tier 3,0.0,Service,4,1
+IND1772,Female,29920,1,345,7.4,Food & Beverage,55,36,0,23.1,1,0,5,1,PhD,Tier 2,3.2,Service,3,0
+IND1773,Female,152666,1,352,4.6,Consulting,52,34,0,6.8,0,1,2,4,MBA,Tier 2,1.0,Both,1,0
+IND1774,Female,129535,1,108,2.6,Food & Beverage,39,30,0,14.6,1,0,4,6,Post-Graduate,Tier 3,5.8,Product,1,0
+IND1775,Female,175077,0,476,7.8,Education,54,39,0,18.7,1,1,3,3,MBA,Tier 2,7.8,Service,5,0
+IND1776,Female,65378,0,333,11.3,Textiles,33,31,0,14.2,0,0,5,0,Post-Graduate,Tier 2,3.9,Product,3,1
+IND1777,Female,224066,1,234,11.9,Textiles,44,40,3,3.3,0,1,5,1,MBA,Tier 2,6.5,Both,1,1
+IND1778,Female,16947,1,364,4.3,Retail,35,39,1,7.3,0,0,2,1,Graduate,Tier 1,3.0,Service,3,0
+IND1779,Female,53471,1,246,5.5,Textiles,48,41,1,13.5,0,1,3,3,Post-Graduate,Tier 1,5.1,Both,7,0
+IND1780,Female,187141,1,337,3.2,Food & Beverage,46,40,0,15.6,1,1,3,2,MBA,Tier 3,5.7,Service,6,1
+IND1781,Female,61289,1,281,4.3,Finance,34,41,0,9.6,1,1,4,3,MBA,Tier 1,7.1,Service,1,0
+IND1782,Female,35821,0,143,7.1,Food & Beverage,33,31,1,9.6,0,0,4,1,MBA,Tier 1,5.5,Service,2,0
+IND1783,Female,104891,0,270,7.6,Textiles,56,32,1,14.2,1,1,4,2,High School,Tier 1,5.2,Both,2,0
+IND1784,Female,225637,1,138,1.9,Education,45,29,0,2.0,0,0,4,0,Post-Graduate,Tier 2,5.3,Product,3,1
+IND1785,Female,111782,1,303,3.2,Real Estate,40,29,0,9.6,0,1,4,2,Graduate,Tier 2,3.0,Product,1,1
+IND1786,Male,903043,1,482,6.6,Technology,49,25,3,19.0,1,0,3,1,Post-Graduate,Tier 1,6.8,Product,5,1
+IND1787,Male,273823,0,357,0.0,Technology,52,37,2,15.7,0,0,2,1,High School,Tier 1,4.7,Service,6,0
+IND1788,Male,2265765,0,453,9.0,Manufacturing,55,40,0,4.8,0,0,3,0,Graduate,Tier 1,2.7,Product,5,1
+IND1789,Female,81926,1,414,4.6,Food & Beverage,51,41,2,10.8,1,1,5,1,Post-Graduate,Tier 3,4.7,Service,8,1
+IND1790,Male,225673,0,327,5.7,Finance,52,40,1,16.1,0,1,4,1,MBA,Tier 2,6.5,Service,4,0
+IND1791,Male,126695,1,242,7.3,Retail,43,29,1,13.7,1,0,2,1,Graduate,Tier 1,5.7,Both,7,1
+IND1792,Male,700442,0,431,4.9,Real Estate,38,40,2,20.0,0,1,1,0,MBA,Tier 1,1.5,Both,4,0
+IND1793,Female,180231,1,212,4.0,Manufacturing,46,37,2,7.2,1,0,2,0,MBA,Tier 1,7.2,Product,7,1
+IND1794,Female,59813,1,219,5.7,Retail,52,40,0,20.4,1,0,5,2,High School,Tier 2,4.5,Service,1,0
+IND1795,Female,297255,1,442,4.8,Textiles,36,41,0,14.6,1,0,4,3,Post-Graduate,Tier 1,2.7,Service,3,1
+IND1796,Female,140862,0,284,4.5,Education,36,22,1,16.9,1,0,3,1,PhD,Tier 3,3.3,Service,4,1
+IND1797,Male,176090,0,244,3.0,Technology,56,35,2,27.1,0,0,4,1,Post-Graduate,Tier 3,8.6,Both,11,1
+IND1798,Male,250730,1,449,8.2,Real Estate,57,28,1,12.0,0,0,3,1,Graduate,Tier 1,3.4,Product,10,1
+IND1799,Male,742524,1,539,13.1,Retail,65,33,0,19.5,1,0,1,0,Post-Graduate,Tier 1,1.9,Service,12,1
+IND1800,Female,55912,0,262,1.8,Consulting,41,44,1,7.1,1,1,5,2,PhD,Tier 1,4.8,Product,1,0
+IND1801,Female,271910,0,99,5.6,Education,59,31,0,2.2,1,1,3,1,MBA,Tier 2,0.1,Service,1,0
+IND1802,Male,201858,0,493,10.4,Real Estate,57,26,1,19.2,0,0,1,0,High School,Tier 2,7.9,Product,6,0
+IND1803,Female,91562,1,33,8.1,Education,46,27,0,16.2,1,1,4,5,Post-Graduate,Tier 2,7.3,Product,2,0
+IND1804,Female,34982,0,370,11.5,Textiles,36,39,1,8.1,1,0,4,0,Graduate,Tier 1,4.6,Both,3,1
+IND1805,Male,177189,1,508,7.9,Consulting,52,29,1,29.6,0,0,3,1,Graduate,Tier 3,10.3,Product,2,1
+IND1806,Female,38772,1,330,9.5,Textiles,25,32,0,20.6,1,1,3,3,Post-Graduate,Tier 2,6.4,Service,5,1
+IND1807,Male,93762,1,361,8.8,Food & Beverage,48,35,1,13.2,0,0,2,0,Graduate,Tier 2,0.9,Product,6,1
+IND1808,Male,560307,1,492,7.0,Consulting,56,29,1,21.4,0,0,2,1,Graduate,Tier 2,9.2,Product,3,0
+IND1809,Male,260997,1,346,7.9,Healthcare,51,33,1,27.4,0,0,3,1,Post-Graduate,Tier 1,0.9,Service,5,0
+IND1810,Female,73475,0,457,8.4,Finance,40,43,1,23.9,1,1,3,4,High School,Tier 2,0.0,Product,4,1
+IND1811,Male,199456,1,551,3.6,Consulting,53,24,0,29.2,0,0,2,0,Graduate,Tier 2,7.9,Product,6,0
+IND1812,Male,1762032,1,311,8.5,Technology,30,41,0,26.9,0,0,1,0,Graduate,Tier 2,8.8,Service,3,1
+IND1813,Female,47585,1,135,10.6,Textiles,70,35,0,7.5,0,1,3,0,Post-Graduate,Tier 2,4.8,Product,1,1
+IND1814,Female,42574,0,287,3.0,Education,57,36,1,7.1,1,0,3,1,Graduate,Tier 1,5.4,Product,3,0
+IND1815,Female,49439,1,390,5.0,Textiles,48,35,0,26.0,1,1,3,0,MBA,Tier 3,5.6,Service,4,1
+IND1816,Male,552514,0,301,7.8,Textiles,58,40,2,22.8,0,0,2,0,PhD,Tier 1,4.6,Service,4,1
+IND1817,Female,32162,0,295,2.0,Retail,51,42,0,12.4,1,1,5,2,Graduate,Tier 2,4.4,Both,3,1
+IND1818,Male,428349,1,366,10.2,Technology,65,37,2,16.5,0,0,3,1,Graduate,Tier 1,3.0,Service,4,0
+IND1819,Male,556387,1,212,11.6,Real Estate,45,50,1,23.2,0,0,2,0,High School,Tier 1,7.2,Both,7,1
+IND1820,Male,106668,1,373,10.2,Technology,53,27,1,33.0,0,0,3,0,Graduate,Tier 2,8.0,Service,5,1
+IND1821,Male,132288,1,411,2.4,Healthcare,43,30,0,12.1,0,0,4,1,Post-Graduate,Tier 2,16.3,Service,9,0
+IND1822,Male,298473,0,578,5.4,Finance,52,31,0,21.8,0,0,2,1,Graduate,Tier 1,7.0,Both,3,0
+IND1823,Male,1183721,0,295,0.0,Consulting,48,21,0,16.2,0,0,5,0,Post-Graduate,Tier 1,1.5,Both,6,1
+IND1824,Male,339150,1,648,5.6,Retail,64,21,0,20.8,0,0,3,1,High School,Tier 2,7.4,Service,4,1
+IND1825,Female,143029,0,305,6.3,Real Estate,30,31,3,11.3,0,1,2,0,Graduate,Tier 1,6.1,Product,1,0
+IND1826,Female,65894,0,355,9.8,Real Estate,49,38,0,12.6,1,1,2,2,PhD,Tier 2,8.1,Service,3,0
+IND1827,Male,607954,1,252,12.0,Consulting,56,32,0,16.8,0,1,4,0,Graduate,Tier 2,6.1,Both,4,0
+IND1828,Female,78766,0,554,2.4,Consulting,35,27,0,9.5,1,0,3,2,Graduate,Tier 1,0.4,Service,6,0
+IND1829,Male,277078,1,602,8.7,Manufacturing,65,39,1,23.3,0,0,3,1,Graduate,Tier 1,1.8,Product,3,1
+IND1830,Female,79742,1,272,5.5,Food & Beverage,33,44,0,14.9,1,0,3,3,Post-Graduate,Tier 2,0.0,Service,5,1
+IND1831,Male,450295,1,341,5.4,Technology,63,35,1,16.1,0,0,5,0,High School,Tier 2,5.7,Both,7,1
+IND1832,Female,80044,0,184,0.5,Textiles,38,23,0,18.5,1,0,5,2,PhD,Tier 3,7.8,Service,3,0
+IND1833,Male,624145,1,462,10.1,Finance,52,37,0,27.0,0,0,3,0,MBA,Tier 3,6.3,Service,10,1
+IND1834,Female,251449,1,262,2.9,Education,50,37,1,24.7,1,1,3,0,MBA,Tier 1,3.6,Both,6,0
+IND1835,Male,296589,1,623,9.7,Real Estate,39,25,1,23.7,0,0,3,4,Post-Graduate,Tier 2,4.5,Product,6,0
+IND1836,Male,543685,0,259,11.2,Food & Beverage,52,33,0,15.5,0,1,1,2,Graduate,Tier 2,0.3,Product,6,0
+IND1837,Male,351614,0,232,3.8,Technology,63,41,1,21.7,0,0,5,1,High School,Tier 2,5.7,Product,7,0
+IND1838,Male,236722,0,360,7.6,Technology,46,31,1,16.7,0,0,3,0,Post-Graduate,Tier 1,6.4,Service,3,1
+IND1839,Female,58699,1,295,6.9,Textiles,45,39,0,20.4,1,0,4,2,Post-Graduate,Tier 3,5.4,Service,7,0
+IND1840,Female,55770,0,260,6.3,Textiles,44,34,1,26.4,1,0,3,1,MBA,Tier 1,4.0,Both,3,1
+IND1841,Male,133897,1,179,6.2,Textiles,50,33,0,15.4,0,0,1,0,Graduate,Tier 1,8.0,Service,5,1
+IND1842,Male,99406,1,369,5.0,Manufacturing,72,36,1,15.2,0,0,1,1,Graduate,Tier 2,5.0,Both,7,1
+IND1843,Male,537683,0,308,6.5,Manufacturing,45,36,2,15.3,1,0,3,0,Graduate,Tier 1,8.6,Product,5,0
+IND1844,Male,342042,1,499,9.1,Real Estate,49,34,2,23.6,0,0,1,0,High School,Tier 1,5.0,Service,5,1
+IND1845,Male,329889,1,518,7.8,Consulting,35,40,0,26.1,1,0,5,2,High School,Tier 1,9.1,Service,7,0
+IND1846,Male,611881,0,337,6.5,Finance,65,29,1,17.2,0,0,3,0,Post-Graduate,Tier 3,6.0,Service,6,1
+IND1847,Male,482963,0,132,2.4,Real Estate,63,33,1,14.2,1,0,3,1,Graduate,Tier 2,9.3,Product,4,1
+IND1848,Male,153002,0,86,4.9,Textiles,53,26,0,17.0,1,0,1,0,Graduate,Tier 1,3.0,Service,8,0
+IND1849,Male,499774,0,478,6.0,Retail,61,35,2,25.1,0,0,2,0,Graduate,Tier 1,1.1,Both,4,0
+IND1850,Male,680313,1,50,6.8,Technology,63,33,1,19.6,0,0,2,2,Graduate,Tier 1,6.8,Product,6,1
+IND1851,Male,226430,1,308,4.8,Retail,61,33,2,18.4,0,0,2,0,Graduate,Tier 2,1.0,Service,2,1
+IND1852,Male,181381,1,358,6.1,Consulting,50,32,0,18.9,0,0,5,1,Graduate,Tier 1,10.8,Service,9,0
+IND1853,Female,29757,0,200,0.0,Healthcare,62,30,0,22.4,0,1,3,2,Graduate,Tier 1,9.3,Service,4,0
+IND1854,Female,81811,0,230,4.4,Manufacturing,50,41,0,17.1,1,1,2,3,MBA,Tier 1,3.5,Product,1,0
+IND1855,Male,2511802,1,222,7.7,Retail,62,31,1,20.5,0,0,1,0,MBA,Tier 1,7.2,Product,7,0
+IND1856,Male,450710,0,332,11.7,Technology,56,24,2,23.6,0,0,2,0,PhD,Tier 1,5.5,Service,4,0
+IND1857,Male,1011612,0,348,7.3,Technology,64,32,0,16.1,0,0,3,0,MBA,Tier 2,4.7,Product,6,1
+IND1858,Female,185130,0,456,6.7,Healthcare,50,32,1,9.7,1,1,2,2,PhD,Tier 1,4.1,Both,2,0
+IND1859,Male,544931,1,608,3.2,Technology,48,38,2,24.4,0,0,2,0,Post-Graduate,Tier 1,3.6,Product,5,1
+IND1860,Male,538622,0,610,7.4,Manufacturing,73,38,3,27.6,0,0,2,0,Post-Graduate,Tier 3,0.0,Product,4,0
+IND1861,Female,454217,1,426,0.5,Technology,55,41,0,15.8,0,1,3,1,Post-Graduate,Tier 3,5.0,Service,2,1
+IND1862,Female,53921,0,290,3.3,Finance,46,31,0,9.3,1,1,1,1,MBA,Tier 2,4.6,Product,1,0
+IND1863,Male,884646,1,254,2.4,Food & Beverage,57,27,1,11.9,1,0,2,1,Graduate,Tier 2,7.4,Service,8,1
+IND1864,Female,160198,1,291,6.0,Retail,59,35,2,19.1,0,0,5,3,Graduate,Tier 1,0.0,Service,4,0
+IND1865,Male,333308,1,480,4.6,Finance,38,30,0,25.6,0,0,2,1,Graduate,Tier 3,4.9,Service,6,1
+IND1866,Female,74348,0,242,9.2,Food & Beverage,70,30,2,23.1,0,1,4,1,Post-Graduate,Tier 2,3.9,Product,1,0
+IND1867,Female,152939,0,407,1.1,Education,35,36,0,2.0,0,0,4,1,Post-Graduate,Tier 3,3.0,Service,2,1
+IND1868,Male,77903,1,278,9.6,Retail,54,29,0,21.9,0,0,3,0,MBA,Tier 2,9.9,Both,7,0
+IND1869,Female,39741,0,203,7.5,Healthcare,60,44,1,20.3,0,0,4,1,Post-Graduate,Tier 1,2.4,Service,5,0
+IND1870,Male,727203,1,377,6.9,Technology,44,33,1,19.6,0,0,4,1,High School,Tier 2,3.4,Service,3,0
+IND1871,Female,57143,0,375,5.5,Food & Beverage,40,34,0,9.1,1,1,4,2,Post-Graduate,Tier 2,8.6,Service,3,0
+IND1872,Male,74106,0,398,6.8,Manufacturing,53,34,2,20.5,0,0,4,1,MBA,Tier 1,5.5,Both,5,1
+IND1873,Female,292832,1,496,1.0,Education,55,36,3,9.4,0,1,5,3,High School,Tier 1,1.0,Service,2,1
+IND1874,Male,252582,1,475,5.6,Real Estate,59,25,1,21.8,0,0,4,0,Post-Graduate,Tier 2,6.1,Service,5,1
+IND1875,Male,375239,1,389,4.6,Technology,44,35,1,15.7,0,0,5,0,Graduate,Tier 1,10.8,Service,7,0
+IND1876,Male,169095,1,564,10.4,Finance,53,38,2,12.1,0,0,3,0,MBA,Tier 2,6.3,Both,3,0
+IND1877,Male,327794,0,410,4.5,Finance,59,25,0,24.2,0,0,1,0,High School,Tier 1,5.2,Product,2,0
+IND1878,Male,321012,1,270,5.8,Manufacturing,51,31,2,18.5,0,0,4,2,PhD,Tier 1,0.3,Service,4,0
+IND1879,Male,174581,1,654,8.2,Finance,65,38,0,18.4,0,0,4,1,Post-Graduate,Tier 1,5.9,Product,5,0
+IND1880,Male,421935,1,382,10.9,Finance,50,36,0,21.7,0,0,3,1,PhD,Tier 1,6.6,Service,3,1
+IND1881,Male,86229,0,461,7.2,Manufacturing,53,40,0,17.0,0,0,1,0,Graduate,Tier 2,3.6,Service,5,0
+IND1882,Male,344864,1,276,7.4,Technology,60,30,1,13.9,0,0,5,0,Post-Graduate,Tier 1,0.7,Service,6,0
+IND1883,Male,262089,1,521,7.0,Technology,48,21,1,12.9,1,0,3,3,MBA,Tier 2,6.2,Product,8,1
+IND1884,Female,123486,0,243,2.2,Retail,53,40,1,12.2,1,1,2,2,MBA,Tier 1,3.3,Product,4,1
+IND1885,Male,332514,0,553,7.7,Retail,41,35,0,20.0,0,0,5,0,Graduate,Tier 2,7.6,Product,3,0
+IND1886,Female,63838,0,20,7.4,Education,47,36,0,15.5,1,0,1,5,MBA,Tier 3,7.8,Service,2,0
+IND1887,Male,187600,1,480,4.9,Manufacturing,61,36,1,17.0,0,0,2,1,Post-Graduate,Tier 2,9.0,Both,4,0
+IND1888,Female,97093,0,263,9.3,Real Estate,51,26,2,17.6,1,1,4,1,MBA,Tier 3,7.3,Service,2,0
+IND1889,Male,194738,1,171,2.5,Real Estate,54,35,0,21.6,0,0,1,1,MBA,Tier 2,6.3,Both,4,0
+IND1890,Female,99198,0,360,10.4,Education,50,27,0,16.9,0,0,3,0,Graduate,Tier 1,7.2,Service,2,1
+IND1891,Female,66119,0,354,5.3,Healthcare,35,38,0,10.0,0,0,3,2,MBA,Tier 2,4.7,Both,4,0
+IND1892,Female,140594,0,256,6.7,Retail,60,31,0,10.7,1,0,5,1,Post-Graduate,Tier 1,0.7,Service,5,0
+IND1893,Male,171459,1,211,6.7,Textiles,68,43,1,19.3,0,0,1,0,Post-Graduate,Tier 1,2.3,Service,5,0
+IND1894,Female,91654,1,237,3.5,Manufacturing,55,40,1,14.5,1,1,3,1,High School,Tier 1,7.7,Service,2,1
+IND1895,Male,91920,1,459,8.4,Technology,48,34,1,17.3,0,0,3,2,Post-Graduate,Tier 2,2.0,Both,8,0
+IND1896,Female,94114,1,316,0.5,Education,34,44,2,25.3,1,1,3,0,PhD,Tier 3,2.0,Product,3,0
+IND1897,Male,393704,1,418,7.4,Textiles,56,35,0,12.4,0,0,2,0,Post-Graduate,Tier 1,8.4,Both,6,1
+IND1898,Male,271766,0,445,6.3,Manufacturing,61,41,0,26.3,0,0,5,0,Graduate,Tier 1,4.4,Product,5,1
+IND1899,Male,579774,1,619,11.9,Finance,54,33,1,16.4,0,0,3,0,High School,Tier 3,8.8,Service,3,0
+IND1900,Male,710741,0,613,9.6,Manufacturing,61,39,3,22.8,0,0,3,0,Graduate,Tier 2,9.3,Service,9,1
+IND1901,Female,44546,0,220,3.2,Education,41,33,0,17.4,1,1,3,1,Post-Graduate,Tier 1,2.1,Service,4,0
+IND1902,Male,173722,0,238,7.5,Retail,46,30,1,9.9,0,0,1,0,PhD,Tier 1,0.0,Product,5,0
+IND1903,Male,204076,1,321,5.6,Real Estate,52,31,2,21.6,0,0,4,0,Post-Graduate,Tier 2,0.0,Service,3,0
+IND1904,Male,185679,1,481,8.2,Technology,51,34,2,18.9,0,0,2,0,Graduate,Tier 2,5.9,Service,5,1
+IND1905,Female,44212,1,36,2.6,Manufacturing,56,31,0,10.6,1,0,4,1,Post-Graduate,Tier 3,1.0,Service,2,0
+IND1906,Female,171060,1,324,9.4,Healthcare,47,30,1,12.0,0,1,1,2,PhD,Tier 1,6.2,Service,2,1
+IND1907,Female,66003,0,374,0.0,Education,43,30,1,15.2,0,0,3,2,Graduate,Tier 1,3.6,Both,1,1
+IND1908,Female,154484,0,166,5.6,Food & Beverage,63,31,0,18.8,1,0,5,1,High School,Tier 2,10.3,Service,3,1
+IND1909,Male,242418,0,691,5.9,Technology,54,31,0,25.2,0,0,3,0,Graduate,Tier 1,12.6,Service,3,0
+IND1910,Female,68426,1,87,3.2,Education,62,35,0,4.9,0,0,3,4,Post-Graduate,Tier 2,4.8,Service,3,1
+IND1911,Male,208847,0,246,8.0,Finance,52,32,2,24.0,0,0,3,1,Graduate,Tier 3,4.7,Service,4,1
+IND1912,Male,518336,1,358,7.9,Real Estate,50,33,0,19.6,0,0,5,1,Post-Graduate,Tier 1,0.0,Service,4,1
+IND1913,Female,89943,1,20,0.8,Retail,45,41,1,10.5,0,0,4,5,Post-Graduate,Tier 3,2.8,Both,1,1
+IND1914,Female,151746,1,317,6.7,Textiles,51,35,1,9.9,0,1,3,4,Graduate,Tier 1,4.4,Product,1,1
+IND1915,Female,72181,0,372,6.0,Food & Beverage,56,40,1,18.6,1,0,3,0,Graduate,Tier 2,0.3,Both,4,1
+IND1916,Female,193565,0,292,0.0,Textiles,40,37,1,9.5,1,1,1,3,Post-Graduate,Tier 2,5.0,Product,4,0
+IND1917,Male,150489,1,496,6.3,Education,58,29,1,12.9,0,0,4,0,Graduate,Tier 2,2.4,Both,12,1
+IND1918,Male,733790,0,502,10.5,Technology,57,43,2,9.3,0,0,3,0,PhD,Tier 1,6.7,Both,4,1
+IND1919,Male,85176,0,500,6.6,Finance,52,33,1,15.7,0,0,2,1,PhD,Tier 1,2.9,Product,8,1
+IND1920,Male,365622,1,355,14.3,Finance,52,29,1,9.0,0,0,5,0,MBA,Tier 3,10.8,Service,4,0
+IND1921,Female,231772,1,243,7.6,Technology,40,42,0,10.9,0,0,4,0,Graduate,Tier 2,1.9,Service,4,1
+IND1922,Female,84074,1,234,4.8,Education,65,41,0,36.1,0,0,5,1,MBA,Tier 2,0.3,Service,3,0
+IND1923,Female,129095,0,203,5.5,Education,67,22,0,26.4,1,1,4,1,Post-Graduate,Tier 1,2.9,Service,4,0
+IND1924,Female,102412,0,402,6.2,Real Estate,65,40,1,17.1,1,0,4,2,MBA,Tier 2,2.5,Product,2,1
+IND1925,Male,836907,0,378,4.9,Technology,54,39,0,18.5,1,0,2,0,Post-Graduate,Tier 1,16.3,Service,11,0
+IND1926,Female,303267,0,311,9.0,Consulting,35,44,0,7.8,0,0,1,3,MBA,Tier 2,5.7,Service,2,0
+IND1927,Male,399404,1,144,12.3,Technology,61,31,1,11.1,1,0,5,1,Post-Graduate,Tier 1,6.2,Both,7,0
+IND1928,Male,1031764,0,552,9.6,Technology,62,42,0,17.6,0,0,3,0,MBA,Tier 3,4.6,Service,4,0
+IND1929,Female,72534,0,324,6.8,Technology,47,38,0,22.6,0,0,2,3,MBA,Tier 3,3.0,Product,1,0
+IND1930,Male,181909,1,501,5.8,Technology,54,35,1,28.4,0,0,3,1,High School,Tier 2,4.3,Service,7,0
+IND1931,Male,315661,0,591,8.7,Retail,58,41,0,25.7,0,0,5,0,MBA,Tier 2,3.2,Service,3,0
+IND1932,Male,62550,1,305,9.0,Real Estate,54,27,2,10.9,0,0,3,0,Post-Graduate,Tier 3,3.3,Service,4,0
+IND1933,Male,356679,1,224,5.9,Education,52,34,0,12.8,0,0,4,0,Graduate,Tier 2,7.9,Product,5,1
+IND1934,Male,691748,1,562,9.1,Manufacturing,61,27,1,26.5,0,0,2,0,Graduate,Tier 1,0.0,Service,5,1
+IND1935,Male,1894076,0,348,6.9,Technology,48,36,1,22.4,0,0,1,1,Post-Graduate,Tier 2,8.9,Both,5,1
+IND1936,Female,15241,0,351,3.2,Textiles,36,25,1,12.2,1,0,3,2,Post-Graduate,Tier 1,7.2,Service,1,0
+IND1937,Male,733470,1,397,9.1,Textiles,55,32,2,11.3,0,0,5,1,MBA,Tier 2,5.9,Product,3,0
+IND1938,Male,334760,1,413,6.4,Real Estate,41,25,0,20.0,0,1,4,2,MBA,Tier 3,6.6,Product,5,0
+IND1939,Male,1308997,1,173,4.9,Food & Beverage,61,42,2,16.9,0,0,3,1,Graduate,Tier 1,2.5,Both,4,1
+IND1940,Male,30899,1,458,9.9,Finance,55,32,1,14.1,0,0,2,0,MBA,Tier 1,8.4,Service,2,0
+IND1941,Female,143060,1,319,3.5,Retail,51,37,1,20.7,1,0,4,3,Graduate,Tier 2,0.3,Service,5,1
+IND1942,Female,70677,1,352,0.0,Education,56,31,0,10.5,0,0,4,4,MBA,Tier 1,4.9,Service,3,0
+IND1943,Female,92514,0,453,4.7,Education,49,29,1,22.1,0,0,4,4,MBA,Tier 2,0.0,Both,1,0
+IND1944,Female,246265,0,199,1.7,Consulting,56,29,0,27.0,1,1,3,2,High School,Tier 3,2.9,Product,4,0
+IND1945,Male,153108,1,525,6.9,Textiles,45,33,1,17.1,0,0,1,1,MBA,Tier 2,2.6,Both,8,1
+IND1946,Female,157149,1,325,5.2,Technology,57,39,1,14.5,1,0,3,0,Post-Graduate,Tier 1,5.9,Service,6,0
+IND1947,Female,253953,1,49,6.8,Manufacturing,55,35,1,25.7,1,0,1,1,Post-Graduate,Tier 1,2.0,Service,2,0
+IND1948,Female,121282,0,173,8.2,Education,62,36,1,21.7,0,1,4,2,Post-Graduate,Tier 1,5.1,Product,1,1
+IND1949,Male,766584,1,240,8.0,Manufacturing,43,31,1,24.7,0,0,3,0,Post-Graduate,Tier 2,10.0,Both,6,1
+IND1950,Female,91081,0,406,5.6,Education,58,42,3,16.2,1,0,4,2,MBA,Tier 3,0.0,Product,2,0
+IND1951,Male,281924,1,329,10.3,Real Estate,53,36,3,11.0,0,0,4,1,Graduate,Tier 3,5.2,Service,5,1
+IND1952,Male,527954,1,359,9.6,Technology,48,32,1,15.8,1,0,5,0,Post-Graduate,Tier 3,7.7,Service,2,1
+IND1953,Male,89529,0,439,9.4,Finance,52,31,1,20.3,0,0,1,1,Post-Graduate,Tier 2,0.0,Service,5,1
+IND1954,Female,109653,1,231,2.7,Textiles,54,41,1,19.3,0,1,5,1,Post-Graduate,Tier 2,5.0,Service,2,1
+IND1955,Male,63901,1,276,6.5,Technology,63,37,0,19.8,1,0,3,2,Post-Graduate,Tier 1,4.0,Service,8,0
+IND1956,Male,296344,1,515,3.6,Real Estate,41,28,0,17.8,0,0,1,0,Graduate,Tier 1,7.4,Both,5,1
+IND1957,Female,79537,0,343,5.0,Technology,56,45,0,23.4,1,1,3,2,MBA,Tier 1,1.1,Both,2,0
+IND1958,Female,70281,1,358,3.7,Finance,48,32,1,17.7,0,0,5,1,MBA,Tier 1,7.5,Product,2,1
+IND1959,Male,446457,1,256,11.1,Finance,53,30,0,22.2,0,0,3,3,Post-Graduate,Tier 1,2.8,Both,3,1
+IND1960,Male,262030,1,648,6.3,Technology,65,33,2,12.4,0,0,1,1,Graduate,Tier 1,5.0,Service,3,1
+IND1961,Male,1538255,0,484,6.8,Finance,43,24,0,8.3,0,0,2,0,MBA,Tier 1,2.1,Product,7,1
+IND1962,Female,94126,0,356,10.2,Real Estate,44,41,0,14.7,1,0,5,2,Graduate,Tier 3,0.0,Both,2,0
+IND1963,Male,165473,0,458,8.4,Consulting,53,38,2,22.0,0,0,2,0,MBA,Tier 1,3.8,Product,1,0
+IND1964,Male,177343,0,639,5.6,Education,31,54,1,14.0,0,0,5,1,Graduate,Tier 1,3.7,Service,3,1
+IND1965,Male,2363440,0,421,3.0,Consulting,55,34,1,21.9,0,0,4,0,Post-Graduate,Tier 2,4.2,Product,6,1
+IND1966,Male,285640,1,447,8.3,Food & Beverage,52,29,3,19.7,1,0,4,2,MBA,Tier 1,8.4,Product,2,0
+IND1967,Female,146451,1,381,5.9,Textiles,40,35,1,26.7,1,1,3,1,Graduate,Tier 3,3.7,Both,3,1
+IND1968,Male,119085,0,509,3.9,Retail,42,36,0,21.2,0,0,2,0,Post-Graduate,Tier 1,8.7,Product,6,0
+IND1969,Female,150433,0,351,7.3,Real Estate,50,29,1,16.5,0,0,3,2,MBA,Tier 2,8.7,Service,2,1
+IND1970,Male,418671,0,476,3.6,Retail,56,26,0,18.7,0,0,3,0,Post-Graduate,Tier 1,8.4,Service,8,1
+IND1971,Male,956709,1,368,5.1,Retail,43,25,0,13.3,1,0,4,0,MBA,Tier 1,1.7,Service,2,1
+IND1972,Female,45921,0,196,3.0,Education,50,29,1,12.2,0,0,2,1,MBA,Tier 1,7.1,Service,2,0
+IND1973,Male,400729,0,580,6.5,Technology,38,28,0,14.7,0,0,2,2,Post-Graduate,Tier 1,10.3,Both,7,1
+IND1974,Male,264986,1,443,9.8,Retail,49,37,1,19.7,0,0,3,0,Post-Graduate,Tier 2,9.8,Both,6,0
+IND1975,Female,37046,0,257,1.0,Technology,39,29,3,12.9,0,1,2,1,MBA,Tier 1,3.7,Service,2,0
+IND1976,Female,32357,0,399,2.2,Manufacturing,43,30,0,9.8,1,1,1,5,Post-Graduate,Tier 1,2.7,Service,2,0
+IND1977,Male,221779,0,369,11.5,Technology,40,25,1,20.7,0,1,1,2,Graduate,Tier 2,5.4,Service,4,0
+IND1978,Male,1788507,1,400,3.8,Finance,46,40,0,10.7,0,0,2,3,Post-Graduate,Tier 1,5.1,Service,5,1
+IND1979,Female,78771,0,237,5.9,Finance,77,33,0,12.2,0,0,4,3,Post-Graduate,Tier 2,6.2,Service,5,0
+IND1980,Female,33387,1,395,3.1,Textiles,53,21,0,22.9,0,0,1,1,Post-Graduate,Tier 1,9.5,Both,2,0
+IND1981,Male,86689,1,516,9.5,Textiles,59,31,0,27.7,0,0,2,0,High School,Tier 3,6.8,Product,3,0
+IND1982,Female,104088,0,362,0.7,Retail,32,32,0,14.4,0,0,4,2,MBA,Tier 3,3.1,Service,2,0
+IND1983,Male,170624,1,353,5.3,Manufacturing,46,35,0,16.7,0,0,2,0,MBA,Tier 1,10.3,Service,5,0
+IND1984,Female,26016,0,288,4.2,Education,38,27,1,13.0,1,1,1,0,Post-Graduate,Tier 2,4.2,Product,3,0
+IND1985,Female,231309,1,397,0.0,Education,58,32,1,16.2,0,0,3,0,Post-Graduate,Tier 1,4.2,Service,5,1
+IND1986,Male,470506,0,580,9.1,Finance,62,31,1,24.0,0,0,4,0,Post-Graduate,Tier 1,6.2,Both,3,0
+IND1987,Female,379667,0,108,1.3,Food & Beverage,50,45,1,14.9,0,1,3,3,Graduate,Tier 2,5.1,Both,2,0
+IND1988,Male,346163,1,506,5.5,Retail,58,22,0,17.9,0,0,4,1,PhD,Tier 1,10.3,Product,4,1
+IND1989,Female,147569,1,364,9.7,Technology,38,31,0,11.7,1,1,2,4,Graduate,Tier 3,2.8,Product,2,1
+IND1990,Male,608309,1,300,5.6,Manufacturing,55,37,1,17.1,0,0,4,0,Post-Graduate,Tier 2,7.5,Both,5,1
+IND1991,Male,154390,1,633,5.1,Technology,63,34,2,22.4,0,0,4,2,Graduate,Tier 1,6.8,Both,3,0
+IND1992,Female,71097,1,377,3.5,Food & Beverage,53,44,0,9.7,0,0,4,0,MBA,Tier 2,4.3,Service,1,1
+IND1993,Male,299636,1,353,4.9,Technology,56,31,1,24.0,0,1,3,0,MBA,Tier 1,8.6,Product,6,1
+IND1994,Female,142192,0,50,2.7,Food & Beverage,47,21,0,20.4,1,1,2,0,MBA,Tier 1,0.7,Service,2,0
+IND1995,Male,325475,1,387,6.1,Healthcare,63,27,1,16.3,0,0,2,0,MBA,Tier 2,3.6,Product,4,1
+IND1996,Female,86674,0,409,9.3,Finance,50,45,2,20.0,0,0,3,3,Post-Graduate,Tier 1,3.3,Product,5,1
+IND1997,Female,119871,0,205,4.8,Technology,36,41,1,18.3,0,0,5,1,Post-Graduate,Tier 3,3.9,Service,2,0
+IND1998,Male,420129,1,448,5.9,Technology,46,37,2,21.2,0,0,3,0,Post-Graduate,Tier 1,6.9,Service,4,1
+IND1999,Female,37868,1,292,6.2,Education,70,37,0,24.1,1,1,4,0,MBA,Tier 1,0.0,Both,2,1
+IND2000,Female,20756,0,266,1.5,Textiles,40,31,0,8.3,1,1,3,0,Post-Graduate,Tier 1,0.5,Product,3,1
